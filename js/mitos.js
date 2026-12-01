@@ -2,6 +2,9 @@
 const MITOS = [
  {
   "id": "prometeo",
+  "fit": "contain",
+  "img": "media/galeria_museo/mitos/prometeo.jpg",
+  "pie": "Prométhée apporte le feu à l'humanité, de Heinrich Friedrich Füger (vers 1817)",
   "t": "Prométhée et le partage d'Épiméthée",
   "nom": "Προμηθεύς, « celui qui pense avant » ; Ἐπιμηθεύς, « celui qui pense après »",
   "rel": "Les dieux chargent deux frères titans de répartir les qualités entre les êtres vivants. Épiméthée demande à s'en occuper seul : aux uns il donne des griffes, aux autres des ailes, un pelage épais ou la rapidité, pour qu'aucune espèce ne disparaisse. Quand il arrive à l'être humain, il ne lui reste plus rien : il le laisse nu, sans chaussures et sans défense. Pour y remédier, Prométhée vole à Héphaïstos et à Athéna le feu et le savoir des métiers, et les lui donne. Grâce à cela, les humains construisent des maisons et cultivent la terre, mais ils vivent dispersés et, quand ils se réunissent, ils se font du mal. Zeus envoie alors Hermès avec deux dons de plus, le respect et la justice, et lui ordonne de les distribuer à tous, et pas seulement à quelques-uns.",
@@ -19,6 +22,8 @@ const MITOS = [
  },
  {
   "id": "giges",
+  "img": "media/galeria_museo/mitos/giges.jpg",
+  "pie": "L'anneau de Gygès, anonyme de l'école de Ferrare (XVIe siècle)",
   "t": "L'anneau de Gygès",
   "nom": "Γύγης, berger du roi de Lydie",
   "rel": "Un berger au service du roi de Lydie garde son troupeau quand un orage et un tremblement de terre ouvrent une crevasse dans le sol. Il y descend et trouve un cheval de bronze creux, avec à l'intérieur un cadavre qui ne porte qu'un anneau d'or. Il le passe à son doigt. Quelques jours plus tard, à la réunion des bergers, il tourne par hasard le chaton de l'anneau vers sa paume et remarque que les autres parlent de lui comme s'il était parti : il est devenu invisible. Il refait l'essai plusieurs fois, et cela marche toujours. Il se fait alors envoyer comme messager au palais, séduit la reine, tue le roi avec son aide et s'empare du trône.",
@@ -35,6 +40,8 @@ const MITOS = [
  },
  {
   "id": "narciso",
+  "img": "media/lecturas/lec_narciso.jpg",
+  "pie": "Narcisse, attribué au Caravage (vers 1597-1599)",
   "t": "Narcisse et Écho",
   "nom": "Νάρκισσος, Ἠχώ ; en latin, Narcissus et Echo",
   "rel": "Quand Narcisse naît, sa mère demande au devin Tirésias si l'enfant vivra longtemps. La réponse est étrange : oui, « s'il ne vient pas à se connaître ». Narcisse grandit si beau que beaucoup tombent amoureux de lui, et il les méprise tous. Parmi eux se trouve la nymphe Écho, que Junon a punie en la privant de parler d'elle-même : elle ne peut que répéter les derniers mots qu'elle entend. Écho le suit dans la forêt, il la repousse et elle se consume jusqu'à n'être plus qu'une voix. Un jour, Narcisse se penche pour boire à une source, voit son reflet et en tombe amoureux sans savoir que c'est lui-même. Quand il le comprend, il ne peut plus s'en détacher. Il s'éteint peu à peu au bord de l'eau et, à sa place, pousse une fleur.",
@@ -51,6 +58,8 @@ const MITOS = [
  },
  {
   "id": "pandora",
+  "img": "media/galeria_museo/mitos/pandora.jpg",
+  "pie": "Pandore, de John William Waterhouse (1896) : le peintre suit la tradition de la « boîte », non la jarre d'Hésiode",
   "t": "Pandore et la jarre",
   "nom": "Πανδώρα, « celle qui a tous les dons »",
   "rel": "Pour se venger de Prométhée et du vol du feu, Zeus ordonne à Héphaïstos de modeler dans l'argile une femme d'une grande beauté, et chaque dieu lui fait un don : Athéna lui apprend à tisser, Aphrodite lui donne la grâce et Hermès, la ruse et la parole trompeuse. On l'appelle Pandore et on l'envoie à Épiméthée, qui l'accueille, bien que son frère l'ait averti de ne pas accepter de cadeaux de Zeus. Pandore soulève le couvercle d'une grande jarre et il en sort tous les maux, les peines et les maladies, qui, depuis, parcourent la terre. Quand elle la referme, il ne reste plus à l'intérieur que l'espérance.",
@@ -67,6 +76,8 @@ const MITOS = [
  },
  {
   "id": "sisifo",
+  "img": "media/galeria_museo/mitos/sisifo.jpg",
+  "pie": "Sisyphe, de Titien (1548-1549{N}; musée du Prado)",
   "t": "Sisyphe et le rocher",
   "nom": "Σίσυφος, roi de Corinthe",
   "rel": "Sisyphe, roi de Corinthe, était le plus rusé des mortels. Il trompa les dieux plus d'une fois : selon une version, il enchaîna la Mort pour que personne ne meure ; selon une autre, il révéla à un dieu fleuve qui lui avait enlevé sa fille, et c'était Zeus. Quand il finit par mourir, on le condamna, au royaume des morts, à pousser un énorme rocher jusqu'en haut d'une pente. Chaque fois qu'il est sur le point d'atteindre le sommet, le rocher lui échappe et roule jusqu'en bas, et il doit recommencer. Pour toujours.",
@@ -82,6 +93,9 @@ const MITOS = [
  },
  {
   "id": "edipo",
+  "fit": "contain",
+  "img": "media/galeria_museo/mitos/edipo.jpg",
+  "pie": "Œdipe devant le Sphinx, sur une coupe attique du Peintre d'Œdipe (470-460 av. J.-C. ; musées du Vatican)",
   "t": "Œdipe et le Sphinx",
   "nom": "Οἰδίπους, « celui qui a les pieds enflés » ; Σφίγξ",
   "rel": "À Laïos, roi de Thèbes, un oracle annonce que son fils le tuera et épousera sa mère. C'est pourquoi il abandonne le nouveau-né dans la montagne, les pieds liés. Des bergers le sauvent et il grandit à Corinthe comme le fils des souverains de cette ville. Devenu adulte, il entend le même oracle et s'enfuit pour ne pas l'accomplir ; à un carrefour, il tue un inconnu qui se trouve être Laïos. Il arrive à Thèbes, menacée par le Sphinx, qui dévore quiconque ne résout pas son énigme : « Quel être marche à quatre pattes le matin, sur deux pieds à midi et sur trois le soir ? ». Œdipe répond : l'être humain. Le Sphinx se jette dans le vide, Thèbes fait d'Œdipe son roi et il épouse la reine veuve, Jocaste, sa mère. Des années plus tard, en cherchant l'assassin de Laïos, il découvre la vérité.",
@@ -98,6 +112,8 @@ const MITOS = [
  },
  {
   "id": "icaro",
+  "img": "media/galeria_museo/adagios/nequid.jpg",
+  "pie": "Paysage avec la chute d'Icare, attribué à Pieter Bruegel l'Ancien (vers 1560) : Icare a volé trop haut",
   "t": "Icare et Dédale",
   "nom": "Ἴκαρος, Δαίδαλος",
   "rel": "Dédale, le plus grand inventeur d'Athènes, est enfermé en Crète avec son fils Icare sur l'ordre du roi Minos. Comme la mer et la terre sont surveillées, il décide de s'échapper par les airs : il rassemble des plumes, les coud avec du fil et les colle avec de la cire jusqu'à fabriquer deux paires d'ailes. Avant de s'envoler, il avertit son fils : il doit voler à mi-hauteur, ni trop bas, car l'eau mouillerait les plumes, ni trop haut, car le soleil ferait fondre la cire. Icare commence bien, mais il se laisse griser par le vol et monte vers le ciel. La cire se ramollit, les plumes se détachent et il tombe dans la mer, qui porte depuis son nom.",
@@ -114,6 +130,8 @@ const MITOS = [
  },
  {
   "id": "er",
+  "img": "media/galeria_museo/mitos/er.jpg",
+  "pie": "Atropos ou Les Parques, de Goya (1820-1823 ; musée du Prado) : les Moires qui filent le destin dans le récit d'Er",
   "t": "Le mythe d'Er",
   "nom": "Ἤρ, soldat de Pamphylie",
   "rel": "Er, un soldat, meurt au cours d'une bataille. Dix jours plus tard, on ramasse les cadavres et le sien est intact ; deux jours après, alors qu'il est déjà sur le bûcher, il revient à la vie et raconte ce qu'il a vu dans l'au-delà. Les âmes des morts arrivent dans une prairie, où des juges envoient les justes vers le ciel et les injustes sous la terre, pour expier dix fois leurs fautes. Au bout de mille ans, elles reviennent et choisissent leur prochaine vie parmi de nombreux modèles : des vies d'animaux, de tyrans, de gens célèbres ou ordinaires. Elles choisissent à tour de rôle, selon un tirage au sort, et beaucoup choisissent à la hâte et se trompent. Le dernier à choisir est Ulysse : las de l'ambition, il cherche jusqu'à trouver la vie tranquille d'un homme ordinaire. Ensuite, toutes boivent l'eau du fleuve de l'oubli et renaissent.",
@@ -146,6 +164,9 @@ const MITOS = [
  },
  {
   "id": "teseo",
+  "fit": "contain",
+  "img": "media/galeria_museo/mitos/teseo.jpg",
+  "pie": "Dionysos sur son bateau, sur une coupe d'Exékias (vers 530 av. J.-C. ; Munich) : un bateau grec de l'époque, non celui de Thésée",
   "t": "Le bateau de Thésée",
   "nom": "Θησεύς, roi d'Athènes",
   "rel": "Thésée revient à Athènes après avoir tué le Minotaure en Crète, sur un bateau à trente rames. Pour l'honorer, les Athéniens conservent ce bateau pendant des siècles. Quand une planche pourrit, ils l'enlèvent et en mettent une neuve. Avec le temps, il ne reste plus une seule planche du bateau d'origine. Est-ce encore le bateau de Thésée ?",
@@ -162,6 +183,8 @@ const MITOS = [
  },
  {
   "id": "orfeo",
+  "img": "media/galeria_museo/mitos/orfeo.jpg",
+  "pie": "Orphée ramenant Eurydice des enfers, de Camille Corot (1861)",
   "t": "Orphée et Eurydice",
   "nom": "Ὀρφεύς, Εὐρυδίκη ; en latin, Orpheus et Eurydice",
   "rel": "Orphée chante si bien en s'accompagnant de sa lyre que les bêtes sauvages s'apaisent et que les arbres se déplacent pour l'écouter. Le jour de ses noces, son épouse Eurydice est mordue par un serpent et meurt. Orphée descend au royaume des morts et chante devant ses souverains, Hadès et Perséphone, qui, émus, le laissent la ramener, à une condition : qu'il ne se retourne pas pour la regarder avant d'être sorti. Presque à la sortie, inquiet de ne pas entendre ses pas, Orphée se retourne. Eurydice disparaît pour toujours.",
@@ -177,6 +200,8 @@ const MITOS = [
  },
  {
   "id": "antigona",
+  "img": "media/galeria_museo/adagios/duralex.jpg",
+  "pie": "Antigone devant le corps de Polynice, de Nikiforos Lytras (1865)",
   "t": "Antigone",
   "nom": "Ἀντιγόνη, fille d'Œdipe",
   "rel": "Les deux frères d'Antigone s'entretuent dans une guerre pour le trône de Thèbes. Le nouveau roi, Créon, son oncle, ordonne d'enterrer l'un avec les honneurs et de laisser le cadavre de l'autre, qui a attaqué la cité, sans sépulture, à la merci des chiens et des oiseaux. Quiconque l'enterrera mourra. Antigone désobéit : elle recouvre de terre le corps de son frère. Quand on la conduit devant Créon, elle ne nie pas et dit qu'il existe des lois non écrites des dieux, qu'aucun décret d'un mortel ne peut annuler. Créon la condamne à être enfermée vivante dans une grotte.",
@@ -209,6 +234,8 @@ const MITOS = [
  },
  {
   "id": "midas",
+  "img": "media/galeria_museo/mitos/midas.jpg",
+  "pie": "La fille de Midas changée en or, de Walter Crane (1893), pour un livre de Nathaniel Hawthorne",
   "t": "Midas et l'or",
   "nom": "Μίδας ; en latin, Midas, roi de Phrygie",
   "rel": "Le roi Midas traite bien Silène, le vieux maître de Bacchus, et le dieu, reconnaissant, lui propose d'exaucer un vœu. Midas demande que tout ce qu'il touche se change en or. Au début, il s'en réjouit : une branche, une pierre, une pomme, tout brille. Mais quand il se met à table, le pain devient de l'or dans sa main et le vin, de l'or liquide dans sa bouche. Riche et mourant de faim, il supplie Bacchus de lui retirer ce don. Le dieu lui ordonne de se laver dans le fleuve Pactole, dont les sables, depuis, charrient de l'or.",
@@ -226,6 +253,8 @@ const MITOS = [
  },
  {
   "id": "sirenas",
+  "img": "media/galeria_museo/bloque_a/ulises_sirenas.jpg",
+  "pie": "Ulysse et les sirènes, de John William Waterhouse (1891)",
   "t": "Ulysse et les sirènes",
   "nom": "Ὀδυσσεύς, Σειρῆνες ; en latin, Ulixes",
   "rel": "La magicienne Circé avertit Ulysse : sur le chemin du retour, il passera près de l'île des sirènes, dont le chant est si beau que quiconque l'entend s'approche de la côte et y meurt. Ulysse bouche avec de la cire les oreilles de ses rameurs, mais lui veut l'entendre. Il demande qu'on l'attache au mât par les pieds et les mains et ordonne : si je vous supplie de me détacher, serrez davantage les cordes. Au passage, le chant lui promet de tout savoir ; Ulysse crie qu'on le détache, ses hommes l'attachent plus fort et le navire poursuit sa route.",

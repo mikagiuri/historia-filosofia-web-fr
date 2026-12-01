@@ -1364,6 +1364,16 @@ const DECKS = {
     "🧠",
     "Émotivisme",
     "Les jugements moraux expriment des sentiments, non des faits (Hume)."
+   ],
+   [
+    "🧠",
+    "Morale par provision",
+    "Les règles de Descartes pendant qu'il doute : obéir aux lois et aux coutumes, être ferme, et changer ses désirs plutôt que l'ordre du monde."
+   ],
+   [
+    "🧠",
+    "Critique de la métaphysique (Hume)",
+    "Un livre qui ne raisonne ni sur les nombres ni sur des faits d'expérience ne contient que sophismes : « Jetez-le aux flammes ! »."
    ]
   ]
  },
@@ -1902,6 +1912,11 @@ const DECKS = {
     "🏠",
     "Intériorité",
     "La vérité habite à l'intérieur de l'être humain."
+   ],
+   [
+    "❤️",
+    "Aime et fais ce que tu veux",
+    "Si l'amour guide la volonté, ce que l'on fait est bon (Augustin)."
    ]
   ]
  },
@@ -2263,6 +2278,11 @@ const DECKS = {
     "🧠",
     "Ça / Moi / Surmoi",
     "Instincts / raison / normes morales (Freud)."
+   ],
+   [
+    "🛠️",
+    "Transformer le monde",
+    "« Les philosophes n'ont fait qu'interpréter le monde de différentes manières ; ce qui importe, c'est de le transformer » (Marx, Thèses sur Feuerbach)."
    ]
   ]
  },
@@ -2305,6 +2325,21 @@ const DECKS = {
     "📈",
     "Maximin",
     "Maximiser la situation du plus défavorisé."
+   ],
+   [
+    "👁️",
+    "Être et apparaître coïncident",
+    "Est réel ce qui apparaît et que d'autres voient avec nous dans un monde commun (Arendt)."
+   ],
+   [
+    "💭",
+    "Penser et connaître",
+    "Connaître cherche la vérité ; penser cherche le sens, dans un dialogue silencieux avec soi-même (Arendt)."
+   ],
+   [
+    "🏗️",
+    "Travail, œuvre et action",
+    "Les trois activités de la vita activa : entretenir la vie, fabriquer un monde et agir avec les autres (Arendt)."
    ]
   ]
  },
@@ -2441,6 +2476,16 @@ const DECKS = {
     "⚔️",
     "Agonie",
     "Lutte intérieure entre raison et foi (Unamuno)."
+   ],
+   [
+    "🌳",
+    "La vie, réalité radicale",
+    "La vie est le lieu où apparaît tout le reste (Ortega)."
+   ],
+   [
+    "🧱",
+    "La vie comme tâche à accomplir",
+    "La vie nous est donnée, mais elle ne nous est pas donnée toute faite : nous devons décider ce que nous allons être (Ortega)."
    ]
   ]
  },
@@ -2483,6 +2528,11 @@ const DECKS = {
     "🌊",
     "Deuxième vague",
     "Féminisme des années 60-80 : critique structurelle."
+   ],
+   [
+    "🌗",
+    "Ambiguïté",
+    "L'être humain est à la fois sujet et objet, liberté et chose (Pour une morale de l'ambiguïté)."
    ]
   ]
  },

@@ -1565,5 +1565,389 @@ const LUGARES = {
     "t": "Colonie ionienne sur la côte de Thrace. Ici enseigne Démocrite (v. 460-370 av. J.-C.) : tout est fait d'atomes, des particules indivisibles qui se meuvent dans le vide. Il tenait cette idée de Leucippe, dont on sait très peu de chose ; la tradition le place à Abdère, mais d'autres le font venir de Milet ou d'Élée. Le sophiste Protagoras était lui aussi d'Abdère."
    }
   ]
+ },
+ "agustin": {
+  "titulo": "Les lieux d'Augustin",
+  "intro": "Augustin fut africain toute sa vie : il est né et mort en Numidie, dans l'actuelle Algérie, et de ses soixante-quinze ans il n'en a passé que cinq hors d'Afrique. Il étudia et enseigna la rhétorique à Carthage, traversa la mer pour faire carrière à Rome et à Milan, la ville où résidait alors l'empereur, et c'est là qu'il se convertit au christianisme. Il revint dans son pays pour mener une vie retirée et finit par être, pendant près de quarante ans, évêque d'une ville de la côte, Hippone. Son monde était l'Empire romain de la fin : chrétien depuis peu, partagé entre deux empereurs et de plus en plus menacé à ses frontières.",
+  "nota": "Presque tout ce que l'on sait de ses trente-trois premières années, c'est lui qui le raconte dans les « Confessions », qui ne donnent pas de dates : celles de l'enfance et de la jeunesse ont été calculées après coup et sont approximatives. La ligne relie les lieux dans l'ordre du voyage. Le numéro 4 est à Rome, mais vaut aussi pour Ostie, son port, à environ vingt-cinq kilomètres ; le 5, à Milan, vaut aussi pour Cassiciacum, un domaine des environs dont on ne sait pas avec certitude où il se trouvait (on le situe d'ordinaire à Cassago Brianza, au nord de la ville).",
+  "notaFronteras": "La carte montre qui gouvernait où vers l'an 400, quand Augustin achève les « Confessions ». À la mort de l'empereur Théodose, en 395, l'Empire romain fut partagé entre ses deux fils : Honorius en Occident, avec la cour à Milan, et Arcadius en Orient, avec la cour à Constantinople. En droit, c'était toujours un seul Empire, mais les deux moitiés ne furent plus jamais réunies. Tous les lieux d'Augustin se trouvent dans la moitié occidentale, celle de langue latine. Ses frontières n'étaient pas des lignes : en Afrique, l'Empire s'arrêtait là où commence le désert, sur une bande de forts ; les limites de la carte sont indicatives.",
+  "marco": [
+   1.6,
+   32.7,
+   22.4,
+   46.9
+  ],
+  "fronteras": 400,
+  "detalle": {
+   "marco": [
+    7.2,
+    35.66,
+    8.5,
+    37.12
+   ],
+   "en": [
+    0.7,
+    0.62
+   ],
+   "ancho": 0.28
+  },
+  "ruta": [
+   1,
+   2,
+   1,
+   3,
+   1,
+   3,
+   4,
+   5,
+   4,
+   3,
+   1,
+   6
+  ],
+  "rotulos": [
+   {
+    "t": "Empire romain d'Occident",
+    "tipo": "pais",
+    "lon": 5.4,
+    "lat": 44.9,
+    "partir": true
+   },
+   {
+    "t": "Empire romain d'Orient",
+    "tipo": "pais",
+    "lon": 20.25,
+    "lat": 41.3,
+    "partir": true
+   },
+   {
+    "t": "Italie",
+    "tipo": "interno",
+    "lon": 13.6,
+    "lat": 42.75
+   },
+   {
+    "t": "Maurétanie",
+    "tipo": "interno",
+    "lon": 3.7,
+    "lat": 36.2
+   },
+   {
+    "t": "Tripolitaine",
+    "tipo": "interno",
+    "lon": 12.5,
+    "lat": 33.25
+   },
+   {
+    "t": "Numidie",
+    "tipo": "interno",
+    "lon": 7.5,
+    "lat": 36.55,
+    "det": true
+   },
+   {
+    "t": "Afrique proconsulaire",
+    "tipo": "interno",
+    "lon": 9.6,
+    "lat": 35.5,
+    "partir": true
+   },
+   {
+    "t": "Gétules",
+    "tipo": "pueblo",
+    "lon": 3.55,
+    "lat": 33.95
+   },
+   {
+    "t": "Sarmates",
+    "tipo": "pueblo",
+    "lon": 20.6,
+    "lat": 46.35
+   },
+   {
+    "t": "Mer Méditerranée",
+    "tipo": "mar",
+    "lon": 6,
+    "lat": 39.3,
+    "partir": true
+   },
+   {
+    "t": "Mer Tyrrhénienne",
+    "tipo": "mar",
+    "lon": 13.6,
+    "lat": 39.75,
+    "partir": true
+   },
+   {
+    "t": "Mer Adriatique",
+    "tipo": "mar",
+    "lon": 15.9,
+    "lat": 42.9,
+    "partir": true
+   },
+   {
+    "t": "Mer Ionienne",
+    "tipo": "mar",
+    "lon": 18.75,
+    "lat": 39.15,
+    "partir": true
+   }
+  ],
+  "leyenda": [
+   {
+    "t": "Empire romain d'Occident (empereur Honorius)",
+    "tono": 1
+   },
+   {
+    "t": "Empire romain d'Orient (empereur Arcadius)",
+    "tono": 5
+   },
+   {
+    "t": "Peuples extérieurs à l'Empire",
+    "tono": 0
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Thagaste",
+    "fechas": "354-v. 365, 369-370, v. 374-376 et 388-391",
+    "lon": 7.951,
+    "lat": 36.286,
+    "det": true,
+    "t": "Il naît le 13 novembre 354 dans cette petite ville de l'intérieur de la Numidie, aujourd'hui Souk Ahras (Algérie). Son père, Patricius, est un modeste propriétaire païen ; sa mère, Monique, est chrétienne. Il y revient plusieurs fois : une année sans école, à seize ans, pendant que son père réunit l'argent pour l'envoyer à Carthage (l'année du vol des poires) ; comme professeur de grammaire, quand la mort d'un ami le plonge dans la douleur ; et en 388, déjà baptisé, pour vivre trois ans en communauté avec ses amis, dans l'étude et la prière, dans la maison familiale."
+   },
+   {
+    "lugar": "Madaure",
+    "fechas": "v. 365-369",
+    "lon": 7.82,
+    "lat": 36.08,
+    "det": true,
+    "t": "À une trentaine de kilomètres de chez lui, c'est la ville d'Apulée, l'auteur de <em>L'Âne d'or</em>, et elle a de bonnes écoles. Il y étudie la grammaire et la littérature latine : Virgile surtout, dont l'<em>Énéide</em> le fait pleurer sur la mort de Didon. Le grec, en revanche, lui reste en travers de la gorge, et il n'arrivera jamais à le lire avec aisance."
+   },
+   {
+    "lugar": "Carthage",
+    "fechas": "370-v. 374, 376-383 et 388",
+    "lon": 10.323,
+    "lat": 36.853,
+    "t": "La grande ville de l'Afrique romaine, près de l'actuelle Tunis. Il y arrive à seize ans pour étudier la rhétorique. C'est là qu'il s'unit à la femme avec qui il vivra quinze ans et qu'il a un fils, Adéodat ; il lit l'<em>Hortensius</em> de Cicéron, qui éveille en lui l'amour de la sagesse, et se fait manichéen, adepte d'une religion qui expliquait le mal par la lutte de deux principes, la lumière et les ténèbres. Il revient comme professeur de rhétorique et, lassé de l'indiscipline des étudiants et déçu par les manichéens, il s'embarque pour Rome à l'insu de sa mère."
+   },
+   {
+    "lugar": "Rome et Ostie",
+    "fechas": "383-384 et 387-388",
+    "lon": 12.49,
+    "lat": 41.89,
+    "t": "À Rome, il enseigne la rhétorique pendant un an, jusqu'à ce qu'il découvre qu'ici les étudiants s'en vont sans payer. Il se rapproche du scepticisme des académiciens : peut-être ne peut-on être sûr de rien. Il revient en 387, en route vers l'Afrique. À Ostie, le port de Rome, tandis qu'ils attendent un bateau, il a avec sa mère la conversation près d'une fenêtre que raconte le livre IX des <em>Confessions</em> ; Monique y meurt quelques jours plus tard. Il passe encore près d'un an à Rome, à écrire."
+   },
+   {
+    "lugar": "Milan et Cassiciacum",
+    "fechas": "384-387",
+    "lon": 9.19,
+    "lat": 45.464,
+    "t": "Il obtient la chaire de rhétorique de Milan, la ville où réside l'empereur. Il écoute les sermons de l'évêque Ambroise, qui lui apprend à lire la Bible autrement, et découvre les néoplatoniciens, qui l'amènent à penser un Dieu qui n'est pas un corps. À l'été 386, dans un jardin, il entend une voix d'enfant qui chante « prends et lis », ouvre les lettres de saint Paul et se convertit. Il quitte l'enseignement et se retire avec sa mère, son fils et quelques amis dans un domaine à Cassiciacum, où il écrit ses premiers dialogues : <em>Contre les académiciens</em>, <em>La Vie heureuse</em>, les <em>Soliloques</em>. Ambroise le baptise à Milan dans la nuit de Pâques 387."
+   },
+   {
+    "lugar": "Hippone",
+    "fechas": "391-430",
+    "lon": 7.75,
+    "lat": 36.883,
+    "det": true,
+    "t": "Ville portuaire, aujourd'hui Annaba (Algérie). Il y est de passage quand les fidèles le choisissent comme prêtre presque de force ; vers 395 il est évêque, et le restera jusqu'à sa mort. Il prêche, rend la justice, débat avec les manichéens, les donatistes et les pélagiens, et écrit sans relâche : les <em>Confessions</em> (397-400), <em>La Trinité</em> et <em>La Cité de Dieu</em>, qu'il commence après le sac de Rome par les Goths en 410. Il meurt le 28 août 430, à soixante-quinze ans, alors que les Vandales assiègent la ville."
+   }
+  ]
+ },
+ "tomas": {
+  "titulo": "Les lieux de Thomas d'Aquin",
+  "intro": "Thomas d'Aquin est né dans un château du sud de l'Italie, près d'Aquino, dans une famille noble du royaume de Sicile, et il est mort à une cinquantaine de kilomètres de là. Mais entre-temps il a traversé l'Europe à pied plusieurs fois : il s'est fait frère dominicain, un ordre nouveau de prêcheurs mendiants qui ne restaient pas dans un monastère mais allaient là où on les envoyait. Il a étudié et enseigné à Paris, la grande université de son temps, à Cologne et dans les villes d'Italie où s'arrêtait la cour du pape. Son monde était celui des universités qui venaient de naître, où l'on venait de traduire Aristote et où l'on discutait de la manière de l'accorder avec la foi chrétienne.",
+  "nota": "Les dates sont celles que l'on donne d'habitude ; celles d'avant 1252 sont approximatives, et l'on ne sait pas avec certitude où il a passé les années 1259-1261 (ici, à Naples). Le numéro 1 est à Roccasecca, mais il vaut aussi pour l'abbaye du Mont-Cassin, à une quinzaine de kilomètres. La ligne relie les lieux dans l'ordre des voyages, qu'il faisait à pied, comme le voulait son ordre ; on n'a pas dessiné les courts séjours à Anagni et à Viterbe, auprès de la cour du pape, ni la maison de Bologne.",
+  "notaFronteras": "La carte montre qui commandait où vers 1260. Au XIIIe siècle, il n'y avait pas d'États aux frontières tracées : il y avait des royaumes faits de seigneuries, et un même territoire pouvait appartenir à un roi et devoir obéissance à un autre. Le Saint-Empire était sans empereur depuis dix ans, et dans le nord de l'Italie c'étaient les villes qui commandaient. Le pape était en outre seigneur des États de l'Église, au centre de l'Italie, même si sa cour n'était presque jamais à Rome. Le sud, avec Naples, était le royaume de Sicile : celui de Frédéric II, puis de son fils Manfred et, à partir de 1266, de Charles d'Anjou, frère du roi de France. Ce qui reste sans couleur (la Castille, l'Aragon, la Hongrie, Venise…) ne compte pas dans la vie de Thomas. Les limites sont indicatives.",
+  "marco": [
+   -5.2,
+   36.5,
+   16.6,
+   52.3
+  ],
+  "fronteras": 1260,
+  "detalle": {
+   "marco": [
+    11.75,
+    40.4,
+    14.7,
+    43
+   ],
+   "en": [
+    0.015,
+    0.485
+   ],
+   "ancho": 0.365
+  },
+  "ruta": [
+   1,
+   2,
+   1,
+   3,
+   4,
+   3,
+   2,
+   5,
+   6,
+   3,
+   2,
+   7
+  ],
+  "rotulos": [
+   {
+    "t": "Royaume de France",
+    "tipo": "pais",
+    "lon": 2.4,
+    "lat": 46.7,
+    "partir": true
+   },
+   {
+    "t": "Saint-Empire",
+    "tipo": "pais",
+    "lon": 10.4,
+    "lat": 49.4,
+    "partir": true
+   },
+   {
+    "t": "Royaume de Sicile",
+    "tipo": "pais",
+    "lon": 14.2,
+    "lat": 38.75,
+    "partir": true
+   },
+   {
+    "t": "Royaume d'Angleterre",
+    "tipo": "menor",
+    "lon": -2.2,
+    "lat": 51.55,
+    "partir": true
+   },
+   {
+    "t": "Aquitaine",
+    "tipo": "menor",
+    "lon": 0.25,
+    "lat": 45
+   },
+   {
+    "t": "États de l'Église",
+    "tipo": "pais",
+    "lon": 12.75,
+    "lat": 42.35,
+    "det": true,
+    "partir": true
+   },
+   {
+    "t": "Royaume de Sicile",
+    "tipo": "pais",
+    "lon": 14,
+    "lat": 42.2,
+    "det": true,
+    "partir": true
+   },
+   {
+    "t": "Mer Tyrrhénienne",
+    "tipo": "mar",
+    "lon": 12.4,
+    "lat": 40.95,
+    "det": true
+   },
+   {
+    "t": "Mer Méditerranée",
+    "tipo": "mar",
+    "lon": 6.3,
+    "lat": 40.3,
+    "partir": true
+   },
+   {
+    "t": "Mer Adriatique",
+    "tipo": "mar",
+    "lon": 15.2,
+    "lat": 43.35,
+    "partir": true
+   }
+  ],
+  "leyenda": [
+   {
+    "t": "Saint-Empire romain germanique (sans empereur de 1250 à 1273)",
+    "tono": 1
+   },
+   {
+    "t": "Royaume de France (Louis IX)",
+    "tono": 4
+   },
+   {
+    "t": "États de l'Église",
+    "tono": 5
+   },
+   {
+    "t": "Royaume de Sicile",
+    "tono": 9
+   },
+   {
+    "t": "Roi d'Angleterre : l'Angleterre et le duché d'Aquitaine",
+    "tono": 3
+   },
+   {
+    "t": "Autres royaumes et villes",
+    "tono": 0
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Roccasecca et le Mont-Cassin",
+    "fechas": "vers 1225-1239 et 1244-1245",
+    "lon": 13.667,
+    "lat": 41.552,
+    "det": true,
+    "t": "Il naît vers 1225 au château de Roccasecca, fils cadet de Landolphe d'Aquin, un noble au service de l'empereur Frédéric II. À cinq ans, on le confie à l'abbaye bénédictine du Mont-Cassin, toute proche, où la famille espère le voir abbé un jour. Il revient au château de force en 1244 : quand il se fait dominicain, ses frères l'enlèvent en chemin et le tiennent enfermé près d'un an pour qu'il change d'avis. Il ne change pas, et on le laisse partir."
+   },
+   {
+    "lugar": "Naples",
+    "fechas": "1239-1244, vers 1259-1261 et 1272-1274",
+    "lon": 14.268,
+    "lat": 40.852,
+    "det": true,
+    "t": "Il étudie les arts à l'université que Frédéric II avait fondée en 1224, la première créée par un roi et non par l'Église. C'est ici qu'il lit Aristote pour la première fois et qu'il rencontre les dominicains, dont il rejoint l'ordre en 1244, contre la volonté de sa famille. Il revient à la fin de sa vie pour organiser un centre d'études et poursuivre la <em>Somme théologique</em>. Le 6 décembre 1273, après une messe, il cesse d'écrire : « Tout ce que j'ai écrit me semble de la paille ». La <em>Somme</em> reste inachevée."
+   },
+   {
+    "lugar": "Paris",
+    "fechas": "1245-1248, 1252-1259 et 1268-1272",
+    "lon": 2.352,
+    "lat": 48.857,
+    "t": "L'université la plus importante de la chrétienté. Il y arrive comme étudiant et a pour maître Albert le Grand. Il y revient comme professeur : il commente les <em>Sentences</em> de Pierre Lombard, écrit <em>L'Être et l'Essence</em> et, en 1256, devient maître en théologie. Lors de son troisième séjour, il discute sur deux fronts : avec les averroïstes, qui lisent Aristote sans se soucier de la foi, et avec les théologiens qui se méfient d'Aristote. C'est ici qu'il écrit une bonne partie de la <em>Somme théologique</em> et ses commentaires d'Aristote."
+   },
+   {
+    "lugar": "Cologne",
+    "fechas": "1248-1252",
+    "lon": 6.958,
+    "lat": 50.938,
+    "t": "Il suit Albert le Grand, qui vient fonder ici le centre d'études des dominicains allemands. Il est son assistant pendant quatre ans et c'est ici qu'il est ordonné prêtre. Il était grand et silencieux, et ses camarades l'appelaient « le bœuf muet » ; selon la tradition, Albert répondit que les mugissements de ce bœuf s'entendraient dans le monde entier."
+   },
+   {
+    "lugar": "Orvieto",
+    "fechas": "1261-1265",
+    "lon": 12.11,
+    "lat": 42.718,
+    "det": true,
+    "t": "Il est professeur au couvent dominicain de cette ville, où réside alors la cour du pape Urbain IV. Il termine la <em>Somme contre les Gentils</em>, pensée pour expliquer la foi par des raisons à ceux qui ne la partagent pas, et compose à la demande du pape la <em>Catena aurea</em>, un commentaire des évangiles fait de textes des Pères de l'Église."
+   },
+   {
+    "lugar": "Rome",
+    "fechas": "1265-1268",
+    "lon": 12.48,
+    "lat": 41.885,
+    "det": true,
+    "t": "L'ordre le charge d'ouvrir un centre d'études au couvent de Sainte-Sabine, sur l'Aventin. Mécontent des manuels destinés aux débutants, il commence en 1266 son propre ouvrage d'ensemble : la <em>Somme théologique</em>, où se trouvent les cinq voies pour démontrer l'existence de Dieu."
+   },
+   {
+    "lugar": "Fossanova",
+    "fechas": "1274",
+    "lon": 13.196,
+    "lat": 41.438,
+    "det": true,
+    "t": "Le pape l'appelle au concile de Lyon. Il quitte Naples en plein hiver, déjà malade, et au bout de quelques jours il ne peut plus continuer. On le porte à l'abbaye cistercienne de Fossanova, où il meurt le 7 mars 1274, à environ quarante-neuf ans. Trois ans plus tard, l'évêque de Paris condamne 219 thèses, dont certaines étaient les siennes ; en 1323, l'Église le déclare saint."
+   }
+  ]
  }
 };

@@ -29,7 +29,7 @@
   function exportAll() {
     var datos = collect();
     var n = Object.keys(datos).length;
-    if (!n) { alert("Todavía no hay progreso guardado en este navegador que exportar."); return; }
+    if (!n) { alert("Il n’y a pas encore de progression enregistrée dans ce navigateur à exporter."); return; }
     var data = { app: "aula-filosofia-progreso", version: 1, exportado: new Date().toISOString(), datos: datos };
     try {
       var blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json;charset=utf-8" });
@@ -46,18 +46,18 @@
     rd.onload = function () {
       var data; try { data = JSON.parse(rd.result); } catch (e) { alert("Le fichier n’est pas un JSON valide."); return; }
       var datos = (data && data.datos && typeof data.datos === "object") ? data.datos : null;
-      if (!datos) { alert("El archivo no es un progreso de Aula de Filosofía."); return; }
+      if (!datos) { alert("Le fichier n’est pas une progression de Salle de philosophie."); return; }
       var keys = Object.keys(datos).filter(isProgressKey);
-      if (!keys.length) { alert("El archivo no contiene progreso reconocible."); return; }
-      if (!confirm("Se sustituirá el progreso de este navegador por el del archivo (partidas, marcas, historiales y tarjetas).\n\n" +
-                   keys.length + " apartado(s). ¿Continuar?")) return;
+      if (!keys.length) { alert("Le fichier ne contient aucune progression reconnaissable."); return; }
+      if (!confirm("La progression de ce navigateur sera remplacée par celle du fichier (parties, scores, historiques et cartes).\n\n" +
+                   keys.length + " rubrique(s). Continuer ?")) return;
       var ok = 0;
       keys.forEach(function (k) {
         var v = datos[k];
         try { JSON.parse(v); localStorage.setItem(k, v); ok++; }   // solo si el valor es JSON válido
         catch (e) {}
       });
-      alert("Importado. Se han restaurado " + ok + " apartado(s). La página se recargará para aplicarlo.");
+      alert("Importé. " + ok + " rubrique(s) restaurée(s). La page va se recharger pour l’appliquer.");
       try { location.reload(); } catch (e) {}
     };
     rd.onerror = function () { alert("Impossible de lire le fichier."); };
@@ -88,11 +88,11 @@
     var box = document.createElement("div");
     box.className = "progreso-box";
     box.innerHTML =
-      '<span class="progreso-h">💾 Mi progreso</span>' +
-      '<button class="progreso-btn" id="progExport" title="Descarga en un solo archivo JSON todo tu progreso de los juegos y el estudio, para guardarlo o llevarlo a otro equipo">⬇️ Exportar todo mi progreso</button>' +
-      '<button class="progreso-btn" id="progImport" title="Restaura tu progreso desde un archivo exportado (sustituye el de este navegador)">⬆️ Importar</button>' +
+      '<span class="progreso-h">💾 Ma progression</span>' +
+      '<button class="progreso-btn" id="progExport" title="Télécharge dans un seul fichier JSON toute ta progression dans les jeux et l’étude, pour la conserver ou l’emporter sur un autre appareil">⬇️ Exporter toute ma progression</button>' +
+      '<button class="progreso-btn" id="progImport" title="Restaure ta progression à partir d’un fichier exporté (remplace celle de ce navigateur)">⬆️ Importer</button>' +
       '<input type="file" id="progFile" accept="application/json,.json" style="display:none">' +
-      '<p class="progreso-note">Reúne tus partidas de La República, las marcas e historiales de Parejas, Eudaimonía, Reto y Cuestionarios y las tarjetas que dominas. Se guarda en este navegador; expórtalo para no perderlo o llevarlo a otro equipo.</p>';
+      '<p class="progreso-note">Elle rassemble tes parties de La République, les scores et historiques de Paires, Eudaimonia, Défi et Quiz, et les cartes que tu maîtrises. Elle est enregistrée dans ce navigateur ; exporte-la pour ne pas la perdre ou pour l’emporter sur un autre appareil.</p>';
     footer.appendChild(box);
     document.getElementById("progExport").addEventListener("click", exportAll);
     var imp = document.getElementById("progImport"), fi = document.getElementById("progFile");

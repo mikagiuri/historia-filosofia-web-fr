@@ -433,7 +433,7 @@ const DECKS = {
    [
     "💡",
     "« La raison et la foi conduisent toutes deux à la vérité ; il ne peut y avoir d'opposition entre le vrai révélé et le vrai démontré. »",
-    "Averroès — La double vérité (Tahafut al-Tahafut I)"
+    "Averroès — La vérité ne contredit pas la vérité (Tahafut al-Tahafut I)"
    ],
    [
     "💡",
@@ -11454,7 +11454,7 @@ const QUIZZES = {
     "o": [
      "Avec la synthèse de la foi et de la raison de Thomas d'Aquin.",
      "Avec le « crois pour comprendre » d'Augustin.",
-     "Avec la double vérité d'Averroès.",
+     "Avec la « double vérité » attribuée à Averroès.",
      "Avec le « je crois parce que c'est absurde » de Tertullien."
     ],
     "a": 3,
@@ -11598,10 +11598,10 @@ const QUIZZES = {
      "Le « crois pour comprendre » d'Augustin.",
      "La collaboration thomiste entre foi et raison.",
      "Le « je crois parce que c'est absurde » de Tertullien.",
-     "La double vérité d'Averroès."
+     "La « double vérité » attribuée à Averroès."
     ],
     "a": 3,
-    "fb": "La double vérité d'Averroès admet une vérité pour la foi et une autre pour la raison, même si elles ne coïncident pas."
+    "fb": "La « double vérité » attribuée à Averroès par ses disciples latins admet une vérité pour la foi et une autre pour la raison, même si elles ne coïncident pas."
    },
    {
     "q": "Pourquoi la création chrétienne suppose-t-elle un Dieu personnel et non un principe impersonnel ?",
@@ -11703,7 +11703,7 @@ const QUIZZES = {
     "fb": "C'est la thèse de Plotin ; Augustin la corrige en affirmant que la matière, créée par Dieu, est bonne."
    },
    {
-    "q": "Qu'est-ce qui distingue la position de Thomas d'Aquin de la double vérité d'Averroès ?",
+    "q": "Qu'est-ce qui distingue la position de Thomas d'Aquin de la « double vérité » attribuée à Averroès ?",
     "o": [
      "Pour Thomas, il n'y a pas deux vérités : foi et raison collaborent.",
      "Thomas admet deux vérités opposées, une par domaine.",
@@ -11711,12 +11711,12 @@ const QUIZZES = {
      "Thomas soutient que la raison n'atteint rien de Dieu."
     ],
     "a": 0,
-    "fb": "Averroès admet une vérité pour la foi et une autre pour la raison ; Thomas soutient que les deux collaborent et que la raison prépare et défend la foi."
+    "fb": "La « double vérité » attribuée à Averroès admet une vérité pour la foi et une autre pour la raison ; Thomas soutient que les deux collaborent et que la raison prépare et défend la foi."
    },
    {
     "q": "Une catéchiste explique qu'il faut d'abord accepter la foi et qu'ensuite la raison aide à comprendre ce que l'on croit. Quelle position suit-elle ?",
     "o": [
-     "La double vérité d'Averroès.",
+     "La « double vérité » attribuée à Averroès.",
      "La séparation d'Ockham.",
      "Le « je crois parce que c'est absurde » de Tertullien.",
      "Le « crois pour comprendre » d'Augustin."

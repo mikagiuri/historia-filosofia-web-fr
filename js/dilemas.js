@@ -347,7 +347,7 @@ const DILEMAS = [
   ],
   "debate": {
    "epoca": "Siglo XVII",
-   "texto": "« Comme je désirais m'occuper uniquement de la recherche de la vérité, je pensai qu'il fallait que je rejetasse comme absolument faux tout ce en quoi je pourrais imaginer le moindre doute, afin de voir s'il ne resterait pas, après cela, quelque chose dans ma créance qui fût entièrement indubitable. »",
+   "texto": "« […] je désirais vaquer seulement à la recherche de la vérité, je pensai qu'il fallait […] que je rejetasse comme absolument faux tout ce en quoi je pourrais imaginer le moindre doute, afin de voir s'il ne resterait point, après cela, quelque chose en ma créance qui fût entièrement indubitable. »",
    "fuente": "Descartes, Discours de la méthode, IV (1637).",
    "unidad": "hf-racionalismo"
   },

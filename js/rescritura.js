@@ -55,7 +55,7 @@ const RESCRITURA_TEXTOS = [
   "id": "descartes",
   "autor": "René Descartes",
   "obra": "<em>Discours de la méthode</em>, première partie (1637)",
-  "original": "Le bon sens est la chose du monde la mieux partagée, car chacun pense en être si bien pourvu que même ceux qui sont les plus difficiles à contenter en tout le reste n'ont pas coutume d'en désirer plus qu'ils n'en ont. La diversité de nos opinions ne vient pas de ce que les uns sont plus raisonnables que les autres, mais seulement de ce que nous conduisons nos pensées par des voies différentes et ne considérons pas les mêmes choses.",
+  "original": "Le bon sens est la chose du monde la mieux partagée, car chacun pense en être si bien pourvu que ceux même qui sont les plus difficiles à contenter en toute autre chose n'ont point coutume d'en désirer plus qu'ils en ont. La diversité de nos opinions ne vient pas de ce que les uns sont plus raisonnables que les autres, mais seulement de ce que nous conduisons nos pensées par diverses voies et ne considérons pas les mêmes choses.",
   "terminos": [
    "bon sens",
    "opinions"
@@ -68,7 +68,7 @@ const RESCRITURA_TEXTOS = [
    },
    {
     "tipo": "copia",
-    "texto": "Le bon sens est la chose du monde la mieux partagée, parce que chacun pense en être bien pourvu. La diversité de nos opinions ne vient pas de ce que les uns sont plus raisonnables que les autres, mais de ce que nous conduisons nos pensées par des voies différentes.",
+    "texto": "Le bon sens est la chose du monde la mieux partagée, car chacun pense en être si bien pourvu. La diversité de nos opinions ne vient pas de ce que les uns sont plus raisonnables que les autres, mais seulement de ce que nous conduisons nos pensées par des voies différentes.",
     "porque": "C'est une mosaïque : elle colle des morceaux littéraux de l'original et supprime quelques mots. Supprimer des mots, ce n'est pas réécrire."
    },
    {

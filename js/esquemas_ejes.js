@@ -18,7 +18,7 @@ const EA_EJES = {
      "Les présocratiques cherchent une explication rationnelle du cosmos ; Aristote définit, classe et recherche les causes.",
      "Argumenter à partir de prémisses et repérer les sophismes ; principe de charité ; délimiter la question, clarifier les concepts et construire une position raisonnée.",
      "Historicité : toute pensée naît située dans une époque, une société et une culture ; il existe des questions universelles qui reviennent.",
-     "Socrate et Platon travaillent la justice et la vérité par le dialogue : questionner, réfuter et s'élever jusqu'aux Idées.",
+     "Honnêteté dans la discussion : reconstruire la version la plus solide de l'auteur avant de le critiquer (sans pour autant lui donner raison) et examiner ses propres faiblesses et les positions contraires.",
      "Le canon n'est pas neutre : des rapports de pouvoir patriarcaux et colonialistes ont laissé de côté des femmes et des penseurs non européens.",
      "Chaque époque a sa méthode et son genre : quaestio et disputatio médiévales, doute méthodique, critique, généalogie, herméneutique."
     ]
@@ -149,7 +149,7 @@ const EA_EJES = {
     "c": [
      "Tertullien, Augustin d'Hippone, Avicenne, Averroès, Thomas d'Aquin et Guillaume d'Ockham.",
      "Augustin : Dieu est la Vérité même, trouvée à l'intérieur ; Avicenne et Thomas : Dieu, être nécessaire en qui coïncident essence et existence ; cinq voies a posteriori.",
-     "De « je crois parce que c'est absurde » (Tertullien) et « crois pour comprendre » (Augustin) à la collaboration de Thomas et à la séparation d'Ockham ; Averroès : double vérité.",
+     "De « je crois parce que c'est absurde » (Tertullien) et « crois pour comprendre » (Augustin) à la collaboration de Thomas et à la séparation d'Ockham ; Averroès : « double vérité », selon la lecture de ses disciples latins.",
      "Augustin : le mal est privation de bien et naît d'une volonté désordonnée ; Thomas : l'âme est la forme du corps (hylémorphisme) ; Avicenne : l'homme volant.",
      "Augustin : deux cités, aucun empire ne remplace le sens ultime de l'être humain ; Thomas : loi naturelle que la raison découvre ; Ockham : limites du pouvoir du pape.",
      "Les cinq voies partent de l'expérience : mouvement, causes, contingence, degrés et ordre ; rasoir d'Ockham ; Avicenne, « prince des médecins », et son Canon.",

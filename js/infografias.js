@@ -98,7 +98,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Portrait : Frans Hals (domaine public)"
+  "foot": "SALLE DE PHILOSOPHIE · Portrait : Frans Hals (domaine public)"
  },
  "hf-nietzsche": {
   "subject": "hf",
@@ -198,7 +198,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Portrait : domaine public"
+  "foot": "SALLE DE PHILOSOPHIE · Portrait : domaine public"
  },
  "hf-platon": {
   "subject": "hf",
@@ -280,7 +280,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Portrait : Raphaël, « L'École d'Athènes » (domaine public)"
+  "foot": "SALLE DE PHILOSOPHIE · Portrait : Raphaël, « L'École d'Athènes » (domaine public)"
  },
  "hf-aristoteles": {
   "subject": "hf",
@@ -380,7 +380,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Portrait : Raphaël, « L'École d'Athènes » (domaine public)"
+  "foot": "SALLE DE PHILOSOPHIE · Portrait : Raphaël, « L'École d'Athènes » (domaine public)"
  },
  "hf-kant": {
   "subject": "hf",
@@ -483,7 +483,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Portrait : domaine public"
+  "foot": "SALLE DE PHILOSOPHIE · Portrait : domaine public"
  },
  "hf-marx": {
   "subject": "hf",
@@ -583,7 +583,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Portrait : domaine public"
+  "foot": "SALLE DE PHILOSOPHIE · Portrait : domaine public"
  },
  "hf-hume": {
   "subject": "hf",
@@ -686,7 +686,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Portrait : Allan Ramsay (domaine public)"
+  "foot": "SALLE DE PHILOSOPHIE · Portrait : Allan Ramsay (domaine public)"
  },
  "hf-locke": {
   "subject": "hf",
@@ -789,7 +789,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Portrait : Godfrey Kneller (domaine public)"
+  "foot": "SALLE DE PHILOSOPHIE · Portrait : Godfrey Kneller (domaine public)"
  },
  "hf-hobbes": {
   "subject": "hf",
@@ -876,7 +876,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Portrait : J. M. Wright (domaine public)"
+  "foot": "SALLE DE PHILOSOPHIE · Portrait : J. M. Wright (domaine public)"
  },
  "hf-rousseau": {
   "subject": "hf",
@@ -979,7 +979,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Portrait : M. Q. de La Tour (domaine public)"
+  "foot": "SALLE DE PHILOSOPHIE · Portrait : M. Q. de La Tour (domaine public)"
  },
  "hf-hegel": {
   "subject": "hf",
@@ -1066,7 +1066,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Portrait : J. Schlesinger, 1831 (domaine public)"
+  "foot": "SALLE DE PHILOSOPHIE · Portrait : J. Schlesinger, 1831 (domaine public)"
  },
  "hf-maquiavelo": {
   "subject": "hf",
@@ -1169,7 +1169,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Portrait : Santi di Tito (domaine public)"
+  "foot": "SALLE DE PHILOSOPHIE · Portrait : Santi di Tito (domaine public)"
  },
  "hf-spinoza": {
   "subject": "hf",
@@ -1272,7 +1272,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Portrait : domaine public"
+  "foot": "SALLE DE PHILOSOPHIE · Portrait : domaine public"
  },
  "hf-agustin": {
   "subject": "hf",
@@ -1375,7 +1375,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Portrait : Philippe de Champaigne (domaine public)"
+  "foot": "SALLE DE PHILOSOPHIE · Portrait : Philippe de Champaigne (domaine public)"
  },
  "hf-tomas": {
   "subject": "hf",
@@ -1478,7 +1478,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Portrait : Carlo Crivelli (domaine public)"
+  "foot": "SALLE DE PHILOSOPHIE · Portrait : Carlo Crivelli (domaine public)"
  },
  "hf-presocraticos": {
   "subject": "hf",
@@ -1581,7 +1581,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Portrait : Démocrite, gravure (domaine public)"
+  "foot": "SALLE DE PHILOSOPHIE · Portrait : Démocrite, gravure (domaine public)"
  },
  "hf-socrates": {
   "subject": "hf",
@@ -1684,7 +1684,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Portrait : Socrate, gravure (domaine public)"
+  "foot": "SALLE DE PHILOSOPHIE · Portrait : Socrate, gravure (domaine public)"
  },
  "hf-helenismo": {
   "subject": "hf",
@@ -1787,7 +1787,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Portrait : buste d'Épicure (domaine public)"
+  "foot": "SALLE DE PHILOSOPHIE · Portrait : buste d'Épicure (domaine public)"
  },
  "hf-freud": {
   "subject": "hf",
@@ -1889,7 +1889,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Histoire de la philosophie"
+  "foot": "SALLE DE PHILOSOPHIE · Histoire de la philosophie"
  },
  "hf-arendt": {
   "subject": "hf",
@@ -1991,7 +1991,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Histoire de la philosophie"
+  "foot": "SALLE DE PHILOSOPHIE · Histoire de la philosophie"
  },
  "hf-sartre": {
   "subject": "hf",
@@ -2093,7 +2093,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Histoire de la philosophie"
+  "foot": "SALLE DE PHILOSOPHIE · Histoire de la philosophie"
  },
  "hf-beauvoir": {
   "subject": "hf",
@@ -2195,7 +2195,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Histoire de la philosophie"
+  "foot": "SALLE DE PHILOSOPHIE · Histoire de la philosophie"
  },
  "hf-posmodernidad": {
   "subject": "hf",
@@ -2297,7 +2297,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Histoire de la philosophie"
+  "foot": "SALLE DE PHILOSOPHIE · Histoire de la philosophie"
  },
  "hf-schopenhauer": {
   "subject": "hf",
@@ -2400,6 +2400,6 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Portrait : domaine public"
+  "foot": "SALLE DE PHILOSOPHIE · Portrait : domaine public"
  }
 };

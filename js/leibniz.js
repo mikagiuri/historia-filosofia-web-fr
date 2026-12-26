@@ -109,7 +109,7 @@ const LEIBNIZ = {
    {
     "y": "1686",
     "t": "<em>Generales inquisitiones de analysi notionum et veritatum</em>",
-    "d": "Son calcul logique le plus complet. Il y défend que, dans toute vérité, le prédicat est contenu dans le sujet : dire « Tout S est P », c'est dire que la notion de S contient celle de P."
+    "d": "Son calcul logique le plus complet. Il y soutient que, dans toute vérité, le prédicat est contenu dans le sujet : dire « Tout S est P », c'est dire que la notion de S contient celle de P."
    },
    {
     "y": "vers 1686",

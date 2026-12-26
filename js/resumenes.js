@@ -525,7 +525,7 @@ const RESUMENES = [
         "t": "Monarchie, aristocratie, république"
        },
        {
-        "t": "Tyrannie, oligarchie, démagogie"
+        "t": "Tyrannie, oligarchie, démocratie (ou démagogie)"
        }
       ]
      },
@@ -678,7 +678,7 @@ const RESUMENES = [
    {
     "heading": "Tertullien",
     "items": [],
-    "d": "« Je crois parce que c'est absurde » : la foi n'a pas besoin de la raison."
+    "d": "« Je crois parce que c'est absurde » (phrase qu'on lui attribue) : la foi n'a pas besoin de la raison."
    },
    {
     "heading": "Augustin",
@@ -697,7 +697,7 @@ const RESUMENES = [
    {
     "heading": "Averroès",
     "items": [],
-    "d": "Double vérité : l'une pour la foi et l'autre pour la raison."
+    "d": "On lui attribue la « double vérité » (l'une pour la foi et l'autre pour la raison), mais il soutenait que la vérité est une."
    },
    {
     "heading": "Thomas d'Aquin",
@@ -821,7 +821,7 @@ const RESUMENES = [
      },
      {
       "t": "L'expérience : les impressions",
-      "d": "Il n'y a pas d'idées innées ; toute idée copie une impression."
+      "d": "Il n'y a pas d'idées innées ; toute idée simple copie une impression."
      }
     ]
    },

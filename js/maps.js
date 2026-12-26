@@ -94,7 +94,7 @@ const MAPS = {
   "subject": "hf",
   "tema": "Histoire de la philosophie · Politique antique",
   "title": "Le débat politique classique",
-  "md": "# Politique classique\n## Platon — la cité juste (utopie)\n- La *polis* reflète les **trois parties de l'âme**\n- **Trois classes** — producteurs, gardiens et gouvernants\n- **Roi philosophe** : gouverne celui qui connaît le **Bien**\n- **Critique de la démocratie** — le savoir ne se vote pas\n## Aristote — politique réaliste\n- L'être humain est un **animal politique** (*zoon politikón*)\n- La *polis* est **naturelle**, antérieure à l'individu\n- **Formes pures** — monarchie, aristocratie, république (*politeia*)\n- **Formes corrompues** — tyrannie, oligarchie, démagogie\n- La **république** (classe moyenne) est la plus stable\n## Contraste\n- Platon — État **idéal** régi par le savoir\n- Aristote — le meilleur gouvernement **possible**, empirique et modéré"
+  "md": "# Politique classique\n## Platon — la cité juste (utopie)\n- La *polis* reflète les **trois parties de l'âme**\n- **Trois classes** — producteurs, gardiens et gouvernants\n- **Roi philosophe** : gouverne celui qui connaît le **Bien**\n- **Critique de la démocratie** — le savoir ne se vote pas\n## Aristote — politique réaliste\n- L'être humain est un **animal politique** (*zoon politikón*)\n- La *polis* est **naturelle**, antérieure à l'individu\n- **Formes pures** — monarchie, aristocratie, république (*politeia*)\n- **Formes corrompues** — tyrannie, oligarchie, démocratie (ou démagogie)\n- La **république** (classe moyenne) est la plus stable\n## Contraste\n- Platon — État **idéal** régi par le savoir\n- Aristote — le meilleur gouvernement **possible**, empirique et modéré"
  },
  "map-renacimiento": {
   "subject": "hf",

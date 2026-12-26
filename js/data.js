@@ -1368,7 +1368,7 @@ const DECKS = {
    [
     "🧠",
     "Morale par provision",
-    "Les règles de Descartes pendant qu'il doute : obéir aux lois et aux coutumes, être ferme, et changer ses désirs plutôt que l'ordre du monde."
+    "Les règles de Descartes pendant qu'il doute : obéir aux lois et aux coutumes, être ferme, changer ses désirs plutôt que l'ordre du monde et consacrer sa vie à cultiver sa raison."
    ],
    [
     "🧠",
@@ -1787,7 +1787,7 @@ const DECKS = {
    [
     "🎭",
     "Démagogie",
-    "Dégénérescence de la démocratie : flatter le peuple pour son propre pouvoir."
+    "Flatter le peuple pour son propre pouvoir. C'est le nom que les manuels donnent souvent à la dégénérescence de la république, qu'Aristote appelle « démocratie »."
    ],
    [
     "🗳️",
@@ -2735,7 +2735,7 @@ const QUIZZES = {
      "a écrit le premier traité de logique.",
      "a cherché l'arkhé ou principe de toutes choses et a donné une réponse non mythologique : l'eau.",
      "a fondé la démocratie à Athènes.",
-     "a défendu que l'arkhé est l'air, qui se condense et se raréfie."
+     "a soutenu que l'arkhé est l'air, qui se condense et se raréfie."
     ],
     "a": 1,
     "fb": "Il a cherché l'arkhé et a répondu par un principe naturel, non mythologique : l'eau."
@@ -4957,7 +4957,7 @@ const QUIZZES = {
      "À démontrer que la culture ne façonne pas le désir.",
      "À remplacer entièrement l'économie par la psychanalyse.",
      "À examiner le désir et le refoulement aussi dans l'organisation de la société capitaliste.",
-     "À défendre que la liberté équivaut au choix de consommation."
+     "À soutenir que la liberté équivaut au choix de consommation."
     ],
     "a": 2,
     "fb": "Marcuse croise Freud et Marx pour examiner le désir et la répression excédentaire aussi dans l'organisation de la société capitaliste."
@@ -4965,7 +4965,7 @@ const QUIZZES = {
    {
     "q": "Quel est l'un des principaux apports de Habermas ?",
     "o": [
-     "Défendre que le langage n'a pas d'importance en politique.",
+     "Soutenir que le langage n'a pas d'importance en politique.",
      "Écarter la démocratie délibérative.",
      "Dire que la raison est toujours un pur contrôle technique.",
      "Concevoir la raison communicative et l'espace public comme reconstruction de la théorie critique."
@@ -5448,7 +5448,7 @@ const QUIZZES = {
     "q": "Pourquoi l'éthique du care est-elle importante ?",
     "o": [
      "Parce qu'elle dit que les droits juridiques sont inutiles.",
-     "Parce qu'elle défend que la liberté n'existe que sur le marché.",
+     "Parce qu'elle soutient que la liberté n'existe que sur le marché.",
      "Parce qu'elle démontre que le genre est naturel et immuable.",
      "Parce qu'elle montre que sous l'autonomie abstraite il y a de l'interdépendance et un travail invisible."
     ],
@@ -5721,9 +5721,9 @@ const QUIZZES = {
    {
     "q": "Quel problème politique la mort de Socrate ouvre-t-elle à Platon ?",
     "o": [
-     "Si l'*arkhé* de la nature est ou non l'eau.",
+     "Si l'arkhé de la nature est ou non l'eau.",
      "Que la cité peut fausser la justice par l'opinion et la persuasion.",
-     "Que le mythe doit être placé au-dessus du *logos*.",
+     "Que le mythe doit être placé au-dessus du logos.",
      "Que la connaissance s'obtient uniquement par les sens."
     ],
     "a": 1,
@@ -5744,7 +5744,7 @@ const QUIZZES = {
     "q": "Dans l'allégorie de la caverne, que représente le soleil ?",
     "o": [
      "L'Idée du Bien.",
-     "La *doxa* ou opinion courante.",
+     "La doxa ou opinion courante.",
      "Les désirs du corps.",
      "La dégénérescence de la démocratie."
     ],
@@ -5752,15 +5752,15 @@ const QUIZZES = {
     "fb": "Dans la caverne, le soleil symbolise l'Idée du Bien, principe suprême qui, comme la lumière, rend intelligibles les autres Idées."
    },
    {
-    "q": "Qu'est-ce qui distingue la *doxa* et l'*épistémè* ?",
+    "q": "Qu'est-ce qui distingue la doxa et l'épistémè ?",
     "o": [
-     "La *doxa* est le Bien et l'*épistémè* le corps.",
-     "La *doxa* est le savoir mathématique ; l'*épistémè*, l'opinion des sens.",
+     "La doxa est le Bien et l'épistémè le corps.",
+     "La doxa est le savoir mathématique ; l'épistémè, l'opinion des sens.",
      "Pour Platon, les deux sont la même chose.",
-     "La *doxa* est une opinion changeante ; l'*épistémè*, une connaissance solide des Idées."
+     "La doxa est une opinion changeante ; l'épistémè, une connaissance solide des Idées."
     ],
     "a": 3,
-    "fb": "La *doxa* est une opinion changeante liée aux sens et aux apparences, tandis que l'*épistémè* est la connaissance solide que la raison atteint en comprenant les Idées."
+    "fb": "La doxa est une opinion changeante liée aux sens et aux apparences, tandis que l'épistémè est la connaissance solide que la raison atteint en comprenant les Idées."
    },
    {
     "q": "Qu'est-ce que la justice dans le modèle platonicien de l'âme ?",
@@ -5774,7 +5774,7 @@ const QUIZZES = {
     "fb": "La justice de l'âme est l'harmonie qui naît lorsque chaque partie — rationnelle, irascible et appétitive — remplit sa fonction avec ordre sous la conduite de la raison."
    },
    {
-    "q": "Quel est le fondement de la doctrine de la réminiscence (*anamnèse*) ?",
+    "q": "Quel est le fondement de la doctrine de la réminiscence (anamnèse) ?",
     "o": [
      "Que l'âme a contemplé les Idées avant de s'incarner et que connaître, c'est s'en souvenir.",
      "Que connaître, c'est accumuler des données nouvelles sans rapport avec l'expérience.",
@@ -5782,7 +5782,7 @@ const QUIZZES = {
      "Que les sens suffisent pour le vrai savoir."
     ],
     "a": 0,
-    "fb": "Comme l'âme est immortelle et a contemplé les Idées avant son incarnation, connaître, c'est se rappeler ce qu'elle savait déjà (*anamnèse*), et non découvrir pour la première fois."
+    "fb": "Comme l'âme est immortelle et a contemplé les Idées avant son incarnation, connaître, c'est se rappeler ce qu'elle savait déjà (anamnèse), et non découvrir pour la première fois."
    },
    {
     "q": "Quelles trois parties Platon distinguait-il dans l'âme ?",
@@ -5815,7 +5815,7 @@ const QUIZZES = {
      "L'abandon de toute éducation."
     ],
     "a": 0,
-    "fb": "L'ascension vers la lumière représente l'éducation (*paideia*) comme ascension de l'âme depuis le monde des ombres jusqu'au monde intelligible et au Bien (le Soleil)."
+    "fb": "L'ascension vers la lumière représente l'éducation (paideia) comme ascension de l'âme depuis le monde des ombres jusqu'au monde intelligible et au Bien (le Soleil)."
    },
    {
     "q": "Quel problème politique la condamnation de Socrate pose-t-elle à Platon ?",
@@ -5885,10 +5885,10 @@ const QUIZZES = {
      "Parce que toute connaissance est un souvenir du monde des Idées.",
      "Parce que l'âme est entièrement séparée du corps.",
      "Parce que le bonheur est un simple plaisir privé.",
-     "Parce que la vie bonne se développe dans les conditions de la *polis* et dans l'éducation à la vertu."
+     "Parce que la vie bonne se développe dans les conditions de la polis et dans l'éducation à la vertu."
     ],
     "a": 3,
-    "fb": "Éthique et politique sont inséparables parce que la vie bonne et la vertu ne se cultivent que dans les conditions et l'éducation qu'offre la *polis*."
+    "fb": "Éthique et politique sont inséparables parce que la vie bonne et la vertu ne se cultivent que dans les conditions et l'éducation qu'offre la polis."
    },
    {
     "q": "Quelles sont les quatre causes dans le système d'Aristote ?",
@@ -5921,7 +5921,7 @@ const QUIZZES = {
      "En la répétition d'actions arbitraires."
     ],
     "a": 0,
-    "fb": "La vertu éthique est une habitude sélective qui choisit le juste milieu entre l'excès et le défaut, mesure que détermine la prudence (*phronèsis*)."
+    "fb": "La vertu éthique est une habitude sélective qui choisit le juste milieu entre l'excès et le défaut, mesure que détermine la prudence (phronèsis)."
    },
    {
     "q": "En quel sens Aristote critique-t-il le fait de situer les Idées « à part » des choses ?",
@@ -5978,7 +5978,7 @@ const QUIZZES = {
     "q": "Quel contraste y a-t-il entre la connaissance platonicienne et la connaissance aristotélicienne ?",
     "o": [
      "Platon souligne l'ascension dialectique ; Aristote, l'expérience et l'abstraction.",
-     "Tous deux défendent que la connaissance des sens est suffisante.",
+     "Tous deux soutiennent que la connaissance des sens est suffisante.",
      "Platon situe les formes dans les choses ; Aristote, dans le monde des Idées.",
      "Tous deux séparent entièrement la politique de la connaissance."
     ],
@@ -6063,7 +6063,7 @@ const QUIZZES = {
     "o": [
      "Que la vertu n'est qu'un exercice du corps.",
      "Que connaître véritablement le bien oriente vers le bien agir.",
-     "Que l'*eudaimonia* est le plaisir d'un moment.",
+     "Que l'eudaimonia est le plaisir d'un moment.",
      "Que la politique doit être séparée de l'éthique."
     ],
     "a": 1,
@@ -6092,7 +6092,7 @@ const QUIZZES = {
     "fb": "Les vertus éthiques aristotéliciennes naissent de l'habitude, c'est-à-dire de la répétition d'actions adéquates et mesurées, et non du simple savoir théorique."
    },
    {
-    "q": "Qu'est-ce que l'*eudaimonia* ?",
+    "q": "Qu'est-ce que l'eudaimonia ?",
     "o": [
      "L'opinion courante.",
      "La vie bonne ou l'épanouissement humain.",
@@ -6100,10 +6100,10 @@ const QUIZZES = {
      "Un régime politique corrompu."
     ],
     "a": 1,
-    "fb": "L'*eudaimonia* est la vie bonne ou épanouissement plein, activité de toute une vie conforme à la raison, et non un plaisir momentané."
+    "fb": "L'eudaimonia est la vie bonne ou épanouissement plein, activité de toute une vie conforme à la raison, et non un plaisir momentané."
    },
    {
-    "q": "Qu'est-ce que la *phronèsis* ?",
+    "q": "Qu'est-ce que la phronèsis ?",
     "o": [
      "La prudence pratique.",
      "L'immortalité de l'âme.",
@@ -6111,7 +6111,7 @@ const QUIZZES = {
      "La dégénérescence de la démocratie."
     ],
     "a": 0,
-    "fb": "La *phronèsis* est la prudence pratique, la vertu qui délibère sur ce qui est adéquat dans chaque situation concrète."
+    "fb": "La phronèsis est la prudence pratique, la vertu qui délibère sur ce qui est adéquat dans chaque situation concrète."
    },
    {
     "q": "Quelles conséquences a le fait de soutenir que personne ne fait le mal volontairement (Socrate) ?",
@@ -6147,7 +6147,7 @@ const QUIZZES = {
     "fb": "Pour Socrate, la vertu n'est pas un don de naissance, mais le fruit de la connaissance : elle s'apprend en réfléchissant et en examinant ses propres idées."
    },
    {
-    "q": "Qu'est-ce que la « vie bonne » (*eudaimonia*) pour Aristote ?",
+    "q": "Qu'est-ce que la « vie bonne » (eudaimonia) pour Aristote ?",
     "o": [
      "Un plaisir momentané du corps.",
      "L'activité de l'âme conforme à la vertu tout au long d'une vie entière.",
@@ -6155,7 +6155,7 @@ const QUIZZES = {
      "Éviter complètement la vie en communauté."
     ],
     "a": 1,
-    "fb": "L'*eudaimonia* est la fin dernière que l'on recherche pour elle-même : la vie pleine, activité de l'âme conforme à la raison et à la vertu pendant toute une vie."
+    "fb": "L'eudaimonia est la fin dernière que l'on recherche pour elle-même : la vie pleine, activité de l'âme conforme à la raison et à la vertu pendant toute une vie."
    },
    {
     "q": "Que sont les vertus dianoétiques selon Aristote ?",
@@ -6180,7 +6180,7 @@ const QUIZZES = {
     "o": [
      "L'acte et la puissance.",
      "L'expérience et l'abstraction.",
-     "L'ordre de l'âme et la structure de la *polis*.",
+     "L'ordre de l'âme et la structure de la polis.",
      "Le plaisir et l'ataraxie."
     ],
     "a": 2,
@@ -6206,7 +6206,7 @@ const QUIZZES = {
      "Que toutes les formes de gouvernement sont égales."
     ],
     "a": 1,
-    "fb": "Être un animal politique signifie que l'être humain se réalise en communauté et, par le *logos*, délibère sur le juste et l'injuste."
+    "fb": "Être un animal politique signifie que l'être humain se réalise en communauté et, par le logos, délibère sur le juste et l'injuste."
    },
    {
     "q": "Quel est le critère principal d'Aristote pour évaluer les formes de gouvernement ?",
@@ -6220,7 +6220,7 @@ const QUIZZES = {
     "fb": "Aristote juge droites ou corrompues les formes de gouvernement selon qu'elles servent l'intérêt commun ou l'intérêt privé de celui qui commande, et non d'après le nombre de gouvernants."
    },
    {
-    "q": "Qu'est-ce que la *politeia* ?",
+    "q": "Qu'est-ce que la politeia ?",
     "o": [
      "Le gouvernement de l'honneur militaire.",
      "Le pouvoir absolu d'une seule personne.",
@@ -6228,29 +6228,29 @@ const QUIZZES = {
      "Le gouvernement droit du grand nombre, selon la loi et l'intérêt commun."
     ],
     "a": 3,
-    "fb": "La *politeia* est la forme droite du gouvernement du grand nombre, ordonnée par la loi et orientée vers l'intérêt commun."
+    "fb": "La politeia est la forme droite du gouvernement du grand nombre, ordonnée par la loi et orientée vers l'intérêt commun."
    },
    {
     "q": "Quelles formes droites de gouvernement Aristote distingue-t-il ?",
     "o": [
-     "Monarchie, aristocratie et *politeia* (république).",
+     "Monarchie, aristocratie et politeia (république).",
      "Tyrannie, oligarchie et démagogie.",
      "Timocratie, oligarchie et tyrannie.",
      "Seulement monarchie et démocratie."
     ],
     "a": 0,
-    "fb": "Les formes droites qui recherchent le bien commun sont la monarchie (un seul), l'aristocratie (quelques-uns) et la *politeia* ou république (le grand nombre) ; leurs dégénérescences sont la tyrannie, l'oligarchie et la démagogie."
+    "fb": "Les formes droites qui recherchent le bien commun sont la monarchie (un seul), l'aristocratie (quelques-uns) et la politeia ou république (le grand nombre) ; leurs dégénérescences sont la tyrannie, l'oligarchie et la démocratie (ou démagogie)."
    },
    {
-    "q": "Quelle est la dégénérescence de la démocratie selon Aristote ?",
+    "q": "Quelle est la forme déviée de la république (politeia) selon Aristote ?",
     "o": [
-     "La *politeia*.",
-     "La démagogie, qui flatte le peuple pour son propre intérêt.",
+     "La timocratie.",
+     "La démocratie, que les manuels appellent souvent démagogie.",
      "L'aristocratie.",
      "La monarchie."
     ],
     "a": 1,
-    "fb": "La démagogie est la forme corrompue du gouvernement du grand nombre : elle flatte le peuple pour se servir du pouvoir à son profit, au lieu de chercher le bien commun."
+    "fb": "Pour Aristote, la république (politeia) est le gouvernement du grand nombre qui cherche le bien commun ; sa forme déviée, qui ne cherche que l'intérêt des pauvres, est la démocratie."
    },
    {
     "q": "Quel rôle Aristote attribue-t-il à la classe moyenne pour la stabilité politique ?",
@@ -6266,7 +6266,7 @@ const QUIZZES = {
    {
     "q": "En quoi la cité platonicienne idéale diffère-t-elle de celle qu'analyse Aristote ?",
     "o": [
-     "En ce que Platon conçoit une utopie et qu'Aristote part de l'observation des *poleis* réelles.",
+     "En ce que Platon conçoit une utopie et qu'Aristote part de l'observation des poleis réelles.",
      "En ce qu'Aristote conçoit lui aussi une utopie.",
      "En ce que Platon part de l'observation empirique.",
      "En ce que tous deux nient la fonction du philosophe."
@@ -6339,13 +6339,13 @@ const QUIZZES = {
    {
     "q": "Quel est l'un des traits principaux de l'hellénisme ?",
     "o": [
-     "L'affaiblissement de la référence à la *polis* et l'essor du cosmopolitisme.",
+     "L'affaiblissement de la référence à la polis et l'essor du cosmopolitisme.",
      "Développer uniquement la théorie de la cité idéale.",
      "Donner la priorité à l'explication poétique du mythe.",
      "Revenir simplement à la philosophie présocratique."
     ],
     "a": 0,
-    "fb": "L'hellénisme se caractérise par l'affaiblissement de la *polis* comme référence et l'essor d'un horizon cosmopolite."
+    "fb": "L'hellénisme se caractérise par l'affaiblissement de la polis comme référence et l'essor d'un horizon cosmopolite."
    },
    {
     "q": "Que recherche l'épicurisme ?",
@@ -6364,13 +6364,13 @@ const QUIZZES = {
      "Dans le fait d'accepter également n'importe quelle opinion.",
      "Dans l'accumulation de tous les plaisirs.",
      "Dans la distinction entre ce qui dépend de nous et ce qui n'en dépend pas.",
-     "Dans le retour à une petite *polis*."
+     "Dans le retour à une petite polis."
     ],
     "a": 2,
     "fb": "La liberté stoïcienne réside dans l'attitude : distinguer ce qui dépend de nous de ce qui n'en dépend pas, et travailler ses propres jugements."
    },
    {
-    "q": "Qu'est-ce que l'*épochè* ?",
+    "q": "Qu'est-ce que l'épochè ?",
     "o": [
      "Le mélange des quatre éléments de la nature.",
      "Se souvenir de l'âme immortelle.",
@@ -6378,7 +6378,7 @@ const QUIZZES = {
      "Suspendre le jugement face aux certitudes dogmatiques."
     ],
     "a": 3,
-    "fb": "L'*épochè* est la suspension du jugement face aux certitudes dogmatiques, attitude centrale du scepticisme pour atteindre la sérénité."
+    "fb": "L'épochè est la suspension du jugement face aux certitudes dogmatiques, attitude centrale du scepticisme pour atteindre la sérénité."
    },
    {
     "q": "Pourquoi Alexandrie est-elle importante en A10 ?",
@@ -6392,7 +6392,7 @@ const QUIZZES = {
     "fb": "Alexandrie compte comme symbole du savoir cosmopolite : sa Bibliothèque et son Musée ont organisé science et culture dans un monde plus vaste."
    },
    {
-    "q": "Qu'est-ce que l'*eudaimonia* dans l'hellénisme ?",
+    "q": "Qu'est-ce que l'eudaimonia dans l'hellénisme ?",
     "o": [
      "La vie bonne ou bonheur comme fin pour laquelle on vit.",
      "Le plaisir momentané.",
@@ -6400,7 +6400,7 @@ const QUIZZES = {
      "L'opinion courante."
     ],
     "a": 0,
-    "fb": "Les écoles hellénistiques s'occupent de l'*eudaimonia* : comment bien vivre."
+    "fb": "Les écoles hellénistiques s'occupent de l'eudaimonia : comment bien vivre."
    },
    {
     "q": "Qu'est-ce que l'autarcie dans le cynisme ?",
@@ -6422,7 +6422,7 @@ const QUIZZES = {
      "La citoyenneté est exclusive."
     ],
     "a": 0,
-    "fb": "Pour les stoïciens, gouvernés par le *logos*, tous sont citoyens du monde."
+    "fb": "Pour les stoïciens, gouvernés par le logos, tous sont citoyens du monde."
    },
    {
     "q": "Qu'est-ce que le tétrapharmakos d'Épicure ?",
@@ -6544,13 +6544,13 @@ const QUIZZES = {
    {
     "q": "La philosophie occidentale situe habituellement son début dans…",
     "o": [
-     "la Grèce du VIe siècle av. J.-C. (passage du mythe au *logos*).",
+     "la Grèce du VIe siècle av. J.-C. (passage du mythe au logos).",
      "la Rome impériale.",
      "le Moyen Âge.",
      "la Renaissance."
     ],
     "a": 0,
-    "fb": "Avec les présocratiques grecs : du mythe au *logos*."
+    "fb": "Avec les présocratiques grecs : du mythe au logos."
    },
    {
     "q": "Reconnaître l'historicité de sa propre pensée invite à…",
@@ -6645,7 +6645,7 @@ const QUIZZES = {
      "croire sans preuves."
     ],
     "a": 1,
-    "fb": "Douter de tout jusqu'à trouver quelque chose d'indubitable (le *cogito*)."
+    "fb": "Douter de tout jusqu'à trouver quelque chose d'indubitable (le cogito)."
    },
    {
     "q": "La « dialectique » de Hegel comprend la pensée comme…",
@@ -6904,7 +6904,7 @@ const QUIZZES = {
     "fb": "Bentham et Mill : les grands utilitaristes classiques."
    },
    {
-    "q": "La position de Joxe Azurmendi (« relativisme relatif ») défend que…",
+    "q": "La position de Joxe Azurmendi (« relativisme relatif ») soutient que…",
     "o": [
      "tout se vaut.",
      "les valeurs dépendent du contexte, mais cela n'implique pas que « tout se vaut ».",
@@ -6955,7 +6955,7 @@ const QUIZZES = {
     "fb": "Bonne réponse : Je pense, donc je suis."
    },
    {
-    "q": "Les idées innées (*innatae*) sont :",
+    "q": "Les idées innées (innatae) sont :",
     "o": [
      "Dieu et le triangle.",
      "Le soleil et la chaleur.",
@@ -6966,7 +6966,7 @@ const QUIZZES = {
     "fb": "Bonne réponse : Dieu et le triangle."
    },
    {
-    "q": "L'attribut principal de la *res cogitans* est :",
+    "q": "L'attribut principal de la res cogitans est :",
     "o": [
      "La pensée.",
      "L'étendue.",
@@ -7069,7 +7069,7 @@ const QUIZZES = {
      "Hegel"
     ],
     "a": 3,
-    "fb": "La phrase est de G. W. F. Hegel, dans la préface des *Principes de la philosophie du droit*, et elle souligne que chaque philosophie exprime son époque."
+    "fb": "La phrase est de G. W. F. Hegel, dans la préface des Principes de la philosophie du droit, et elle souligne que chaque philosophie exprime son époque."
    },
    {
     "q": "Selon le thème, quel rôle joue l'époque dans la formulation d'une question philosophique ?",
@@ -8684,7 +8684,7 @@ const QUIZZES = {
     "fb": "Les sophistes enseignaient l'art oratoire et la rhétorique pour faire de leurs élèves des citoyens qui réussissent dans la vie publique démocratique."
    },
    {
-    "q": "Les sophistes se présentaient comme des maîtres de l'*aretè*. Que signifie ce terme ?",
+    "q": "Les sophistes se présentaient comme des maîtres de l'aretè. Que signifie ce terme ?",
     "o": [
      "L'égalité des citoyens devant la loi.",
      "La vertu ou l'excellence.",
@@ -9523,7 +9523,7 @@ const QUIZZES = {
     "fb": "Avec Socrate, la question n'est plus « de quoi le monde est-il fait ? », mais « qui suis-je et comment dois-je vivre ? ». Le passage du mythe au logos est antérieur, avec les présocratiques."
    },
    {
-    "q": "Platon défend que l'âme transmigre d'un corps à l'autre jusqu'à se purifier. De quelles traditions hérite-t-il cette idée ?",
+    "q": "Platon soutient que l'âme transmigre d'un corps à l'autre jusqu'à se purifier. De quelles traditions hérite-t-il cette idée ?",
     "o": [
      "De l'atomisme de Leucippe et Démocrite.",
      "Du relativisme des sophistes.",
@@ -10579,7 +10579,7 @@ const QUIZZES = {
      "Les sophistes, qui nient qu'il y ait des lois meilleures que d'autres"
     ],
     "a": 0,
-    "fb": "Aristote défend que le meilleur régime s'adapte à chaque peuple et évite les extrêmes : la politique comme juste milieu."
+    "fb": "Aristote soutient que le meilleur régime s'adapte à chaque peuple et évite les extrêmes : la politique comme juste milieu."
    },
    {
     "q": "Un petit groupe de grands entrepreneurs contrôle le gouvernement et fait voter des lois uniquement pour accroître sa fortune. Selon Aristote, il s'agit d'…",
@@ -11051,7 +11051,7 @@ const QUIZZES = {
     "fb": "Le plaisir épicurien est absence de douleur et de trouble : on préfère le naturel et le simple aux excès qui font ensuite souffrir."
    },
    {
-    "q": "Une association défend qu'une personne réfugiée mérite le même respect que n'importe qui, parce que nous sommes tous citoyens d'un même monde. Quelle idée hellénistique reprend-elle ?",
+    "q": "Une association soutient qu'une personne réfugiée mérite le même respect que n'importe qui, parce que nous sommes tous citoyens d'un même monde. Quelle idée hellénistique reprend-elle ?",
     "o": [
      "L'autarcie des cyniques",
      "Le lathe biosas des épicuriens",
@@ -11220,7 +11220,7 @@ const QUIZZES = {
      "existent dans l'esprit de Dieu comme modèles du créé"
     ],
     "a": 2,
-    "fb": "Abélard défend que les universaux existent comme concepts dans l'esprit : ce ne sont ni des choses séparées ni de simples mots."
+    "fb": "Abélard soutient que les universaux existent comme concepts dans l'esprit : ce ne sont ni des choses séparées ni de simples mots."
    },
    {
     "q": "« Seuls existent les individus ; les universaux sont de simples noms. » Quel penseur médiéval a défendu cette thèse ?",
@@ -11458,7 +11458,7 @@ const QUIZZES = {
      "Avec le « je crois parce que c'est absurde » de Tertullien."
     ],
     "a": 3,
-    "fb": "Tertullien soutient que la foi n'a pas besoin de la raison : « je crois parce que c'est absurde »."
+    "fb": "Tertullien soutient que la foi n'a pas besoin de la raison : « je crois parce que c'est absurde », phrase qu'on lui attribue."
    },
    {
     "q": "À qui correspond la phrase « je crois parce que c'est absurde » ?",
@@ -11469,7 +11469,7 @@ const QUIZZES = {
      "À Averroès."
     ],
     "a": 0,
-    "fb": "C'est la formule de Tertullien, qui exprime que la foi n'a pas besoin de la raison."
+    "fb": "La phrase est attribuée à Tertullien, bien qu'il ne l'ait pas écrite ainsi ; elle exprime que la foi n'a pas besoin de la raison."
    },
    {
     "q": "Que signifie que les cinq voies de Thomas d'Aquin soient des preuves a posteriori ?",
@@ -11590,7 +11590,7 @@ const QUIZZES = {
      "Celle d'Averroès : chaque domaine a sa vérité."
     ],
     "a": 1,
-    "fb": "Thomas défend que foi et raison collaborent : la raison prépare le chemin à la foi et la défend contre ses critiques."
+    "fb": "Thomas soutient que foi et raison collaborent : la raison prépare le chemin à la foi et la défend contre ses critiques."
    },
    {
     "q": "Une chercheuse soutient que quelque chose peut être vrai dans son laboratoire et son contraire dans sa religion, sans que cela la préoccupe. Quelle position cela rappelle-t-il ?",
@@ -11899,7 +11899,7 @@ const QUIZZES = {
    {
     "q": "Qu'ont en commun l'humanisme de la Renaissance et la Réforme protestante ?",
     "o": [
-     "Tous deux défendent que l'Église est la seule interprète de la Bible.",
+     "Tous deux soutiennent que l'Église est la seule interprète de la Bible.",
      "Tous deux proposent l'héliocentrisme comme nouvelle image de l'univers.",
      "Tous deux rejettent toute métaphysique parce qu'elle n'est pas vérifiable empiriquement.",
      "Tous deux renforcent la valeur et l'autonomie de l'individu."
@@ -12341,7 +12341,7 @@ const QUIZZES = {
      "Qu'elle est vraie si elle n'est pas contradictoire"
     ],
     "a": 1,
-    "fb": "Pour Hume, toute idée doit provenir d'une impression ; une idée sans impression préalable est une idée vide."
+    "fb": "Pour Hume, toute idée simple doit provenir d'une impression ; une idée sans impression préalable est une idée vide."
    },
    {
     "q": "Ana affirme que « un triangle a trois angles » serait vrai même s'il n'existait aucun triangle dans le monde. En termes de Hume, cette affirmation est…",
@@ -12418,7 +12418,7 @@ const QUIZZES = {
      "À Anselme, lorsqu'il formule sa preuve ontologique de Dieu"
     ],
     "a": 2,
-    "fb": "La phrase est de Hume, dans le Traité de la nature humaine : la raison ne pousse pas à agir, elle sert les passions."
+    "fb": "La phrase est de Hume, dans le Traité de la nature humaine : la raison seule ne pousse pas à agir, elle sert les passions."
    },
    {
     "q": "À qui correspond la formule « Deus sive Natura » (« Dieu, c'est-à-dire la Nature ») ?",
@@ -13412,7 +13412,7 @@ const QUIZZES = {
    {
     "q": "Le thème situe Hobbes et Locke, auteurs du contrat social, à l'origine du libéralisme. Pourquoi y ont-ils leur place ?",
     "o": [
-     "Parce qu'ils défendent que la société est naturelle, comme Aristote",
+     "Parce qu'ils soutiennent que la société est naturelle, comme Aristote",
      "Parce qu'ils voient la société comme le fruit d'un pacte entre individus",
      "Parce qu'ils fondent la morale sur l'utilité et le plaisir",
      "Parce qu'ils soutiennent que la morale naît de l'instinct social"
@@ -14734,7 +14734,7 @@ const QUIZZES = {
      "Si le savoir provient de la raison ou de l'expérience",
      "Si le pouvoir du roi provient de Dieu ou du peuple",
      "Si un acte est bon en soi ou par ses effets",
-     "Si la nature provient d'un unique *arkhé* ou de plusieurs"
+     "Si la nature provient d'un unique arkhé ou de plusieurs"
     ],
     "a": 2,
     "fb": "À la fin du XVIIIe siècle s'affrontent les éthiques conséquentialistes, qui jugent selon les résultats, et celles du devoir, qui jugent selon l'action elle-même."
@@ -15601,7 +15601,7 @@ const QUIZZES = {
     "o": [
      "Parce qu'il affirme que seule la science offre un point de vue neutre et sûr",
      "Parce qu'il soutient que l'histoire avance vers un but que nous partageons tous",
-     "Parce qu'il défend que la raison dialogique permet un accord universel et définitif",
+     "Parce qu'il soutient que la raison dialogique permet un accord universel et définitif",
      "Parce que, si tout dépend du point de vue, aucun récit ne vaut pour tous"
     ],
     "a": 3,
@@ -15800,7 +15800,7 @@ const QUIZZES = {
      "Toutes deux cherchent un fondement absolu et ferme pour la vérité et la morale",
      "Toutes deux montrent que ce qui paraît naturel naît du pouvoir et de l'histoire",
      "Toutes deux proposent le dialogue sans contrainte comme issue à la crise",
-     "Toutes deux défendent que l'histoire avance vers un but de progrès"
+     "Toutes deux soutiennent que l'histoire avance vers un but de progrès"
     ],
     "a": 1,
     "fb": "Nietzsche montre que les croyances naissent de processus historiques et de pouvoir ; Foucault, que le moi est une construction du pouvoir."
@@ -16590,7 +16590,7 @@ const QUIZZES = {
     "fb": "Unamuno appelle agonie la lutte entre la raison, qui nie l'immortalité, et le cœur, qui l'espère."
    },
    {
-    "q": "Un écrivain défend que philosophie et poésie doivent s'unir pour saisir les rêves et les espérances que la logique laisse de côté. Quelle proposition soutient-il ?",
+    "q": "Un écrivain défend l'idée que philosophie et poésie doivent s'unir pour saisir les rêves et les espérances que la logique laisse de côté. Quelle proposition soutient-il ?",
     "o": [
      "La raison poétique de Zambrano.",
      "La raison vitale d'Ortega.",
@@ -16723,7 +16723,7 @@ const QUIZZES = {
      "Analyser philosophiquement la maternité et le foyer comme oppression",
      "Revendiquer pour la première fois le droit de vote des femmes dans toute l'Europe",
      "Démontrer que la maternité est la vocation naturelle de toute femme",
-     "Défendre que le travail domestique est la tâche la plus créative de l'être humain"
+     "Soutenir que le travail domestique est la tâche la plus créative de l'être humain"
     ],
     "a": 0,
     "fb": "Beauvoir est la première à analyser la maternité, le mariage et les tâches domestiques comme des instruments d'oppression, et non comme de la « nature »."
@@ -16876,7 +16876,7 @@ const QUIZZES = {
     "o": [
      "Elle abandonne la critique sociale et se concentre sur l'obtention du droit de vote",
      "Elle ne cherche pas seulement des droits légaux, mais critique toute la civilisation",
-     "Elle défend que l'inégalité a une base biologique qu'il faut respecter",
+     "Elle soutient que l'inégalité a une base biologique qu'il faut respecter",
      "Elle rejette l'existentialisme et adopte la méthode du positivisme scientifique"
     ],
     "a": 1,
@@ -18780,7 +18780,7 @@ const QUIZZES = {
      "Monarchie et tyrannie ; aristocratie et démagogie ; république et oligarchie"
     ],
     "a": 0,
-    "fb": "Chaque forme juste dégénère en son pendant : la monarchie en tyrannie, l'aristocratie en oligarchie et la république en démagogie."
+    "fb": "Chaque forme juste dégénère en son pendant : la monarchie en tyrannie, l'aristocratie en oligarchie et la république en démagogie, qu'Aristote appelle « démocratie »."
    },
    {
     "q": "Dans quel ordre Aristote présente-t-il les niveaux de la communauté, du plus simple au plus parfait ?",
@@ -18802,7 +18802,7 @@ const QUIZZES = {
      "Tous deux l'omettent complètement dans leurs classifications des régimes."
     ],
     "a": 1,
-    "fb": "Pour Platon, la démocratie est une étape du cycle de dégénérescence qui finit dans le désordre ; Aristote réserve la forme juste à la république et appelle démagogie sa corruption."
+    "fb": "Pour Platon, la démocratie est une étape du cycle de dégénérescence qui finit dans le désordre ; Aristote réserve la forme juste à la république et appelle sa corruption « démocratie » (dans les manuels, démagogie)."
    },
    {
     "q": "Pour Aristote, qui est capable de vivre en marge de la cité ?",
@@ -18871,7 +18871,7 @@ const QUIZZES = {
     "fb": "En croisant qui gouverne (un, quelques-uns, beaucoup) avec pour qui (bien commun ou intérêt propre), Aristote obtient six formes : trois justes et trois dégénérées."
    },
    {
-    "q": "Qu'ont en commun la tyrannie, l'oligarchie et la démagogie dans la classification d'Aristote ?",
+    "q": "Qu'ont en commun la tyrannie, l'oligarchie et la démocratie (ou démagogie) dans la classification d'Aristote ?",
     "o": [
      "Toutes recherchent l'intérêt propre et non le bien commun.",
      "Toutes sont exercées par une seule personne.",
@@ -19783,7 +19783,7 @@ const QUIZZES = {
      "Elles doivent être laissées à leur cours spontané sans frein"
     ],
     "a": 2,
-    "fb": "Les passions ne sont ni bonnes ni mauvaises en elles-mêmes ; pour Descartes, leur danger s'évite en les plaçant sous la conduite de la raison."
+    "fb": "Pour Descartes, toutes les passions sont bonnes par nature ; leur mauvais usage et leurs excès s'évitent en les plaçant sous la conduite de la raison."
    },
    {
     "q": "Que sont, pour Leibniz, les monades ?",
@@ -20346,7 +20346,7 @@ const QUIZZES = {
     "fb": "Le plan économique défend la propriété et le libre échange ; le politique défend les droits et le pouvoir limité."
    },
    {
-    "q": "Bien qu'il défende que l'État intervienne le moins possible, quelles tâches Adam Smith lui réserve-t-il ?",
+    "q": "Bien qu'il soutienne que l'État doit intervenir le moins possible, quelles tâches Adam Smith lui réserve-t-il ?",
     "o": [
      "La santé, l'éducation et les retraites",
      "Les prix, les salaires et le commerce extérieur",
@@ -22012,7 +22012,7 @@ const QUIZZES = {
      "Parce que les femmes rejettent par principe toute réglementation"
     ],
     "a": 0,
-    "fb": "Nussbaum défend qu'en faisant les lois il faut tenir compte de la perspective de genre, car une neutralité apparente reproduit souvent les inégalités."
+    "fb": "Nussbaum soutient qu'en faisant les lois il faut tenir compte de la perspective de genre, car une neutralité apparente reproduit souvent les inégalités."
    },
    {
     "q": "Nancy Fraser distingue deux types d'injustice de genre. Laquelle des suivantes est symbolique ?",

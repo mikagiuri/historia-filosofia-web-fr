@@ -89,7 +89,7 @@ const CRONOGRAMAS = [
    {
     "name": "Foi et raison",
     "start": 354,
-    "end": 1349,
+    "end": 1347,
     "grp": 1,
     "per": 2,
     "note": "De saint Augustin à Guillaume d'Ockham"
@@ -1670,7 +1670,7 @@ const CRONOGRAMAS = [
   "title": "B2 · Parcours chronologique",
   "type": "timeline",
   "start": 354,
-  "end": 1349,
+  "end": 1347,
   "axes": [
    {
     "name": "Augustin",

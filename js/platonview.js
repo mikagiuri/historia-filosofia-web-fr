@@ -494,7 +494,7 @@ function repResolve(ev){
 /* ---------- crónica de la partida ---------- */
 function repChronicleText(){
   const m=REP_MODES[rep.mode]; const L=[
-    "CHRONIQUE DE MA RÉPUBLIQUE — Salle de philosophie · IES Martín de Bertendona",
+    "CHRONIQUE DE MA RÉPUBLIQUE — Salle de philosophie",
     "Partie : "+(rep.gameName||"(sans nom)"),
     "Mode : "+m.name+" · "+(rep.acciones==="si"?"avec actions":"sans actions"),
     "Conception initiale : "+rep.designText, ""];

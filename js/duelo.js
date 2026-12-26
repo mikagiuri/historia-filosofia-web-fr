@@ -141,7 +141,7 @@ const DUELO_TEMAS = [
    "eso"
   ],
   "claim": "Faut-il laisser les portables hors de la classe ?",
-  "cpuLado": "L’ordinateur défend : «  qu’on les utilise librement en classe  ».",
+  "cpuLado": "L’ordinateur préconise : «  qu’on les utilise librement en classe  ».",
   "tuLado": "Tu défends : «  mieux vaut les laisser hors de la salle  ».",
   "opp": [
    {

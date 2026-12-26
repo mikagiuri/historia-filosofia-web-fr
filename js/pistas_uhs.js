@@ -2004,7 +2004,7 @@ const PISTAS = [
     "pregunta": "Quelle différence y a-t-il entre impressions et idées, et quel critère Hume en tire-t-il ?",
     "repaso": [
      "Ai-je défini les impressions (perceptions vives : sentir, voir, désirer) et les idées (leurs copies plus faibles : se souvenir, imaginer) ?",
-     "Ai-je dit que toute idée vient d'une impression antérieure ?",
+     "Ai-je dit que toute idée simple vient d'une impression antérieure ?",
      "Ai-je expliqué le critère : si un mot ne renvoie à aucune impression, il n'a pas de contenu (et l'a-t-il appliqué à la substance ou au moi) ?"
     ],
     "intro": [
@@ -2013,14 +2013,14 @@ const PISTAS = [
     "pistas": [
      "Pour t'ancrer : Hume est <strong>empiriste</strong>, face à Descartes. Tout ce qui est dans l'esprit arrive par l'expérience ; il n'y a pas d'idées innées.",
      "Tout ce qui est dans l'esprit, il l'appelle <strong>perceptions</strong>, et il les divise en deux : les <strong>impressions</strong> (ce que nous sentons, voyons ou désirons, vives et intenses) et les <strong>idées</strong> (leurs copies plus faibles, quand nous nous souvenons ou imaginons).",
-     "La clé : <strong>toute idée est la copie d'une impression</strong>. Même si nous imaginons une montagne d'or, nous la composons avec des impressions de montagnes et d'or.",
+     "La clé : <strong>toute idée simple est la copie d'une impression</strong>. Même si nous imaginons une montagne d'or, nous la composons avec des impressions de montagnes et d'or.",
      "D'où un <strong>critère</strong> : devant un mot philosophique, demande-toi « de quelle impression provient-il ? ». S'il n'y en a aucune, le mot n'a pas de contenu. Ainsi il s'attaque à des idées comme la <strong>substance</strong> ou le <strong>moi</strong>, qui n'est rien d'autre qu'un faisceau de perceptions."
     ],
     "comprobacion": {
      "pregunta": "Selon Hume, d'où viennent toutes nos idées ?",
      "opciones": [
       [
-       "D'impressions antérieures : toute idée est une copie plus faible d'une impression.",
+       "D'impressions antérieures : toute idée simple est une copie plus faible d'une impression.",
        true
       ],
       [

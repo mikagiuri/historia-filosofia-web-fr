@@ -129,7 +129,7 @@ const PARADOJAS = [
   "enunciado": "Achille, le plus rapide des Grecs, fait la course avec une tortue et lui laisse de l'avance. Quand il arrive là où se trouvait la tortue, elle a déjà avancé un peu. Quand il arrive à ce nouveau point, elle a avancé encore un peu. Et ainsi de suite : Achille ne la rattrape jamais.",
   "problema": "Chaque tronçon est réel et il y a une infinité de tronçons. Il semble que parcourir une infinité de tronçons exige un temps infini, de sorte qu'Achille ne rattraperait jamais la tortue, ce qui contredit ce que nous voyons.",
   "salidas": "<ul><li><strong>Mathématiques</strong> : une somme d'une infinité de termes peut donner un résultat fini. 1 + ½ + ¼ + ⅛ + … = 2. Les tronçons infinis se parcourent en un temps fini, et l'on peut calculer où il la rattrape.</li><li><strong>Aristote</strong> : l'espace et le temps ne sont divisibles à l'infini qu'<em>en puissance</em> ; Achille ne parcourt pas une infinité de tronçons <em>en acte</em>.</li><li>Certains philosophes pensent que la somme ne résout pas tout : reste la question de savoir comment on peut <em>achever</em> une série d'étapes qui n'a pas de dernière étape.</li></ul>",
-  "pensar": "Zénon défendait Parménide : le mouvement est une apparence. Pourquoi un argument contre le mouvement servirait-il à défendre que l'être est un et immobile ?"
+  "pensar": "Zénon défendait Parménide : le mouvement est une apparence. Pourquoi un argument contre le mouvement servirait-il à soutenir que l'être est un et immobile ?"
  },
  {
   "id": "dicotomia",

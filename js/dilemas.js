@@ -223,7 +223,7 @@ const DILEMAS = [
    {
     "quien": "Tertullien",
     "elige": "A",
-    "porque": "« Je crois parce que c'est absurde » : la foi vaut d'autant plus que la raison la soutient moins ; qu'ont à voir Athènes et Jérusalem ?"
+    "porque": "« Je crois parce que c'est absurde » (phrase qu'on lui attribue) : la foi vaut d'autant plus que la raison la soutient moins ; qu'ont à voir Athènes et Jérusalem ?"
    },
    {
     "quien": "Augustin d'Hippone",
@@ -265,7 +265,7 @@ const DILEMAS = [
   "emoji": "📜",
   "etiqueta": "Vérité et autorité",
   "titulo": "La double vérité",
-  "situacion": "Tu es professeur à l'université de Paris en 1270. Tu enseignes Aristote, qui démontre avec de bons arguments que le monde est éternel. Ta foi enseigne qu'il a été créé. Un collègue propose la solution d'Averroès : comme philosophe, tu enseignes ce que la raison démontre ; comme croyant, tu crois ce que la foi révèle, et les deux vérités ne se mélangent pas. L'évêque est sur le point d'interdire cette solution.",
+  "situacion": "Tu es professeur à l'université de Paris en 1270. Tu enseignes Aristote, qui démontre avec de bons arguments que le monde est éternel. Ta foi enseigne qu'il a été créé. Un collègue propose la solution attribuée à Averroès : comme philosophe, tu enseignes ce que la raison démontre ; comme croyant, tu crois ce que la foi révèle, et les deux vérités ne se mélangent pas. L'évêque est sur le point d'interdire cette solution.",
   "a": "Accepter la double vérité : la raison a son domaine et la foi le sien ; obliger l'une à se soumettre à l'autre, c'est détruire les deux.",
   "b": "La rejeter : la vérité est unique ; si la raison et la foi se contredisent, l'une des deux se trompe, et il faut chercher où.",
   "pregunta": "Peut-il y avoir deux vérités incompatibles et toutes deux valables ? Est-il honnête de croire une chose comme scientifique et une autre comme personne ?",

@@ -1174,7 +1174,7 @@ const DICCIONARIO = [
   "bloque": "C",
   "unidad": "C1",
   "tema": "Les Lumières",
-  "def": "Le principe qui défend que toutes les personnes doivent être formées pour user de la raison et agir en citoyennes."
+  "def": "Le principe qui soutient que toutes les personnes doivent être formées pour user de la raison et agir en citoyennes."
  },
  {
   "subject": "hf",
@@ -1601,7 +1601,7 @@ const DICCIONARIO = [
   "bloque": "B",
   "unidad": "B4",
   "tema": "Rationalisme et empirisme",
-  "def": "La tradition qui défend que la connaissance part de l'expérience, des sens et de l'observation."
+  "def": "La tradition qui soutient que la connaissance part de l'expérience, des sens et de l'observation."
  },
  {
   "subject": "hf",
@@ -3093,7 +3093,7 @@ const DICCIONARIO = [
   "bloque": "B",
   "unidad": "B5",
   "tema": "Le débat métaphysique moderne",
-  "def": "La perspective qui défend que la réalité peut s'expliquer par des corps et des processus naturels ; elle veut situer la conscience à l'intérieur de la nature."
+  "def": "La perspective qui soutient que la réalité peut s'expliquer par des corps et des processus naturels ; elle veut situer la conscience à l'intérieur de la nature."
  },
  {
   "subject": "hf",
@@ -3481,7 +3481,7 @@ const DICCIONARIO = [
   "bloque": "B",
   "unidad": "BOC",
   "tema": "Ockham",
-  "def": "La perspective qui défend que les universaux n'ont pas de réalité indépendante ; ce sont des noms généraux que nous employons pour nommer les choses individuelles.",
+  "def": "La perspective qui soutient que les universaux n'ont pas de réalité indépendante ; ce sont des noms généraux que nous employons pour nommer les choses individuelles.",
   "biografia": [
    "ockham"
   ]
@@ -3742,7 +3742,7 @@ const DICCIONARIO = [
   "bloque": "A",
   "unidad": "A9",
   "tema": "La politique classique",
-  "def": "Gouvernement oligarchique imposé à Athènes, avec l'appui de Sparte, après la défaite dans la guerre du Péloponnèse (404-403 av. J.-C.). Parmi eux se trouvaient Critias et Charmide, parents de Platon.",
+  "def": "Gouvernement oligarchique imposé à Athènes, avec l'appui de Sparte, après la défaite dans la guerre du Péloponnèse (404-403 av. J.-C.). Parmi eux se trouvait Critias, parent de Platon.",
   "biografia": [
    "platon",
    "socrates"

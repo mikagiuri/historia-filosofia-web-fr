@@ -2510,7 +2510,7 @@ const RAYUELA_HF = {
     12.2
    ],
    "titulo": "La promenade de Kant",
-   "texto": "Königsberg, vers 1780. Kant ne quitte jamais sa ville. Il se lève à cinq heures, donne cours, écrit et, chaque après-midi, sort se promener à la même heure sur la même avenue ; les voisins, dit-on, réglaient leur montre en le voyant passer. Une seule fois il manqua la promenade : il resta chez lui à lire l'*Émile* de Rousseau.",
+   "texto": "Königsberg, vers 1780. Kant ne quitte presque jamais sa ville. Il se lève à cinq heures, donne cours, écrit et, chaque après-midi, sort se promener à la même heure sur la même avenue ; les voisins, dit-on, réglaient leur montre en le voyant passer. Une seule fois il manqua la promenade : il resta chez lui à lire l'*Émile* de Rousseau.",
    "pregunta": "Que penses-tu d'une vie aussi régulière ?",
    "opciones": [
     {
@@ -3328,7 +3328,7 @@ const RAYUELA_HF = {
     7.2
    ],
    "titulo": "Contradiction : égalité ou propriété",
-   "texto": "Tu dénonces l'exploitation et, en même temps, tu défends que la propriété et le marché sont intouchables ; ou tu veux tout transformer sans que personne ne perde rien. Marx et Locke ne peuvent pas avoir raison en même temps sur la propriété.",
+   "texto": "Tu dénonces l'exploitation et, en même temps, tu soutiens que la propriété et le marché sont intouchables ; ou tu veux tout transformer sans que personne ne perde rien. Marx et Locke ne peuvent pas avoir raison en même temps sur la propriété.",
    "pregunta": "Comment t'en sors-tu ?",
    "opciones": [
     {
@@ -3378,7 +3378,7 @@ const RAYUELA_HF = {
     2.8
    ],
    "titulo": "Contradiction : liberté ou destin",
-   "texto": "Tu as défendu que nous sommes libres, que les droits sont à tous ou que chacun se fait soi-même ; et maintenant, que le sexe marque un destin, ou que l'inégalité n'existe plus. Beauvoir demanderait : libres, tous, ou seulement certains ?",
+   "texto": "Tu as soutenu que nous sommes libres, que les droits sont à tous ou que chacun se fait soi-même ; et maintenant, que le sexe marque un destin, ou que l'inégalité n'existe plus. Beauvoir demanderait : libres, tous, ou seulement certains ?",
    "pregunta": "Comment t'en sors-tu ?",
    "opciones": [
     {

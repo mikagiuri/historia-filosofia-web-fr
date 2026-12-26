@@ -68,7 +68,7 @@ const RESCRITURA_TEXTOS = [
    },
    {
     "tipo": "copia",
-    "texto": "Le bon sens est la chose du monde la mieux partagée, car chacun pense en être si bien pourvu. La diversité de nos opinions ne vient pas de ce que les uns sont plus raisonnables que les autres, mais seulement de ce que nous conduisons nos pensées par des voies différentes.",
+    "texto": "Le bon sens est la chose du monde la mieux partagée, car chacun pense en être bien pourvu. La diversité de nos opinions ne vient pas de ce que les uns sont plus raisonnables que les autres, mais seulement de ce que nous conduisons nos pensées par des voies différentes.",
     "porque": "C'est une mosaïque : elle colle des morceaux littéraux de l'original et supprime quelques mots. Supprimer des mots, ce n'est pas réécrire."
    },
    {
@@ -241,7 +241,7 @@ const RESCRITURA_TEXTOS = [
    },
    {
     "tipo": "malinterpretacion",
-    "texto": "Mill défend que chacun peut faire ce qu'il veut, sans aucune limite, et que l'État ne doit jamais intervenir dans la vie des personnes.",
+    "texto": "Mill soutient que chacun peut faire ce qu'il veut, sans aucune limite, et que l'État ne doit jamais intervenir dans la vie des personnes.",
     "porque": "Elle supprime la condition qui donne son sens au texte : il y a bien une limite, le dommage causé à autrui, et dans ce cas le pouvoir peut intervenir."
    }
   ]
@@ -431,7 +431,7 @@ const RESCRITURA_TEXTOS = [
    },
    {
     "tipo": "malinterpretacion",
-    "texto": "Nietzsche défend que la vérité n'existe pas et que, par conséquent, peu importe ce que nous disons : tout n'est que mensonge, et mentir n'a rien de mal.",
+    "texto": "Nietzsche soutient que la vérité n'existe pas et que, par conséquent, peu importe ce que nous disons : tout n'est que mensonge, et mentir n'a rien de mal.",
     "porque": "Elle exagère et ajoute. Le texte explique l'origine des vérités (des métaphores oubliées) ; il ne dit pas que peu importe ce que nous disons ni ne porte de jugement sur le mensonge."
    }
   ]

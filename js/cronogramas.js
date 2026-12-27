@@ -781,6 +781,9 @@ const CRONOGRAMAS = [
    },
    {
     "name": "Pensée politique"
+   },
+   {
+    "name": "Événements"
    }
   ],
   "axes": [
@@ -918,6 +921,81 @@ const CRONOGRAMAS = [
     "end": 1342,
     "note": "Le Défenseur de la paix",
     "grp": 5
+   },
+   {
+    "name": "Christianisme, religion officielle",
+    "start": 380,
+    "note": "Édit de Thessalonique, de l'empereur Théodose Ier",
+    "grp": 6
+   },
+   {
+    "name": "Sac de Rome",
+    "start": 410,
+    "note": "Augustin répond avec La Cité de Dieu",
+    "grp": 6
+   },
+   {
+    "name": "Chute de Rome en Occident",
+    "start": 476,
+    "note": "Fin de l'Empire romain d'Occident",
+    "grp": 6
+   },
+   {
+    "name": "Règle de saint Benoît",
+    "start": 530,
+    "note": "Vers 530 : la base des monastères d'Occident",
+    "grp": 6
+   },
+   {
+    "name": "L'islam dans la Péninsule",
+    "start": 711,
+    "note": "Début d'al-Andalus",
+    "grp": 6
+   },
+   {
+    "name": "Charlemagne, empereur",
+    "start": 800,
+    "note": "Écoles, latin soigné et copie de livres dans tout son royaume",
+    "grp": 6
+   },
+   {
+    "name": "Schisme d'Orient",
+    "start": 1054,
+    "note": "Les Églises de Rome et de Constantinople se séparent",
+    "grp": 6
+   },
+   {
+    "name": "Croisades",
+    "start": 1096,
+    "end": 1291,
+    "note": "De la première croisade à la perte d'Acre",
+    "grp": 6
+   },
+   {
+    "name": "Université de Paris",
+    "start": 1215,
+    "note": "Année de ses statuts ; elle enseignait déjà avant",
+    "grp": 6
+   },
+   {
+    "name": "Condamnation de Paris",
+    "start": 1277,
+    "note": "L'évêque Tempier condamne 219 thèses",
+    "grp": 6
+   },
+   {
+    "name": "Les papes à Avignon",
+    "start": 1309,
+    "end": 1377,
+    "note": "La papauté quitte Rome",
+    "grp": 6
+   },
+   {
+    "name": "Peste noire",
+    "start": 1347,
+    "end": 1351,
+    "note": "Une part énorme de la population européenne meurt",
+    "grp": 6
    }
   ],
   "events": [],

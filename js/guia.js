@@ -23,7 +23,7 @@ const GUIA = {
   },
   {
    "type": "p",
-   "x": "<strong>Pas besoin de s’inscrire</strong> ni d’installer quoi que ce soit, et il existe en cinq langues : espagnol, basque, français, anglais et arabe. <strong>Ta progression est enregistrée dans ton navigateur</strong> : les cartes que tu connais déjà, ton meilleur score aux quiz et le dernier thème que tu as lu. Elle n’est enregistrée sur aucun serveur et personne d’autre ne la voit."
+   "x": "<strong>Pas besoin de s’inscrire</strong> ni d’installer quoi que ce soit, et il existe en cinq langues : espagnol, basque, français, anglais et arabe. <strong>Ta progression est enregistrée dans ton navigateur</strong> : les cartes que tu connais déjà et ton meilleur score aux quiz. Elle n’est enregistrée sur aucun serveur et personne d’autre ne la voit."
   },
   {
    "type": "warn",
@@ -60,10 +60,6 @@ const GUIA = {
    "type": "p",
    "x": "Les thèmes sont regroupés en <strong>blocs</strong> par époques («Bloc 1 · Antique», «Bloc 2 · Médiévale»… jusqu'à la Contemporaine), chacun avec sa couleur et, entre parenthèses, combien de thèmes il contient. Clique sur l'en-tête d'un bloc pour le déplier et tu verras ses thèmes ; clique à nouveau dessus pour le replier. Les thèmes 1 et 2, d'introduction à la matière, sont à la fin, dans le groupe <strong>Introduction</strong>, en gris. La couleur de chaque époque t'accompagne dans tout le site : dans les filtres, les cartes et les quiz.",
    "solo": "hf"
-  },
-  {
-   "type": "p",
-   "x": "Si tu as déjà utilisé le site, <strong>Reprendre là où tu t’étais arrêté(e)</strong> apparaît en haut, avec la dernière chose que tu as ouverte."
   },
   {
    "type": "p",

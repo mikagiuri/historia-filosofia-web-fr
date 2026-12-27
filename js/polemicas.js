@@ -1073,7 +1073,7 @@ const POLEMICAS = [
   },
   "fuerte_a": "Sans comprendre comment fonctionne la production, toute réforme est un rafistolage : tant que les uns possèdent les moyens de production et les autres seulement leur travail, l'échange restera inégal. Et sans pouvoir politique organisé, les travailleurs sont désarmés face à un État qui, lui, est organisé.",
   "fuerte_b": "Bakounine répondit que toute dictature ne cherche qu'à se perpétuer et que la liberté ne se crée que par la liberté. Si les dirigeants ouvriers arrivent au pouvoir, ils cessent d'être des ouvriers et se mettent à regarder le peuple d'en haut.",
-  "desenlace": "Proudhon ne répondit pas publiquement à Marx. Au congrès de La Haye (septembre 1872), l'Internationale exclut Bakounine et son collaborateur Guillaume, et l'organisation se scinda en une branche marxiste et une branche anti-autoritaire. La discussion entre socialisme d'État et anarchisme se poursuivit pendant tout le XXe siècle.",
+  "desenlace": "Proudhon n'a pas répondu publiquement à Marx. Au congrès de La Haye (septembre 1872), l'Internationale a exclu Bakounine et son collaborateur Guillaume, et l'organisation s'est divisée en une branche marxiste et une autre antiautoritaire. Le débat entre socialisme d'État et anarchisme s'est poursuivi pendant tout le XXe siècle. Marx a résumé sa position dans une lettre à Friedrich Bolte (23 novembre 1871) : les sectes socialistes ont eu leur raison d'être tant que les travailleurs ne pouvaient pas s'organiser par eux-mêmes ; dès qu'ils le peuvent, elles font obstacle. Pour Bakounine, au contraire, l'obstacle était un Conseil général qui dirigeait tout le monde depuis Londres.",
   "trucos": "Pour exclure Bakounine, on utilisa, en plus de l'accusation de diriger une société secrète au sein de l'Internationale, une lettre menaçante de Netchaïev au sujet d'une avance que Bakounine avait touchée pour traduire Le Capital ; selon l'historien Paul Avrich, Bakounine ne savait pas que cette lettre avait été envoyée. Bakounine, de son côté, attaqua Marx par des insultes personnelles, certaines antisémites, comme dans sa lettre aux compagnons de la Fédération jurassienne (février-mars 1872).",
   "fuentes": [
    {
@@ -1087,6 +1087,10 @@ const POLEMICAS = [
    {
     "t": "Marxists Internet Archive, Bakounine, Statism and Anarchy (1873)",
     "url": "https://www.marxists.org/reference/archive/bakunin/works/1873/statism-anarchy.htm"
+   },
+   {
+    "t": "Marxists Internet Archive, Marx, lettre à Friedrich Bolte (23 novembre 1871)",
+    "url": "https://www.marxists.org/archive/marx/works/1871/letters/71_11_23.htm"
    }
   ]
  },

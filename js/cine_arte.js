@@ -87,6 +87,21 @@ const CINE = [
   "trampa": "Le roman de Golding est une fiction : dans un cas réel, six garçons tongiens naufragés sur l'île de ʻAta (1965-1966) ont coopéré pendant plus d'un an. Confronter la fiction au cas réel."
  },
  {
+  "tema": "hf-contrato",
+  "kind": "cine",
+  "t": "Cromwell",
+  "year": 1970,
+  "autor": "Ken Hughes",
+  "q": "Un Parlement contre son roi : d'où vient le droit de commander ? C'est la guerre civile qui a fait réfléchir Hobbes.",
+  "esc": "Le procès et l'exécution de Charles Ier (1649), qui ne reconnaît pas ses juges.",
+  "pregs": [
+   "Le roi dit qu'aucun tribunal ne peut le juger. Avec quelle idée du pouvoir parle-t-il ? Que lui répondrait Locke ?",
+   "Hobbes a vu dans cette guerre la preuve qu'il faut un pouvoir fort. Le film lui donne-t-il raison ?",
+   "Cromwell combat un roi et finit par gouverner presque comme un roi. Quelles limites devrait avoir celui qui commande au nom du peuple ?"
+  ],
+  "trampa": "Ce n'est pas un documentaire : il modifie des faits et donne à Cromwell un rôle plus grand que celui qu'il a eu au début. Vérifie au moins une donnée dans un livre d'histoire."
+ },
+ {
   "tema": "hf-sospecha",
   "kind": "cine",
   "t": "Les Temps modernes",
@@ -315,6 +330,21 @@ const CINE = [
   "trampa": "Le mythe de la lunette que personne n'a voulu regarder simplifie une controverse réelle, avec des arguments techniques des deux côtés."
  },
  {
+  "tema": "hf-modernidad",
+  "kind": "cine",
+  "t": "Giordano Bruno",
+  "year": 1973,
+  "autor": "Giuliano Montaldo",
+  "q": "Un philosophe devant l'Inquisition : une idée peut-elle être un délit ?",
+  "esc": "Les interrogatoires de Bruno, qui finit par refuser de se rétracter, et sa mort sur le bûcher à Rome (1600).",
+  "pregs": [
+   "Que craignent ses juges : une théorie sur l'univers, une idée de Dieu ou un homme qui n'obéit pas ?",
+   "Bruno ne se rétracte pas ; Galilée, trente-trois ans plus tard, si. Qui a le mieux agi ? Donne une raison en faveur de chacun.",
+   "Socrate non plus n'a pas voulu se sauver en se taisant. En quoi les deux procès se ressemblent-ils et en quoi diffèrent-ils ?"
+  ],
+  "trampa": "« Bruno a été brûlé pour avoir défendu Copernic. » Les accusations étaient surtout religieuses (la Trinité, le Christ, les âmes), même si son idée d'une infinité de mondes comptait aussi. Ce n'est pas un simple cas de science contre foi."
+ },
+ {
   "tema": "hf-racionalismo",
   "kind": "cine",
   "t": "Ouvre les yeux",
@@ -389,6 +419,50 @@ const CINE = [
    "Conscient, préconscient et inconscient : comment le rêve fonctionne-t-il comme « accomplissement de désir » ?"
   ],
   "trampa": "La guérison en une nuit, c'est du cinéma : pour Freud, l'interprétation est longue et l'analyste ne « devine » pas."
+ },
+ {
+  "tema": "hf-sospecha",
+  "kind": "cine",
+  "t": "Le Cuirassé Potemkine",
+  "year": 1925,
+  "autor": "Sergueï M. Eisenstein",
+  "q": "Une mutinerie de marins racontée comme l'éveil d'un peuple : le cinéma montre-t-il l'histoire ou la fabrique-t-il ?",
+  "esc": "L'escalier d'Odessa : les soldats descendent en tirant et un landau dévale les marches au milieu de la foule.",
+  "pregs": [
+   "Y a-t-il un protagoniste, ou est-ce la foule ? Qu'est-ce que cela change ?",
+   "Le film a été réalisé sur commande, pour l'anniversaire de la révolution de 1905. Peut-il être à la fois art et propagande ? Donne un argument de chaque côté.",
+   "Mets en relation le passage de la plainte à propos de la viande pourrie à la rébellion avec la conscience de classe chez Marx."
+  ],
+  "trampa": "Le prendre pour un documentaire : la mutinerie de 1905 a bien eu lieu, mais le massacre de l'escalier, tel qu'on le voit, est une création d'Eisenstein."
+ },
+ {
+  "tema": "hf-sospecha",
+  "kind": "cine",
+  "t": "L'Énigme de Kaspar Hauser",
+  "year": 1974,
+  "autor": "Werner Herzog",
+  "q": "Un jeune homme élevé dans une cave apparaît à Nuremberg en 1828 : que reste-t-il de l'être humain sans langue ni société ?",
+  "esc": "Un professeur lui pose un problème de logique avec un village de menteurs, et Kaspar donne une solution que le professeur n'accepte pas.",
+  "pregs": [
+   "Pourquoi le professeur rejette-t-il la réponse ? Est-ce une mauvaise réponse ou seulement une réponse différente ?",
+   "L'éducation rend-elle Kaspar plus libre ou le domestique-t-elle ? Argumente.",
+   "Compare-le avec l'enfant des trois métamorphoses de Nietzsche : en quoi se ressemblent-ils et en quoi diffèrent-ils ?"
+  ],
+  "trampa": "Voir en Kaspar un « état naturel » pur : son enfermement aussi a été l'œuvre d'autres personnes. De plus, l'histoire réelle reste pleine de doutes."
+ },
+ {
+  "tema": "hf-existencialismo",
+  "kind": "cine",
+  "t": "La peste",
+  "year": 1992,
+  "autor": "Luis Puenzo",
+  "q": "Une ville fermée par l'épidémie, d'après le roman de Camus : comment vit-on quand le mal n'a pas d'explication ?",
+  "pregs": [
+   "Que fait chaque personnage face à la peste : fuir, en profiter, prier, aider ?",
+   "Le médecin lutte en sachant qu'il ne vaincra jamais tout à fait. Est-ce absurde ou est-ce digne ? Argumente.",
+   "Mets-le en relation avec Sisyphe et avec la révolte chez Camus."
+  ],
+  "trampa": "S'en tenir à la maladie : dans le roman de Camus (1947), la peste se lit aussi comme une image de l'occupation nazie."
  },
  {
   "tema": "hf-existencialismo",

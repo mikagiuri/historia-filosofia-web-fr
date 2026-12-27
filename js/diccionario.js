@@ -66,6 +66,22 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Augustinisme politique",
+  "id": "g-agustinismo-politico",
+  "et": "D'*Augustin*, avec le suffixe *-isme*, « doctrine ». Le nom a été popularisé par l'historien Henri-Xavier Arquillière en 1934.",
+  "area": "Politique",
+  "bloque": "B",
+  "unidad": "B1",
+  "tema": "Augustin d'Hippone",
+  "def": "La doctrine médiévale qui place le pouvoir de l'Église au-dessus de celui des rois, en s'appuyant sur les deux cités d'Augustin. Lui-même ne l'a pas défendue : pour lui, la cité de Dieu n'est pas l'Église visible et la cité terrestre n'est pas l'État.",
+  "biografia": [
+   "agustin"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 4,
   "impg": 15,
   "t": "Joie et tristesse (Spinoza)",
@@ -608,6 +624,22 @@ const DICCIONARIO = [
   "subject": "hf",
   "imp": 3,
   "impg": 12,
+  "t": "Constitution républicaine",
+  "id": "g-constitucion-republicana",
+  "et": "*République*, du latin *res publica*, « la chose publique », ce qui est à tous.",
+  "area": "Politique",
+  "bloque": "C",
+  "unidad": "CK",
+  "tema": "La philosophie de Kant",
+  "def": "Pour Kant, celle de l'État où celui qui exécute les lois est distinct de celui qui les fait, et qui s'appuie sur la liberté, la dépendance à l'égard d'une loi commune et l'égalité. C'est la première condition de la paix perpétuelle. Elle n'équivaut pas à la démocratie : la démocratie directe, il la considère comme despotique.",
+  "biografia": [
+   "kant"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
   "t": "Consumérisme",
   "id": "g-consumismo",
   "et": "Du latin *consumere*, « dépenser, épuiser ».",
@@ -644,6 +676,22 @@ const DICCIONARIO = [
   "unidad": "B6",
   "tema": "Société et pouvoir",
   "def": "Le modèle qui explique le pouvoir légitime par un consentement théorique des citoyens."
+ },
+ {
+  "subject": "hf",
+  "imp": 2,
+  "impg": 13,
+  "t": "Convention (Hume)",
+  "id": "g-convencion-hume",
+  "et": "Du latin *conventio*, de *convenire*, « venir ensemble, se mettre d'accord ».",
+  "area": "Politique",
+  "bloque": "B",
+  "unidad": "BH",
+  "tema": "Hume",
+  "def": "Accord sans promesse ni signature : chacun ajuste sa conduite à celle des autres parce que tous sentent que c'est leur intérêt, comme deux personnes qui rament dans la même barque. Pour Hume, c'est d'une telle convention que naissent la justice et la propriété (*Traité de la nature humaine*, III, 2, 2).",
+  "biografia": [
+   "hume"
+  ]
  },
  {
   "subject": "hf",
@@ -952,6 +1000,22 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Démiurge",
+  "id": "g-demiurgo",
+  "et": "Du grec δημιουργός (*demiourgós*), « artisan », de δῆμος (*dêmos*), « peuple », et ἔργον (*érgon*), « travail » : celui qui travaille pour les gens.",
+  "area": "Métaphysique",
+  "bloque": "A",
+  "unidad": "AP",
+  "tema": "Platon",
+  "def": "L'artisan divin du *Timée* : bon et intelligent, il ordonne une matière chaotique en prenant les Idées pour modèle. Il ne crée pas à partir de rien : il fait du chaos un cosmos.",
+  "biografia": [
+   "platon"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 5,
   "impg": 1,
   "t": "Dialectique (Platon)",
@@ -996,6 +1060,38 @@ const DICCIONARIO = [
   "def": "Dans la proposition d'Adorno, la pensée ne doit pas se hâter d'enfermer la réalité dans une formule apaisante. Elle essaie d'écouter ce que les concepts n'attrapent pas tout à fait.",
   "biografia": [
    "adorno"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Délaissement",
+  "id": "g-desamparo",
+  "et": "De *délaisser*, « laisser sans protection » ; c'est le mot français de Sartre, *délaissement*.",
+  "area": "Anthropologie",
+  "bloque": "C",
+  "unidad": "C8",
+  "tema": "L'existentialisme",
+  "def": "Selon Sartre, l'expérience que personne ne peut choisir à notre place : sans Dieu ni valeurs écrites d'avance, ni un conseil ni une norme ne nous épargnent la décision.",
+  "biografia": [
+   "sartre"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Désespoir (Sartre)",
+  "id": "g-desesperacion-sartre",
+  "et": "Du latin *desperare*, « perdre l'espoir » (*de-* + *sperare*, « espérer »).",
+  "area": "Anthropologie",
+  "bloque": "C",
+  "unidad": "C8",
+  "tema": "L'existentialisme",
+  "def": "Chez Sartre, ce n'est pas s'effondrer, mais agir sans garanties : ne compter que sur ce qui dépend de notre volonté, sans croire que les choses s'arrangeront d'elles-mêmes.",
+  "biografia": [
+   "sartre"
   ]
  },
  {
@@ -1045,6 +1141,22 @@ const DICCIONARIO = [
   "def": "La valeur absolue de la personne ; ce n'est ni un prix, ni une utilité, ni une substituabilité.",
   "biografia": [
    "kant"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 4,
+  "impg": 11,
+  "t": "Dictature du prolétariat",
+  "id": "g-dictadura-del-proletariado",
+  "et": "*Dictature*, du latin *dictator*, le magistrat romain doté de pouvoirs exceptionnels pour un temps limité ; *prolétariat*, de *proles*, « descendance » : à Rome, celui qui n'avait d'autres biens que ses enfants.",
+  "area": "Politique",
+  "bloque": "C",
+  "unidad": "CM",
+  "tema": "Marx",
+  "def": "Pour Marx, l'étape de transition entre le capitalisme et le communisme : la classe des travailleurs utilise l'État pour mettre en commun les usines, la terre et le capital. Elle est provisoire : sans classes, l'État s'éteint. Ce qu'il a voulu dire exactement est débattu depuis le XIXe siècle.",
+  "biografia": [
+   "marx"
   ]
  },
  {
@@ -1956,6 +2068,23 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Fait de la raison",
+  "id": "g-hecho-de-la-razon",
+  "et": "Traduit l'allemand *Faktum der Vernunft* ; *Faktum* vient du latin *factum*, « ce qui est fait ».",
+  "area": "Éthique",
+  "bloque": "C",
+  "unidad": "CK",
+  "temaN": 20,
+  "tema": "La philosophie de Kant",
+  "def": "Chez Kant, la conscience de la loi morale : elle s'impose par elle-même, sans être déduite de rien d'antérieur ni tirée de l'expérience. Grâce à elle, nous savons que nous sommes libres.",
+  "biografia": [
+   "kant"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 4,
   "impg": 9,
   "t": "Hellénisme",
@@ -2048,6 +2177,22 @@ const DICCIONARIO = [
   "def": "Selon Anaxagore, les semences ou parties infiniment petites qui composent la réalité, chacune contenant quelque chose de toutes les choses. Le Nous (l'intelligence) les organise pour créer le monde à partir du mélange initial.",
   "biografia": [
    "anaxagoras"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Hospitalité",
+  "id": "g-hospitalidad",
+  "et": "Du latin *hospitalitas*, de *hospes*, qui signifie à la fois « celui qui est reçu » et « celui qui reçoit ».",
+  "area": "Politique",
+  "bloque": "C",
+  "unidad": "CK",
+  "tema": "La philosophie de Kant",
+  "def": "Dans *Vers la paix perpétuelle*, le droit de toute personne étrangère à ne pas être traitée en ennemie à son arrivée dans un autre pays. C'est un droit de visite, non de résidence, et il ne dépend pas de l'amabilité de celui qui reçoit.",
+  "biografia": [
+   "kant"
   ]
  },
  {
@@ -2379,6 +2524,38 @@ const DICCIONARIO = [
   "def": "L'espace et le temps : les formes a priori par lesquelles la sensibilité reçoit les phénomènes.",
   "biografia": [
    "kant"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Induction socratique",
+  "id": "g-induccion-socratica",
+  "et": "*Induction*, du latin *inductio*, « conduire vers » ; traduit le grec ἐπαγωγή (*epagogé*).",
+  "area": "Méthode",
+  "bloque": "A",
+  "unidad": "A5",
+  "tema": "Sophistes, Aspasie et Socrate",
+  "def": "Le chemin de Socrate vers la définition : comparer des cas particuliers (différentes personnes courageuses) jusqu'à trouver ce que tous partagent (ce qu'est le courage).",
+  "biografia": [
+   "socrates"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Immanence et transcendance des Idées",
+  "id": "g-inmanencia-y-trascendencia-de-las-ideas",
+  "et": "*Immanence*, du latin *immanere*, « demeurer à l'intérieur » ; *transcendance*, de *transcendere*, « passer de l'autre côté en montant ».",
+  "area": "Métaphysique",
+  "bloque": "A",
+  "unidad": "AP",
+  "tema": "Platon",
+  "def": "Deux façons de comprendre la relation entre les Idées et les choses : ou bien chaque Idée est présente dans ce qui participe d'elle (immanence), ou bien elle est un modèle séparé auquel les choses ressemblent (transcendance). Platon emploie les deux langages.",
+  "biografia": [
+   "platon"
   ]
  },
  {
@@ -3624,6 +3801,22 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Raisons séminales",
+  "id": "g-razones-seminales",
+  "et": "Du latin *rationes seminales* ; *semen*, « semence ». Les stoïciens parlaient déjà de λόγοι σπερματικοί (*lógoi spermatikoí*).",
+  "area": "Métaphysique",
+  "bloque": "B",
+  "unidad": "B1",
+  "tema": "Augustin d'Hippone",
+  "def": "Les germes que Dieu a mis dans le monde en le créant d'un seul coup et qui se déploient en leur temps, comme l'arbre à partir de la graine (*La Genèse au sens littéral*). Ce n'est pas l'évolution de Darwin : ici, ce qui apparaît était prévu dès le début.",
+  "biografia": [
+   "agustin"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 5,
   "impg": 4,
   "t": "Règles de la méthode",
@@ -3789,6 +3982,22 @@ const DICCIONARIO = [
   "unidad": "C7",
   "tema": "Langage et Science",
   "def": "C'est le modèle général que partage une communauté scientifique : quels problèmes sont importants, quelles méthodes sont valables, quelle explication est adéquate et quels sont les exemples modèles."
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Orphisme",
+  "id": "g-orfismo",
+  "et": "D'*Orphée*, en grec Ὀρφεύς (*Orpheús*), le poète mythique à qui l'on attribuait ses textes sacrés.",
+  "area": "Anthropologie",
+  "bloque": "A",
+  "unidad": "AP",
+  "tema": "Platon",
+  "def": "Courant religieux grec : l'âme, d'origine divine, est enfermée dans le corps à cause d'une faute ancienne et passe d'une vie à l'autre jusqu'à se purifier. Il a influencé les pythagoriciens et Platon.",
+  "biografia": [
+   "platon"
+  ]
  },
  {
   "subject": "hf",
@@ -4048,6 +4257,38 @@ const DICCIONARIO = [
   "unidad": "C6",
   "tema": "La postmodernité",
   "def": "L'époque où les grands métarécits de la modernité (les Lumières, le marxisme, le christianisme) perdent de leur force et où dominent la fragmentation, la pluralité et les vérités partielles."
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Privation (stéresis)",
+  "id": "g-privacion-steresis",
+  "et": "Du latin *privatio*, de *privare*, « ôter, laisser sans quelque chose ». Il traduit le grec στέρησις (*stéresis*).",
+  "area": "Métaphysique",
+  "bloque": "A",
+  "unidad": "AA",
+  "tema": "Aristote",
+  "def": "L'un des trois principes du changement chez Aristote, avec le substrat et la forme (*Physique* I 7) : l'absence, au début, de la forme qui va être acquise. Ce n'est pas n'importe quelle absence : n'est privé d'une chose que celui qui pourrait l'avoir.",
+  "biografia": [
+   "aristoteles"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Produire et agir (poíesis et prâxis)",
+  "id": "g-producir-y-obrar",
+  "et": "Du grec ποίησις (*poíesis*), « production », d'où vient *poésie*, et πρᾶξις (*prâxis*), « action ».",
+  "area": "Éthique",
+  "bloque": "A",
+  "unidad": "A8",
+  "tema": "L'éthique classique",
+  "def": "Distinction d'Aristote (*Éthique à Nicomaque* VI 4-5) : quand on produit, la fin est une œuvre distincte de l'action (une chaise) ; quand on agit, la fin est l'action elle-même bien faite. Dans le premier cas, c'est la technique qui guide ; dans le second, la prudence.",
+  "biografia": [
+   "aristoteles"
+  ]
  },
  {
   "subject": "hf",
@@ -4477,6 +4718,36 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Être-en-soi",
+  "id": "g-ser-en-si",
+  "area": "Anthropologie",
+  "bloque": "C",
+  "unidad": "C8",
+  "tema": "L'existentialisme",
+  "def": "Selon Sartre, le mode d'être des choses : elles sont exactement ce qu'elles sont, sans distance avec elles-mêmes et sans raison pour laquelle elles auraient dû exister. Il s'oppose à l'être-pour-soi, la conscience.",
+  "biografia": [
+   "sartre"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Être-pour-autrui",
+  "id": "g-ser-para-otro",
+  "area": "Anthropologie",
+  "bloque": "C",
+  "unidad": "C8",
+  "tema": "L'existentialisme",
+  "def": "Selon Sartre, ce que nous sommes sous le regard des autres : un objet avec une image que nous ne contrôlons pas. Nous le découvrons, par exemple, dans la honte.",
+  "biografia": [
+   "sartre"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 5,
   "impg": 7,
   "t": "Être-pour-soi",
@@ -4882,6 +5153,22 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Union accidentelle",
+  "id": "g-union-accidental",
+  "et": "*Accidentelle*, du latin *accidere*, « arriver, tomber sur » : ce qui pourrait ne pas être. Le nom est postérieur à Platon.",
+  "area": "Anthropologie",
+  "bloque": "A",
+  "unidad": "AP",
+  "tema": "Platon",
+  "def": "Union de deux réalités déjà complètes séparément. C'est ainsi que l'on explique la relation de l'âme avec le corps chez Platon : comme le cavalier avec le cheval ou le timonier avec le navire.",
+  "biografia": [
+   "platon"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 5,
   "impg": 6,
   "t": "Transvaluation des valeurs",
@@ -5130,6 +5417,22 @@ const DICCIONARIO = [
   "biografia": [
    "nietzsche",
    "schopenhauer"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Volonté de néant",
+  "id": "g-voluntad-de-nada",
+  "et": "De l'allemand *Wille zum Nichts*.",
+  "area": "Éthique",
+  "bloque": "C",
+  "unidad": "CN",
+  "tema": "Nietzsche",
+  "def": "Chez Nietzsche, ce qui anime l'idéal ascétique : vouloir un monde sans corps, sans changement et sans désir. Elle nie la vie, mais elle reste une volonté, parce que l'être humain préfère vouloir le néant plutôt que ne pas vouloir.",
+  "biografia": [
+   "nietzsche"
   ]
  },
  {

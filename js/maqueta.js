@@ -1005,6 +1005,16 @@ const MAQUETA = {
   "id": "B-MED-VIAS-01",
   "pie": "La frise chronologique rassemble les cinq voies et leurs antécédents, en précisant le sens a posteriori des arguments thomistes."
  },
+ "hf-fe-razon-256": {
+  "tipo": "esquema",
+  "id": "B2-REL-02",
+  "pie": "Les quatre étapes de la connaissance, de la chose particulière au concept, et retour."
+ },
+ "hf-fe-razon-57": {
+  "tipo": "esquema",
+  "id": "B2-REL-01",
+  "pie": "Foi et raison, Dieu, être humain, connaissance et loi : la pensée de Thomas en un seul schéma."
+ },
  "hf-fe-razon-62": {
   "tipo": "img",
   "src": "media/galeria/avicena_medikuenprintzea.jpg",

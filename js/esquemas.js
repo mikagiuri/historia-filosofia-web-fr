@@ -29,6 +29,17 @@ const ESQUEMAS = {
        "rel": "par exemple",
        "t": "Le bronze devient statue",
        "d": "Le bronze est statue en puissance ; une fois sculpté, il l'est en acte."
+      },
+      {
+       "rel": "exige trois principes",
+       "t": "Substrat, privation et forme",
+       "k": true,
+       "d": "Ce qui demeure, la forme qui lui manque au début et la forme qu'il a à la fin."
+      },
+      {
+       "rel": "peut être",
+       "t": "Substantiel, quantitatif, qualitatif ou local",
+       "d": "Ce qui change : la chose même, sa taille, une qualité ou son lieu."
       }
      ]
     },
@@ -171,7 +182,7 @@ const ESQUEMAS = {
       {
        "rel": "amour de soi",
        "t": "Cité terrestre",
-       "d": "L'amour de soi jusqu'au mépris de Dieu. Son pouvoir politique peut apporter l'ordre et la paix, non le salut."
+       "d": "L'amour de soi jusqu'au mépris de Dieu. Son pouvoir politique peut apporter l'ordre et la paix, non le salut. Elle cherche la paix terrestre comme fin ; la cité de Dieu s'en sert comme moyen (XIX 17)."
       },
       {
        "rel": "amour de Dieu",
@@ -194,6 +205,11 @@ const ESQUEMAS = {
        "rel": "selon les",
        "t": "Idées exemplaires",
        "d": "Les modèles de toutes choses sont dans l'esprit de Dieu : ce sont les Idées de Platon, placées en Dieu (Quatre-vingt-trois questions diverses, q. 46)."
+      },
+      {
+       "rel": "crée d'un seul coup, en germe, les",
+       "t": "Raisons séminales",
+       "d": "Ce qui apparaîtra peu à peu est déjà dans le monde, comme l'arbre dans la graine (La Genèse au sens littéral V 23)."
       },
       {
        "rel": "crée avec le monde le",
@@ -221,6 +237,621 @@ const ESQUEMAS = {
     }
    ],
    "idea": "L'être humain est libre d'aimer : s'il aime Dieu par-dessus tout, il trouve en lui-même la vérité et le bonheur ; s'il s'aime lui-même et aime les biens inférieurs comme une fin, il tombe dans le mal. Ces deux amours divisent l'histoire en deux cités, et tout procède de Dieu, qui crée le monde selon ses idées."
+  }
+ },
+ "B2-REL-01": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Thomas d'Aquin",
+  "title": "Thomas d'Aquin : carte de sa pensée",
+  "mermaid": "flowchart TD\n  n0[\"THOMAS D'AQUIN\"]:::axis\n  fr[\"Foi et raison\"]:::key\n  di[\"Dieu\"]:::key\n  hu[\"Être humain\"]:::key\n  co[\"Connaissance\"]:::key\n  ob[\"Bien agir\"]:::key\n  fr1[\"méthodes distinctes, une seule vérité\"]\n  di1[\"cinq voies : des effets à la cause\"]\n  di2[\"son essence est d'exister\"]\n  hu1[\"unité de l'âme (forme) et du corps (matière)\"]\n  hu2[\"libre arbitre\"]\n  co1[\"commence par les sens\"]\n  co2[\"l'intellect abstrait le concept\"]\n  ob1[\"loi éternelle\"]\n  ob2[\"loi naturelle\"]\n  ob3[\"loi humaine et bien commun\"]\n  n0 --> fr\n  n0 --> di\n  n0 --> hu\n  n0 --> co\n  n0 --> ob\n  fr --> fr1\n  di -->|\"se démontre par\"| di1\n  di -->|\"en lui\"| di2\n  hu -->|\"est\"| hu1\n  hu -->|\"parce qu'il raisonne, il a\"| hu2\n  co --> co1\n  co1 -->|\"et ensuite\"| co2\n  ob -->|\"part de la\"| ob1\n  ob1 -->|\"dans l'être humain, c'est la\"| ob2\n  ob2 -->|\"se concrétise dans la\"| ob3\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "Comment unir Aristote et le christianisme sans confondre ce que l'on sait et ce que l'on croit ?",
+   "raiz": "THOMAS D'AQUIN",
+   "raiz_d": "Tout vient de Dieu et tend vers lui, mais la raison peut l'étudier par ses propres moyens.",
+   "ramas": [
+    {
+     "rel": "deux chemins",
+     "t": "Foi et raison",
+     "k": true,
+     "d": "Des méthodes distinctes et une seule vérité : elles ne peuvent pas se contredire.",
+     "c": [
+      {
+       "rel": "la raison",
+       "t": "Défend la foi, ne la démontre pas",
+       "d": "Elle répond aux objections ; elle ne prouve pas la Trinité."
+      }
+     ]
+    },
+    {
+     "rel": "se démontre",
+     "t": "Dieu",
+     "k": true,
+     "d": "Il n'est pas évident pour nous : on parvient à lui à partir de ses effets.",
+     "c": [
+      {
+       "rel": "par",
+       "t": "Les cinq voies",
+       "d": "Du monde que nous voyons à sa cause première."
+      },
+      {
+       "rel": "en lui coïncident",
+       "t": "Essence et existence",
+       "d": "C'est pourquoi il est infini, immuable et éternel."
+      },
+      {
+       "rel": "donne l'être et le",
+       "t": "Conserve",
+       "d": "Les créatures reçoivent l'être tant qu'elles existent."
+      }
+     ]
+    },
+    {
+     "rel": "une seule substance",
+     "t": "L'être humain",
+     "k": true,
+     "d": "L'âme est la forme du corps.",
+     "c": [
+      {
+       "rel": "de plus",
+       "t": "Âme immortelle",
+       "d": "Comprendre n'est l'activité d'aucun organe."
+      },
+      {
+       "rel": "parce qu'il raisonne",
+       "t": "Libre arbitre",
+       "d": "La pierre ne juge pas, la brebis juge par instinct, l'être humain compare."
+      }
+     ]
+    },
+    {
+     "rel": "commence par les sens",
+     "t": "La connaissance",
+     "d": "Pas d'idées innées.",
+     "c": [
+      {
+       "rel": "de l'image au concept",
+       "t": "Abstraction",
+       "d": "L'intellect tire l'universel du particulier."
+      }
+     ]
+    },
+    {
+     "rel": "guidé par la loi",
+     "t": "Bien agir",
+     "k": true,
+     "d": "Faire le bien et éviter le mal.",
+     "c": [
+      {
+       "rel": "plan de Dieu",
+       "t": "Loi éternelle",
+       "d": "Elle dirige toutes choses."
+      },
+      {
+       "rel": "la part humaine",
+       "t": "Loi naturelle",
+       "k": true,
+       "d": "La raison la connaît et la liberté peut ne pas la respecter.",
+       "c": [
+        {
+         "rel": "se concrétise dans la",
+         "t": "Loi humaine",
+         "d": "Elle doit rechercher le bien commun."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "cruces": [
+    {
+     "de": "Libre arbitre",
+     "rel": "permet de respecter ou non la",
+     "a": "Loi naturelle"
+    },
+    {
+     "de": "Abstraction",
+     "rel": "est possible grâce à l'union de l'âme et du corps dans",
+     "a": "L'être humain"
+    }
+   ],
+   "idea": "Thomas distingue sans séparer : foi et raison, âme et corps, loi de Dieu et loi de la raison sont distinctes, mais s'accordent."
+  }
+ },
+ "B2-REL-02": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Thomas d'Aquin",
+  "title": "Thomas d'Aquin : comment nous connaissons",
+  "mermaid": "flowchart TD\n  ob[\"CHOSE PARTICULIÈRE : ce chêne\"]:::axis\n  se[\"Les sens\"]:::key\n  fa[\"L'imagination ou fantaisie\"]:::key\n  im[\"image de ce chêne\"]\n  ag[\"Intellect agent\"]:::key\n  fo[\"forme universelle\"]\n  po[\"Intellect possible\"]:::key\n  cn[\"concept : arbre\"]\n  ju[\"jugements, raisonnements, science\"]\n  ob -->|\"est captée par\"| se\n  se -->|\"transmettent leurs données à\"| fa\n  fa -->|\"forme l'\"| im\n  im -->|\"sur elle travaille l'\"| ag\n  ag -->|\"abstrait la\"| fo\n  fo -->|\"est reçue par l'\"| po\n  po -->|\"comprend et forme le\"| cn\n  cn -->|\"rend possibles\"| ju\n  vu[\"« ceci est un arbre »\"]\n  cn -->|\"en revenant à l'image, reconnaît :\"| vu\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "Comment passons-nous de la vue de ce chêne à la compréhension de ce qu'est un arbre ?",
+   "raiz": "COMMENT NOUS CONNAISSONS SELON THOMAS",
+   "raiz_d": "Tout commence par les sens, mais ne s'arrête pas à eux : quatre étapes.",
+   "ramas": [
+    {
+     "rel": "premier",
+     "t": "Les sens",
+     "d": "Ils captent des choses particulières : ce chêne, sa couleur, son bruit.",
+     "c": [
+      {
+       "rel": "l'imagination forme",
+       "t": "L'image",
+       "d": "Elle n'a plus la matière du chêne, mais elle reste celle de ce chêne-là."
+      }
+     ]
+    },
+    {
+     "rel": "deuxième",
+     "t": "Intellect agent",
+     "k": true,
+     "d": "Il travaille sur l'image.",
+     "c": [
+      {
+       "rel": "sa tâche",
+       "t": "Abstraire",
+       "k": true,
+       "d": "Il laisse ce qui n'appartient qu'à cet arbre et dégage la forme qu'il partage avec les autres."
+      }
+     ]
+    },
+    {
+     "rel": "troisième",
+     "t": "Intellect possible",
+     "k": true,
+     "d": "Il reçoit cette forme et la comprend.",
+     "c": [
+      {
+       "rel": "naît",
+       "t": "Le concept",
+       "k": true,
+       "d": "Universel : il vaut pour tous les arbres.",
+       "c": [
+        {
+         "rel": "avec lui, nous formons",
+         "t": "Jugements et science",
+         "d": "Nous relions des concepts et nous raisonnons."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "rel": "quatrième",
+     "t": "Le retour à l'image",
+     "d": "« Ceci est un arbre » : le concept s'applique à ce que nous avons devant nous."
+    }
+   ],
+   "cruces": [
+    {
+     "de": "Le retour à l'image",
+     "rel": "relie le concept à",
+     "a": "L'image"
+    },
+    {
+     "de": "Abstraire",
+     "rel": "rend possible",
+     "a": "Le concept"
+    }
+   ],
+   "idea": "Il n'y a ni idées innées ni illumination spéciale : l'image et le concept sont ce par quoi nous connaissons les choses, non ce que nous connaissons."
+  }
+ },
+ "BD-REL-01": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Descartes",
+  "title": "Descartes : de la méthode au système",
+  "mermaid": "flowchart TD\n  r[\"LA PHILOSOPHIE DE DESCARTES\"]:::axis\n  n1[\"Crise du savoir reçu\"]\n  r -->|\"point de départ\"| n1\n  n2[\"L'expérience\"]\n  n1 -->|\"se méfie de\"| n2\n  n3[\"Les mathématiques\"]\n  n1 -->|\"prend pour modèle\"| n3\n  n4[\"La méthode\"]:::key\n  r -->|\"propose\"| n4\n  n5[\"Évidence, analyse, synthèse, énumération\"]\n  n4 -->|\"règles\"| n5\n  n6[\"Intuition et déduction\"]\n  n4 -->|\"opérations de l'esprit\"| n6\n  n7[\"La métaphysique\"]:::key\n  r -->|\"cherche son fondement\"| n7\n  n8[\"Le cogito\"]:::key\n  n7 -->|\"première certitude\"| n8\n  n9[\"Dieu ne trompe pas\"]\n  n7 -->|\"garantie\"| n9\n  n10[\"Le monde et l'être humain\"]\n  r -->|\"retrouve\"| n10\n  n11[\"Étendue et mouvement\"]\n  n10 -->|\"les corps sont\"| n11\n  n12[\"Âme et corps unis\"]\n  n10 -->|\"la personne est\"| n12\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "Comment construire un savoir sûr quand la tradition et les sens font défaut ?",
+   "raiz": "LA PHILOSOPHIE DE DESCARTES",
+   "raiz_d": "La certitude se cherche dans le sujet qui pense, et c'est à partir de lui que se reconstruisent Dieu, le monde et l'être humain.",
+   "ramas": [
+    {
+     "rel": "point de départ",
+     "t": "Crise du savoir reçu",
+     "d": "La philosophie des écoles est discutée tout entière ; les mathématiques, non.",
+     "c": [
+      {
+       "rel": "se méfie des",
+       "t": "L'expérience",
+       "d": "Le sujet reçoit : il est passif et peut se tromper."
+      },
+      {
+       "rel": "prend pour modèle",
+       "t": "Les mathématiques",
+       "d": "Le sujet déduit : il est actif et parvient à des vérités sûres."
+      }
+     ]
+    },
+    {
+     "rel": "propose",
+     "t": "La méthode",
+     "k": true,
+     "d": "Quatre règles pour bien conduire sa raison.",
+     "c": [
+      {
+       "rel": "règles",
+       "t": "Évidence, analyse, synthèse, énumération",
+       "d": "Accepter ce qui est clair, diviser, recomposer et réviser."
+      },
+      {
+       "rel": "opérations de l'esprit",
+       "t": "Intuition et déduction",
+       "d": "Voir d'un coup ce qui est simple et enchaîner les étapes."
+      }
+     ]
+    },
+    {
+     "rel": "cherche son fondement",
+     "t": "La métaphysique",
+     "k": true,
+     "d": "Les racines de l'arbre du savoir.",
+     "c": [
+      {
+       "rel": "première certitude",
+       "t": "Le cogito",
+       "k": true,
+       "d": "Je pense, donc je suis."
+      },
+      {
+       "rel": "garantie",
+       "t": "Dieu ne trompe pas",
+       "d": "Il assure que ce qui est clair et distinct est vrai."
+      }
+     ]
+    },
+    {
+     "rel": "retrouve",
+     "t": "Le monde et l'être humain",
+     "c": [
+      {
+       "rel": "les corps sont",
+       "t": "Étendue et mouvement",
+       "d": "Une grande machine."
+      },
+      {
+       "rel": "la personne est",
+       "t": "Âme et corps unis",
+       "d": "Deux substances distinctes qui forment un tout."
+      }
+     ]
+    }
+   ],
+   "cruces": [
+    {
+     "de": "Les mathématiques",
+     "rel": "inspire",
+     "a": "La méthode"
+    },
+    {
+     "de": "Le cogito",
+     "rel": "est le modèle de",
+     "a": "Évidence, analyse, synthèse, énumération"
+    },
+    {
+     "de": "Dieu ne trompe pas",
+     "rel": "garantit",
+     "a": "Le monde et l'être humain"
+    }
+   ],
+   "idea": "Descartes commence par le sujet : la raison se donne une méthode, trouve dans le cogito une vérité indubitable, s'appuie sur Dieu et, à partir de là, retrouve le monde comme une machine que les mathématiques peuvent expliquer."
+  }
+ },
+ "BD-REL-02": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Descartes",
+  "title": "Descartes : du doute à Dieu et au monde",
+  "mermaid": "flowchart TD\n  r[\"DU DOUTE AU MONDE\"]:::axis\n  n1[\"Le doute méthodique\"]\n  r -->|\"1. commencer par\"| n1\n  n2[\"Les sens\"]\n  n1 -->|\"premier motif\"| n2\n  n3[\"Le rêve\"]\n  n1 -->|\"deuxième motif\"| n3\n  n4[\"Le malin génie\"]\n  n1 -->|\"troisième motif\"| n4\n  n5[\"Je pense, donc je suis\"]:::key\n  r -->|\"2. résiste\"| n5\n  n6[\"Critère de certitude\"]\n  n5 -->|\"d'où vient le\"| n6\n  n7[\"Les idées\"]\n  r -->|\"3. regarder en soi\"| n7\n  n8[\"Adventices\"]\n  n7 -->|\"semblent venir du dehors\"| n8\n  n9[\"Factices\"]\n  n7 -->|\"inventées par moi\"| n9\n  n10[\"Innées\"]:::key\n  n7 -->|\"sont dans l'esprit\"| n10\n  n11[\"Dieu existe\"]:::key\n  r -->|\"4. sortir du moi\"| n11\n  n12[\"Cause de l'idée d'infini\"]\n  n11 -->|\"Méditation III\"| n12\n  n13[\"Cause de mon existence\"]\n  n11 -->|\"Méditation III\"| n13\n  n14[\"Argument ontologique\"]\n  n11 -->|\"Méditation V\"| n14\n  n15[\"Les corps existent\"]\n  r -->|\"5. retrouver\"| n15\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "Comment passe-t-on du doute sur toutes choses à la certitude que le monde existe ?",
+   "raiz": "DU DOUTE AU MONDE",
+   "raiz_d": "Le chemin des Méditations : chaque pas s'appuie sur le précédent.",
+   "ramas": [
+    {
+     "rel": "1. commencer par",
+     "t": "Le doute méthodique",
+     "d": "Traiter comme faux tout ce qui admet le moindre doute.",
+     "c": [
+      {
+       "rel": "premier motif",
+       "t": "Les sens",
+       "d": "Ils trompent parfois."
+      },
+      {
+       "rel": "deuxième motif",
+       "t": "Le rêve",
+       "d": "Il n'y a pas de signe sûr pour le distinguer de la veille."
+      },
+      {
+       "rel": "troisième motif",
+       "t": "Le malin génie",
+       "d": "Même les mathématiques pourraient être une tromperie."
+      }
+     ]
+    },
+    {
+     "rel": "2. résiste",
+     "t": "Je pense, donc je suis",
+     "k": true,
+     "d": "Pendant que je doute, je pense ; et si je pense, j'existe.",
+     "c": [
+      {
+       "rel": "d'où vient le",
+       "t": "Critère de certitude",
+       "d": "Est vrai ce que je vois clairement et distinctement."
+      }
+     ]
+    },
+    {
+     "rel": "3. regarder en soi",
+     "t": "Les idées",
+     "c": [
+      {
+       "rel": "semblent venir du dehors",
+       "t": "Adventices",
+       "d": "Le soleil, la chaleur."
+      },
+      {
+       "rel": "inventées par moi",
+       "t": "Factices",
+       "d": "La sirène."
+      },
+      {
+       "rel": "sont dans l'esprit",
+       "t": "Innées",
+       "k": true,
+       "d": "Dieu, le triangle."
+      }
+     ]
+    },
+    {
+     "rel": "4. sortir du moi",
+     "t": "Dieu existe",
+     "k": true,
+     "c": [
+      {
+       "rel": "Méditation III",
+       "t": "Cause de l'idée d'infini",
+       "d": "Un être fini ne peut pas l'avoir produite."
+      },
+      {
+       "rel": "Méditation III",
+       "t": "Cause de mon existence",
+       "d": "Si je m'étais créé moi-même, je me serais fait parfait."
+      },
+      {
+       "rel": "Méditation V",
+       "t": "Argument ontologique",
+       "d": "À l'être parfait, l'existence ne peut pas manquer."
+      }
+     ]
+    },
+    {
+     "rel": "5. retrouver",
+     "t": "Les corps existent",
+     "d": "Je reçois des sensations que je ne choisis pas, et Dieu ne me tromperait pas sur leur origine."
+    }
+   ],
+   "cruces": [
+    {
+     "de": "Innées",
+     "rel": "contiennent l'idée de",
+     "a": "Dieu existe"
+    },
+    {
+     "de": "Dieu existe",
+     "rel": "garantit le",
+     "a": "Critère de certitude"
+    },
+    {
+     "de": "Critère de certitude",
+     "rel": "sert à prouver que",
+     "a": "Dieu existe"
+    },
+    {
+     "de": "Dieu existe",
+     "rel": "permet d'affirmer que",
+     "a": "Les corps existent"
+    }
+   ],
+   "idea": "Le doute laisse debout le moi qui pense ; parmi ses idées apparaît celle de Dieu, et Dieu garantit le critère et le monde. Arnauld a objecté qu'il y a là un cercle : Dieu garantit le critère avec lequel on prouve Dieu."
+  }
+ },
+ "BD-REL-03": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Descartes",
+  "title": "Descartes : le monde comme machine",
+  "mermaid": "flowchart TD\n  r[\"LA SUBSTANCE ÉTENDUE\"]:::axis\n  n1[\"Étendue, figure et mouvement\"]:::key\n  r -->|\"se réduit à\"| n1\n  n2[\"Couleurs, odeurs et saveurs\"]\n  n1 -->|\"restent dehors\"| n2\n  n3[\"Le morceau de cire\"]\n  n1 -->|\"exemple\"| n3\n  n4[\"Une machine\"]:::key\n  r -->|\"fonctionne comme\"| n4\n  n5[\"Les animaux\"]\n  n4 -->|\"aussi\"| n5\n  n6[\"Le corps humain\"]\n  n4 -->|\"et\"| n6\n  n7[\"Trois lois de la nature\"]\n  r -->|\"obéit à\"| n7\n  n8[\"Inertie\"]\n  n7 -->|\"première\"| n8\n  n9[\"Ligne droite\"]\n  n7 -->|\"deuxième\"| n9\n  n10[\"Choc\"]\n  n7 -->|\"troisième\"| n10\n  n11[\"Les tourbillons\"]\n  r -->|\"explique les planètes par\"| n11\n  n12[\"Ils ne permettent pas de calculer\"]\n  n11 -->|\"échouent car\"| n12\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "Que reste-t-il de la nature si l'on n'admet que ce qui peut se mesurer ?",
+   "raiz": "LA SUBSTANCE ÉTENDUE",
+   "raiz_d": "Des corps, on ne comprend clairement qu'une chose : ils occupent de l'espace, en longueur, largeur et hauteur.",
+   "ramas": [
+    {
+     "rel": "se réduit à",
+     "t": "Étendue, figure et mouvement",
+     "k": true,
+     "c": [
+      {
+       "rel": "restent dehors",
+       "t": "Couleurs, odeurs et saveurs",
+       "d": "Ce sont nos sensations, non des propriétés des corps."
+      },
+      {
+       "rel": "exemple",
+       "t": "Le morceau de cire",
+       "d": "Tout ce qui est sensible change, et c'est toujours la même cire."
+      }
+     ]
+    },
+    {
+     "rel": "fonctionne comme",
+     "t": "Une machine",
+     "k": true,
+     "d": "Tout s'explique par des chocs, sans fins ni forces occultes.",
+     "c": [
+      {
+       "rel": "aussi",
+       "t": "Les animaux",
+       "d": "Des automates sans pensée."
+      },
+      {
+       "rel": "et",
+       "t": "Le corps humain",
+       "d": "Le cœur, par exemple, serait mû par la chaleur."
+      }
+     ]
+    },
+    {
+     "rel": "obéit à",
+     "t": "Trois lois de la nature",
+     "d": "Dieu conserve toujours la même quantité de mouvement.",
+     "c": [
+      {
+       "rel": "première",
+       "t": "Inertie",
+       "d": "Chaque chose reste comme elle est si rien ne la change."
+      },
+      {
+       "rel": "seconde",
+       "t": "Ligne droite",
+       "d": "Tout mouvement tend à continuer en ligne droite."
+      },
+      {
+       "rel": "troisième",
+       "t": "Choc",
+       "d": "Un corps perd le mouvement qu'un autre gagne."
+      }
+     ]
+    },
+    {
+     "rel": "explique les planètes par",
+     "t": "Les tourbillons",
+     "d": "Des remous de matière qui entraînent les planètes.",
+     "c": [
+      {
+       "rel": "échouent car",
+       "t": "Ils ne permettent pas de calculer",
+       "d": "On n'en tire pas les lois de Kepler."
+      }
+     ]
+    }
+   ],
+   "cruces": [
+    {
+     "de": "Une machine",
+     "rel": "n'a besoin que de",
+     "a": "Étendue, figure et mouvement"
+    },
+    {
+     "de": "Inertie",
+     "rel": "sera reprise par Newton, contre",
+     "a": "Les tourbillons"
+    }
+   ],
+   "idea": "Descartes ne laisse dans les corps que ce que les mathématiques peuvent traiter. Sa physique a vu juste avec l'inertie et s'est trompée avec les tourbillons, mais son programme, expliquer la nature comme une machine, a marqué la science moderne."
+  }
+ },
+ "BD-REL-04": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Descartes",
+  "title": "Descartes : l'être humain, âme et corps",
+  "mermaid": "flowchart TD\n  r[\"L'ÊTRE HUMAIN CHEZ DESCARTES\"]:::axis\n  n1[\"L'âme\"]:::key\n  r -->|\"d'un côté\"| n1\n  n2[\"Entendement\"]\n  n1 -->|\"faculté qui perçoit\"| n2\n  n3[\"Volonté\"]\n  n1 -->|\"faculté qui décide\"| n3\n  n4[\"Le corps\"]:::key\n  r -->|\"de l'autre\"| n4\n  n5[\"La glande pinéale\"]\n  r -->|\"communiquent dans\"| n5\n  n6[\"L'âme est unie à tout le corps\"]\n  n5 -->|\"même si\"| n6\n  n7[\"Comment ce qui est inétendu meut-il ce qui est étendu ?\"]:::key\n  n5 -->|\"objection d'Élisabeth\"| n7\n  n8[\"Les passions\"]\n  r -->|\"de l'union naissent\"| n8\n  n9[\"La prudence\"]\n  n8 -->|\"se gouvernent par\"| n9\n  n10[\"La morale par provision\"]\n  r -->|\"en attendant\"| n10\n  n11[\"Ce qui dépend de moi\"]\n  n10 -->|\"fond stoïcien\"| n11\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "Si l'âme et le corps sont deux substances, comment peuvent-ils former une seule personne ?",
+   "raiz": "L'ÊTRE HUMAIN CHEZ DESCARTES",
+   "raiz_d": "Une chose qui pense, étroitement unie à une machine.",
+   "ramas": [
+    {
+     "rel": "d'un côté",
+     "t": "L'âme",
+     "k": true,
+     "d": "Substance pensante, sans étendue.",
+     "c": [
+      {
+       "rel": "faculté qui perçoit",
+       "t": "Entendement",
+       "d": "Limité : il ne voit clairement que certaines choses."
+      },
+      {
+       "rel": "faculté qui décide",
+       "t": "Volonté",
+       "d": "Libre : elle peut affirmer plus qu'elle ne comprend."
+      }
+     ]
+    },
+    {
+     "rel": "de l'autre",
+     "t": "Le corps",
+     "k": true,
+     "d": "Substance étendue : une machine sans pensée."
+    },
+    {
+     "rel": "communiquent dans",
+     "t": "La glande pinéale",
+     "d": "La seule partie du cerveau qui ne lui semblait pas double.",
+     "c": [
+      {
+       "rel": "même si",
+       "t": "L'âme est unie à tout le corps",
+       "d": "Elle n'est pas comme un pilote en son navire."
+      },
+      {
+       "rel": "objection d'Élisabeth",
+       "t": "Comment ce qui est inétendu meut-il ce qui est étendu ?",
+       "k": true,
+       "d": "Le problème dont hérite toute la philosophie moderne."
+      }
+     ]
+    },
+    {
+     "rel": "de l'union naissent",
+     "t": "Les passions",
+     "d": "Bonnes par nature, mais elles exagèrent les biens et les maux.",
+     "c": [
+      {
+       "rel": "se gouvernent par",
+       "t": "La prudence",
+       "d": "Penser aux raisons avant de décider."
+      }
+     ]
+    },
+    {
+     "rel": "en attendant",
+     "t": "La morale par provision",
+     "d": "Des règles pour vivre pendant qu'on cherche la vérité.",
+     "c": [
+      {
+       "rel": "fond stoïcien",
+       "t": "Ce qui dépend de moi",
+       "d": "Changer mes désirs plutôt que l'ordre du monde."
+      }
+     ]
+    }
+   ],
+   "cruces": [
+    {
+     "de": "Le corps",
+     "rel": "produit dans l'âme",
+     "a": "Les passions"
+    },
+    {
+     "de": "Volonté",
+     "rel": "suit la raison dans",
+     "a": "La prudence"
+    },
+    {
+     "de": "L'âme",
+     "rel": "agit dans",
+     "a": "La glande pinéale"
+    }
+   ],
+   "idea": "Descartes distingue deux substances et affirme en même temps qu'elles forment un tout. Les passions sont la preuve de cette union, et les gouverner par la raison est la tâche de la vie morale."
   }
  },
  "BH-REL-01": {
@@ -444,6 +1075,171 @@ const ESQUEMAS = {
    "idea": "Pour Hume, tout commence dans les impressions : les idées en sont des copies, et il n'y a que deux savoirs, les relations d'idées (nécessaires) et les questions de fait (contingentes)."
   }
  },
+ "BH-REL-03": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Hume",
+  "title": "La morale chez Hume",
+  "mermaid": "flowchart TD\n  mor[\"LA MORALE\"]:::axis\n  mue[\"pousse à agir\"]\n  raz[\"la raison\"]:::key\n  vf[\"juge du vrai et du faux\"]\n  sola[\"à elle seule, elle ne meut pas\"]\n  sen[\"LE SENTIMENT\"]:::axis\n  apr[\"plaisir ou rejet particulier\"]\n  sim[\"la sympathie\"]:::key\n  uti[\"l'utile et l'agréable\"]:::key\n  jus[\"la justice\"]\n  mor -->|\"est pratique :\"| mue\n  mor -->|\"ne naît pas seulement de\"| raz\n  raz -->|\"sa tâche\"| vf\n  raz -->|\"mais\"| sola\n  mor -->|\"a pour source\"| sen\n  sen -->|\"consiste en\"| apr\n  sen -->|\"se communique par\"| sim\n  sim -->|\"nous fait approuver\"| uti\n  raz -->|\"calcule\"| uti\n  uti -->|\"exemple\"| jus\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "D'où vient la distinction entre le bien et le mal : de la raison ou du sentiment ?",
+   "raiz": "LA MORALE CHEZ HUME",
+   "raiz_d": "La morale influe sur ce que nous faisons. Sa source doit être quelque chose qui puisse nous mouvoir.",
+   "ramas": [
+    {
+     "rel": "ne suffit pas",
+     "t": "La raison",
+     "d": "Elle juge si une chose est vraie ou fausse : elle compare des idées ou vérifie des faits.",
+     "c": [
+      {
+       "rel": "limite",
+       "t": "À elle seule, elle ne pousse pas à agir",
+       "d": "Elle renseigne sur les moyens ; il faut un désir qui pousse."
+      },
+      {
+       "rel": "preuve par les relations",
+       "t": "Le chêne et le parricide",
+       "d": "Même relation entre celui qui naît et celui qui meurt ; jugement différent."
+      },
+      {
+       "rel": "preuve par les faits",
+       "t": "Le meurtre prémédité",
+       "d": "À ne regarder que le fait, le « vice » n'apparaît nulle part."
+      }
+     ]
+    },
+    {
+     "rel": "source de la morale",
+     "t": "Le sentiment",
+     "k": true,
+     "d": "Un plaisir ou un rejet particulier quand on contemple une action ou un caractère.",
+     "c": [
+      {
+       "rel": "comment il est",
+       "t": "Doux, immédiat et désintéressé",
+       "d": "Il se sent, il ne se déduit pas ; nous pouvons même admirer un ennemi."
+      },
+      {
+       "rel": "se communique par",
+       "t": "La sympathie",
+       "d": "Ce qui arrive aux autres nous réjouit ou nous peine."
+      }
+     ]
+    },
+    {
+     "rel": "ce que nous approuvons",
+     "t": "L'utile et l'agréable",
+     "k": true,
+     "d": "Pour soi-même ou pour les autres (Enquête sur les principes de la morale).",
+     "c": [
+      {
+       "rel": "aide",
+       "t": "La raison calcule les conséquences",
+       "d": "Elle guide le sentiment, mais ne le remplace pas."
+      },
+      {
+       "rel": "exemple",
+       "t": "La justice",
+       "d": "Utile parce que les biens sont rares : avec l'air, personne n'est injuste."
+      }
+     ]
+    },
+    {
+     "rel": "avertissement logique",
+     "t": "De l'« être » on ne déduit pas le « devoir être »",
+     "d": "De la façon dont les choses sont, il ne s'ensuit pas, sans plus, comment elles doivent être."
+    }
+   ],
+   "cruces": [
+    {
+     "de": "La sympathie",
+     "rel": "nous fait approuver",
+     "a": "L'utile et l'agréable"
+    }
+   ],
+   "idea": "Pour Hume, le bien et le mal se sentent plus qu'ils ne se jugent ; la raison oriente ce sentiment en montrant ce qui est utile à tous, mais elle ne le crée pas."
+  }
+ },
+ "BH-REL-04": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Hume",
+  "title": "La société chez Hume",
+  "mermaid": "flowchart TD\n  soc[\"LA SOCIÉTÉ\"]:::axis\n  con[\"le contrat\"]\n  nec[\"des besoins et peu d'armes\"]\n  fam[\"la famille\"]:::key\n  ven[\"force, habileté et sécurité\"]\n  cov[\"LA CONVENTION\"]:::axis\n  int[\"intérêt commun, sans promesse\"]\n  jus[\"justice et propriété\"]:::key\n  gob[\"le gouvernement\"]:::key\n  obe[\"obéissance par utilité\"]\n  reb[\"rébellion en cas de tyrannie\"]\n  soc -->|\"n'a pas pour origine\"| con\n  soc -->|\"remédie à\"| nec\n  soc -->|\"commence dans\"| fam\n  fam -->|\"enseigne ses avantages\"| ven\n  soc -->|\"se consolide par\"| cov\n  cov -->|\"est\"| int\n  cov -->|\"donne lieu à\"| jus\n  jus -->|\"plus tard, est protégée par\"| gob\n  gob -->|\"on lui doit\"| obe\n  obe -->|\"s'il cesse d'être utile\"| reb\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "Pourquoi vivons-nous ensemble et obéissons-nous, si personne n'a signé de contrat ?",
+   "raiz": "LA SOCIÉTÉ CHEZ HUME",
+   "raiz_d": "Une quatrième voie face à Hobbes, Locke et Rousseau : à l'origine se trouvent le besoin et l'habitude.",
+   "ramas": [
+    {
+     "rel": "point de départ",
+     "t": "De grands besoins, peu d'armes",
+     "d": "Ni les griffes du lion ni la vie simple de la brebis.",
+     "c": [
+      {
+       "rel": "premier groupe",
+       "t": "La famille",
+       "d": "On y apprend, par habitude, qu'on vit mieux ensemble."
+      },
+      {
+       "rel": "avantages",
+       "t": "Force, habileté et sécurité",
+       "d": "L'union additionne les efforts, répartit les tâches et protège."
+      }
+     ]
+    },
+    {
+     "rel": "se consolide par",
+     "t": "La convention",
+     "k": true,
+     "d": "Chacun s'ajuste à l'autre parce que tous sentent que c'est leur intérêt.",
+     "c": [
+      {
+       "rel": "n'est pas",
+       "t": "Une promesse",
+       "d": "Promettre est déjà une coutume sociale : cela suppose la société."
+      },
+      {
+       "rel": "exemple",
+       "t": "Deux personnes qui rament",
+       "d": "Elles suivent le même rythme sans l'avoir promis."
+      },
+      {
+       "rel": "donne lieu à",
+       "t": "Justice et propriété",
+       "d": "D'abord la règle de respecter ce qui est à autrui ; ensuite, ces idées."
+      }
+     ]
+    },
+    {
+     "rel": "arrive plus tard",
+     "t": "Le gouvernement",
+     "k": true,
+     "d": "Les guerres et l'accroissement des richesses l'ont rendu nécessaire.",
+     "c": [
+      {
+       "rel": "on obéit par",
+       "t": "Utilité",
+       "d": "Non parce que nous y aurions consenti."
+      },
+      {
+       "rel": "limite",
+       "t": "Rébellion contre la tyrannie",
+       "d": "Légitime seulement dans les cas graves : toute révolte détruit aussi."
+      }
+     ]
+    }
+   ],
+   "cruces": [
+    {
+     "de": "Le gouvernement",
+     "rel": "protège",
+     "a": "Justice et propriété"
+    }
+   ],
+   "idea": "Hume remplace le contrat par la convention : la société, la justice et l'obéissance se maintiennent parce qu'elles sont utiles, non parce que quelqu'un les aurait promises."
+  }
+ },
  "CK-REL-01": {
   "subject": "hf",
   "block": "C",
@@ -496,6 +1292,11 @@ const ESQUEMAS = {
      "t": "Que dois-je faire ?",
      "d": "Usage pratique de la raison : il part du fait moral.",
      "c": [
+      {
+       "rel": "part d'un",
+       "t": "Fait de la raison",
+       "d": "La conscience du devoir s'impose par elle-même : elle ne se déduit de rien d'antérieur. C'est par elle que nous savons que nous sommes libres."
+      },
       {
        "rel": "répond avec l'",
        "t": "Impératif catégorique",
@@ -826,9 +1627,24 @@ const ESQUEMAS = {
      "t": "Révolution prolétarienne",
      "c": [
       {
+       "rel": "exige d'abord",
+       "t": "Conscience de classe",
+       "d": "Les travailleurs voient que leur problème n'est pas personnel, mais commun."
+      },
+      {
+       "rel": "s'organise dans le",
+       "t": "Parti ouvrier",
+       "d": "Il donne une forme politique à cette conscience pour conquérir le pouvoir."
+      },
+      {
+       "rel": "passe par la",
+       "t": "Dictature du prolétariat",
+       "d": "Étape de transition : les usines, la terre et le capital deviennent la propriété de tous."
+      },
+      {
        "rel": "mène à la",
        "t": "Société sans classes",
-       "d": "Communisme : fin de l'exploitation et de l'aliénation."
+       "d": "Communisme : fin de l'exploitation et de l'aliénation. Sans classes à soumettre, l'État s'éteint."
       }
      ]
     }
@@ -838,6 +1654,11 @@ const ESQUEMAS = {
      "de": "La dialectique",
      "rel": "devient",
      "a": "Lutte des classes"
+    },
+    {
+     "de": "Lutte des classes",
+     "rel": "éveille la",
+     "a": "Conscience de classe"
     },
     {
      "de": "La valeur-travail",
@@ -4519,9 +5340,19 @@ const ESQUEMAS = {
        "d": "Il y a toujours un choix : ne pas choisir est déjà un choix."
       },
       {
+       "rel": "se vit comme",
+       "t": "Angoisse, délaissement et désespoir",
+       "d": "Je réponds devant tous, personne ne choisit à ma place et il n'y a pas de garanties."
+      },
+      {
        "rel": "on s'en échappe par la",
        "t": "La mauvaise foi",
        "d": "Illusion qu'on se fait à soi-même : « je suis comme ça », « je n'avais pas le choix »."
+      },
+      {
+       "rel": "s'assume par",
+       "t": "L'engagement",
+       "d": "Responsabilité devant les autres et valeurs que l'on crée en agissant."
       }
      ]
     },

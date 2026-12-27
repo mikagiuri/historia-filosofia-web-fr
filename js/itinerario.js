@@ -693,7 +693,7 @@
   }
   /* (24-10) ampliación de 1.º (actividades_74): enlaces del final del tema a sus apartados nuevos */
   var AMPLIACION_FIL = {
-    "fil-t2": [["#teoria/fil-t2/4", "Les émotions : le corps qui évalue"], ["#teoria/fil-t2/3", "Des attitudes aux politiques : cinq modèles de coexistence"]],
+    "fil-t2": [["#teoria/fil-t2/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas", "Les émotions : le corps qui évalue"], ["#teoria/fil-t2/cultura-identidad-y-diversidad", "Des attitudes aux politiques : cinq modèles de coexistence"]],
     "fil-t3": [["#teoria/fil-t3/1", "Pouvons-nous nous fier à ce que nous percevons et à ce dont nous nous souvenons ?"], ["#teoria/fil-t3/5", "La post-vérité, plus en profondeur"], ["#teoria/fil-t3/7", "Qui a pu faire de la science : des barrières datées"], ["#teoria/fil-t3/7", "L'effet Matilda"]],
     "fil-metafisica": [["#teoria/fil-metafisica/5", "L'intelligence artificielle, objet d'étude philosophique"]],
     "fil-t4": [["#teoria/fil-t4/12", "Pourquoi nous raisonnons mal : les biais cognitifs"]],

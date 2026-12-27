@@ -221,7 +221,7 @@ const DICCIONARIO = [
   "impg": 13,
   "t": "Anticapitalisme",
   "id": "g-anticapitalismo",
-  "et": "*Capital*, du latin *capitalis*, de *caput*, « tête » : l'essentiel d'une dette ou de biens.",
+  "et": "*Capital*, du latin *capitalis*, de *caput*, « tête » : la partie principale d'une dette ou de biens.",
   "area": "Économie",
   "bloque": "C",
   "unidad": "C5A",

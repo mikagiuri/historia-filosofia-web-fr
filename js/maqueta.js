@@ -88,47 +88,47 @@ const MAQUETA = {
   "alt": "Fresque de Raphaël avec Platon et Aristote au centre",
   "pie": "L'École d'Athènes (Raphaël) : Platon montre le haut et Aristote, la terre."
  },
- "fil-t2-3": {
+ "fil-t2-ampliacion-3": {
   "tipo": "img",
   "src": "media/ilustraciones/fil_gauguin.jpg",
   "t": "D'où venons-nous ? Que sommes-nous ? Où allons-nous ? (Gauguin)",
   "alt": "Grand tableau de Gauguin avec des figures humaines dans un paysage tropical et le titre des trois questions peint dans le coin supérieur gauche",
   "pie": "Gauguin a peint en 1897 les mêmes questions qui ouvrent cette section : que sommes-nous, d'où venons-nous et où allons-nous."
  },
- "fil-t2-76": {
+ "fil-t2-ampliacion-76": {
   "tipo": "img",
   "src": "media/ilustraciones/fil_darwin_caricatura.jpg",
   "t": "Caricature de Darwin (1871)",
   "alt": "Caricature victorienne représentant Darwin avec un corps de singe, faisant allusion à sa théorie de l'évolution",
   "pie": "La caricature montre la polémique que Darwin a déclenchée en appliquant la sélection naturelle à l'être humain, le même mécanisme qui explique la résistance bactérienne décrite dans ce paragraphe."
  },
- "fil-t2-11": {
+ "fil-t2-ampliacion-11": {
   "tipo": "esquema",
   "id": "FIL-T2-01",
   "pie": "Le schéma synthétise la distinction entre hominisation (biologie) et humanisation (culture) que ce paragraphe introduit."
  },
- "fil-t2-18": {
+ "fil-t2-ampliacion-18": {
   "tipo": "img",
   "src": "media/ilustraciones/altamira_bison.jpg",
   "t": "Bison d'Altamira",
   "alt": "Peinture rupestre paléolithique d'un bison dans la grotte d'Altamira, avec des couleurs ocres et noires sur la roche",
   "pie": "Le bison d'Altamira est un exemple de culture immatérielle devenue objet : croyance, symbole et technique réunis sur une paroi rocheuse."
  },
- "fil-t2-22": {
+ "fil-t2-ampliacion-22": {
   "tipo": "img",
   "src": "media/retratos/museo/beauvoir.jpg",
   "t": "Simone de Beauvoir",
   "alt": "Dessin de Simone de Beauvoir",
   "pie": "Beauvoir a montré avec son œuvre que ce qui est considéré comme « naturel » chez les hommes et les femmes est en grande partie de la culture apprise, ce qui est au cœur du débat sur l'ethnocentrisme et le relativisme."
  },
- "fil-t2-29": {
+ "fil-t2-ampliacion-29": {
   "tipo": "img",
   "src": "media/retratos/museo/platon.jpg",
   "t": "Platon",
   "alt": "Buste en marbre de Platon avec barbe et expression sereine",
   "pie": "Platon est le premier grand défenseur du dualisme : l'âme immortelle prisonnière dans un corps matériel, idée centrale de ce paragraphe."
  },
- "fil-t2-32": {
+ "fil-t2-ampliacion-32": {
   "tipo": "esquema",
   "id": "FIL-T2-02",
   "pie": "Le schéma ordonne les positions du débat esprit-corps (dualisme, théorie de l'identité, fonctionnalisme) que ce paragraphe résume."
@@ -140,14 +140,14 @@ const MAQUETA = {
   "alt": "Photographie de Karl Marx assis, avec barbe et costume sombre, prise par John Jabez Edwin Mayall en 1875",
   "pie": "Marx est le premier auteur cité dans ce paragraphe sur les conceptions contemporaines de l'être humain : travail, aliénation et être social."
  },
- "fil-t2-50": {
+ "fil-t2-ampliacion-50": {
   "tipo": "img",
   "src": "media/retratos/museo/kant.jpg",
   "t": "Emmanuel Kant",
   "alt": "Portrait d'Emmanuel Kant peint par Johann Gottlieb Becker, avec perruque blanche et costume d'époque",
   "pie": "Kant a formulé le concept de personne comme fin en soi et jamais comme moyen, ce qui est exactement ce que définit ce paragraphe."
  },
- "fil-t2-67": {
+ "fil-t2-ampliacion-67": {
   "tipo": "img",
   "src": "media/retratos/museo2/camus.jpg",
   "t": "Albert Camus",

@@ -386,7 +386,7 @@
     ],
     "hf-historicidad": [
       {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"Tu as déjà vu en 1re ce qu’est la philosophie ; ici tu distingues son historicité et son universalité."},
-      {"k":"fil-t2","n":2,"tit":"Qu'est-ce que l'être humain ?","txt":"Tu as déjà vu en 1re la question de l’être humain ; ici tu la traites comme une question universelle qui réapparaît dans chaque contexte."},
+      {"k":"fil-t2","n":2,"tit":"L'être humain : le regard philosophique","txt":"Tu as déjà vu en 1re la question de l’être humain ; ici tu la traites comme une question universelle qui réapparaît dans chaque contexte."},
       {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Tu as déjà vu en 1re que se demander ce qui existe est inévitable ; ici tu vois comment cette question réapparaît historiquement."},
       {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Tu as déjà vu en 1re la question de la vie bonne ; ici tu vois pourquoi elle réapparaît dans des contextes différents."}
     ],
@@ -396,13 +396,13 @@
     ],
     "hf-preso": [
       {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"Tu as déjà vu en 1re l’origine rationnelle de la philosophie ; ici tu concrétises cette recherche dans le problème de la physis et de l’arché."},
-      {"k":"fil-t2","n":2,"tit":"Qu'est-ce que l'être humain ?","txt":"Tu as déjà vu en 1re l’énigme de l’identité ; ici tu le relies au problème présocratique du changement."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-problema-de-la-identidad-personal","n":2,"tit":"Pour aller plus loin : corps et esprit, culture, identité et sens","txt":"Tu as déjà vu en 1re l’énigme de l’identité ; ici tu le relies au problème présocratique du changement."},
       {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Tu as déjà vu en 1re l’opposition apparence/réalité ; ici tu la situes dans le problème présocratique de l’être."},
       {"k":"fil-t7","n":7,"tit":"Qu’est-ce que l’art ? (Esthétique)","txt":"Tu as déjà vu en 1re la beauté comme nombre ; ici tu reprends les pythagoriciens comme philosophes de la physis."}
     ],
     "hf-platon": [
       {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"Tu as déjà vu en 1re les types de savoir ; ici tu distingues opinion et science chez Platon."},
-      {"k":"fil-t2","n":2,"tit":"Qu'est-ce que l'être humain ?","txt":"Tu as déjà vu en 1re la séparation corps-âme ; ici Platon la fonde dans sa théorie des Idées."},
+      {"k":"fil-t2","n":2,"tit":"L'être humain : le regard philosophique","txt":"Tu as déjà vu en 1re la séparation corps-âme ; ici Platon la fonde dans sa théorie des Idées."},
       {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"Tu as déjà vu en 1re la tension sens/raison ; ici tu l’expliques à partir de la théorie platonicienne des Idées."},
       {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Tu as déjà vu en 1re la suspicion à l’égard des sens ; ici Platon la transforme en théorie des Idées."},
       {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Tu as déjà vu en 1re l’objectivisme moral ; ici Platon lui donne son fondement métaphysique."},
@@ -427,18 +427,18 @@
     ],
     "hf-metafisica": [
       {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"Tu as déjà vu en 1re ce qu’est la métaphysique ; ici tu entres dans le débat moderne entre dualisme et matérialisme."},
-      {"k":"fil-t2","n":2,"tit":"Qu'est-ce que l'être humain ?","txt":"Tu as déjà vu en 1re l’opposition dualisme/monisme ; ici tu la situes dans la métaphysique moderne."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas","n":2,"tit":"Pour aller plus loin : corps et esprit, culture, identité et sens","txt":"Tu as déjà vu en 1re l’opposition dualisme/monisme ; ici tu la situes dans la métaphysique moderne."},
       {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Tu as déjà vu en 1re les types de réalité ; ici tu vois le débat moderne entre dualisme et matérialisme."}
     ],
     "hf-etica-deber": [
       {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"Tu as déjà vu en 1re que l’éthique est une branche ; ici tu distingues les éthiques du bonheur et les éthiques du devoir."},
-      {"k":"fil-t2","n":2,"tit":"Qu'est-ce que l'être humain ?","txt":"Tu as déjà vu en 1re l’idée de personne ; ici Kant la fonde comme fin en soi et dignité."},
+      {"k":"fil-t2","n":2,"tit":"L'être humain : le regard philosophique","txt":"Tu as déjà vu en 1re l’idée de personne ; ici Kant la fonde comme fin en soi et dignité."},
       {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Tu as déjà vu en 1re le problème de la liberté ; ici Kant l’exige pour l’éthique du devoir."},
       {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Tu as déjà vu en 1re l’autonomie kantienne ; ici tu l’intègres dans l’éthique du devoir."}
     ],
     "hf-analitica": [
       {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"Tu as déjà vu en 1re la relation entre philosophie et science ; ici tu étudies la philosophie des sciences et le tournant linguistique."},
-      {"k":"fil-t2","n":2,"tit":"Qu'est-ce que l'être humain ?","txt":"Tu as déjà vu en 1re que le langage définit la personne ; ici tu étudies comment le langage ordonne le monde."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/conciencia-lenguaje-y-persona","n":2,"tit":"Pour aller plus loin : corps et esprit, culture, identité et sens","txt":"Tu as déjà vu en 1re que le langage définit la personne ; ici tu étudies comment le langage ordonne le monde."},
       {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"Tu as déjà vu en 1re la vérité des jugements ; ici tu l’analyses à partir du langage et de la logique."},
       {"k":"fil-t4","n":4,"tit":"Logique et argumentation","txt":"Tu as déjà vu en 1re la logique de Frege et de Russell ; ici tu comprends pourquoi Russell a voulu ordonner le monde en mots."},
       {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Tu as déjà vu en 1re l’émotivisme d’Ayer ; ici tu le situes dans la philosophie analytique."},
@@ -450,7 +450,7 @@
     ],
     "hf-siglo21": [
       {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"Tu as déjà vu en 1re à quoi sert la philosophie ; ici tu appliques ces fonctions aux défis du XXIe siècle."},
-      {"k":"fil-t2","n":2,"tit":"Qu'est-ce que l'être humain ?","txt":"Tu as déjà vu en 1re que la culture construit l’identité et des normes ; ici tu analyses les normes de genre et de corps comme des constructions sociales."},
+      {"k":"fil-t2","ir":"fil-t2-ciencias/la-socializacion-aprender-a-ser-humano","n":2,"tit":"L'être humain selon les sciences : hominisation et humanisation","txt":"Tu as déjà vu en 1re que la culture construit l’identité et des normes ; ici tu analyses les normes de genre et de corps comme des constructions sociales."},
       {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"Tu as déjà vu en 1re le problème de la post-vérité ; ici tu l’insères dans les défis du XXIe siècle."},
       {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Tu as déjà vu en 1re le problème de l’esprit artificiel ; ici tu le relies aux défis du monde virtuel et du care."},
       {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Tu as déjà vu en 1re l’éthique du care ; ici tu l’appliques aux défis du XXIe siècle."},
@@ -474,28 +474,28 @@
       {"k":"hf-helenismo","n":10,"tit":"L'hellénisme : cynisme, stoïcisme, épicurisme et scepticisme","txt":"En 1re tu as vu qu’il y a plusieurs réponses au sens de la vie."}
     ],
     "hf-antropologia": [
-      {"k":"fil-t2","n":2,"tit":"Qu'est-ce que l'être humain ?","txt":"Tu as déjà vu en 1re que l’être humain s’interroge sur son propre être ; ici Socrate transforme ce questionnement en méthode philosophique."},
+      {"k":"fil-t2","n":2,"tit":"L'être humain : le regard philosophique","txt":"Tu as déjà vu en 1re que l’être humain s’interroge sur son propre être ; ici Socrate transforme ce questionnement en méthode philosophique."},
       {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Tu as déjà vu en 1re la substance aristotélicienne ; ici tu l’utilises pour comprendre l’âme comme forme du corps."}
     ],
     "hf-existencialismo": [
-      {"k":"fil-t2","n":2,"tit":"Qu'est-ce que l'être humain ?","txt":"Tu as déjà vu en 1re que l’être humain est sujet et objet de sa question ; ici l’existentialisme part de cette autoréférence."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-ser-humano-un-enigma-para-si-mismo","n":2,"tit":"Pour aller plus loin : corps et esprit, culture, identité et sens","txt":"Tu as déjà vu en 1re que l’être humain est sujet et objet de sa question ; ici l’existentialisme part de cette autoréférence."},
       {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"Tu as déjà vu en 1re Ortega et le perspectivisme ; ici tu l’intègres dans la philosophie espagnole de la raison vitale."},
       {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Tu as déjà vu en 1re la question du temps et du changement ; ici Heidegger la porte à l’existence humaine."},
       {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Tu as déjà vu en 1re que sans liberté il n’y a pas de morale ; ici Sartre fait de la liberté la condition radicale de l’existence."}
     ],
     "hf-sofistas": [
-      {"k":"fil-t2","n":2,"tit":"Qu'est-ce que l'être humain ?","txt":"Tu as déjà vu en 1re la tension nature-culture ; ici les sophistes la formulent comme physis/nomos."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/naturaleza-o-cultura-un-animal-biologico-y-cultural","n":2,"tit":"Pour aller plus loin : corps et esprit, culture, identité et sens","txt":"Tu as déjà vu en 1re la tension nature-culture ; ici les sophistes la formulent comme physis/nomos."},
       {"k":"fil-t4","n":4,"tit":"Logique et argumentation","txt":"Tu as déjà vu en 1re les sophismes ; ici tu vois pourquoi Socrate s’est opposé aux sophistes pour leur usage manipulateur de la parole."},
       {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Tu as déjà vu en 1re le relativisme moral ; ici tu le situes dans la polis et chez Protagoras."}
     ],
     "hf-politica": [
-      {"k":"fil-t2","n":2,"tit":"Qu'est-ce que l'être humain ?","txt":"Tu as déjà vu en 1re la définition d’animal politique ; ici tu la développes dans la politique classique."},
+      {"k":"fil-t2","n":2,"tit":"L'être humain : le regard philosophique","txt":"Tu as déjà vu en 1re la définition d’animal politique ; ici tu la développes dans la politique classique."},
       {"k":"fil-t4","n":4,"tit":"Logique et argumentation","txt":"Tu as déjà vu en 1re comment définir ; ici tu utilises cet outil pour comprendre pourquoi Aristote appelle l’être humain « animal politique »."},
       {"k":"fil-t6","n":6,"tit":"La vie en société (Philosophie politique)","txt":"Tu as déjà vu en 1re l’être humain comme animal social et politique ; ici Platon et Aristote le fondent par leurs textes."},
       {"k":"fil-t7","n":7,"tit":"Qu’est-ce que l’art ? (Esthétique)","txt":"Tu as déjà vu en 1re que l’art transmet des valeurs de la polis ; ici tu vois comment Platon le réglemente dans sa cité idéale."}
     ],
     "hf-racionalismo": [
-      {"k":"fil-t2","n":2,"tit":"Qu'est-ce que l'être humain ?","txt":"Tu as déjà vu en 1re le regard intérieur ; ici Descartes le transforme en première certitude."},
+      {"k":"fil-t2","n":2,"tit":"L'être humain : le regard philosophique","txt":"Tu as déjà vu en 1re le regard intérieur ; ici Descartes le transforme en première certitude."},
       {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"Tu as déjà vu en 1re le problème des sources de la connaissance ; ici tu l’incarnes chez Descartes et Hume."},
       {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Tu as déjà vu en 1re le dualisme esprit-corps ; ici tu l’étudies dans le rationalisme cartésien."},
       {"k":"fil-t4","n":4,"tit":"Logique et argumentation","txt":"Tu as déjà vu en 1re la différence entre déduction et induction ; ici tu distingues grâce à elle le rationalisme et l’empirisme."},
@@ -503,12 +503,12 @@
       {"k":"fil-t7","n":7,"tit":"Qu’est-ce que l’art ? (Esthétique)","txt":"Tu as déjà vu en 1re le Hume esthétique ; ici tu l’étudies comme figure centrale de l’empirisme."}
     ],
     "hf-etica": [
-      {"k":"fil-t2","n":2,"tit":"Qu'est-ce que l'être humain ?","txt":"Tu as déjà vu en 1re la question de la fin de la vie ; ici Aristote y répond par l’eudaimonia."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-sentido-de-la-existencia","n":2,"tit":"Pour aller plus loin : corps et esprit, culture, identité et sens","txt":"Tu as déjà vu en 1re la question de la fin de la vie ; ici Aristote y répond par l’eudaimonia."},
       {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Tu as déjà vu en 1re la différence entre morale et éthique ; ici tu la situes chez les auteurs classiques."},
       {"k":"fil-t7","n":7,"tit":"Qu’est-ce que l’art ? (Esthétique)","txt":"Tu as vu en 1re le rôle formateur des émotions dans l’art ; tu le relies ici à l’éthique d’Aristote."}
     ],
     "hf-helenismo": [
-      {"k":"fil-t2","n":2,"tit":"Qu'est-ce que l'être humain ?","txt":"Tu as vu en 1re les réponses au sens ; tu compares ici les thérapies des écoles hellénistiques."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-sentido-de-la-existencia","n":2,"tit":"Pour aller plus loin : corps et esprit, culture, identité et sens","txt":"Tu as vu en 1re les réponses au sens ; tu compares ici les thérapies des écoles hellénistiques."},
       {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"Tu as vu en 1re le scepticisme comme attitude ; tu l’étudies ici comme école hellénistique."},
       {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Tu as vu en 1re le débat sur la liberté ; tu le retrouves ici dans les écoles hellénistiques."},
       {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Tu as vu en 1re l’éthique eudémoniste ; tu en vois ici les dérives hellénistiques."}
@@ -686,14 +686,15 @@
     var url = urlOtraWeb(otra, "teoria/");
     return '<div class="fin-bloque fin-puentes"><h3>' + esc(t(subject === "fil" ? "puenteFil" : "puenteHf")) + '</h3>' + arr.map(function(x){
       var lab = (otra === "hf" ? t("hfSig") + " · " : "") + (typeof x.n === "number" ? t("tema", { n: x.n }) : x.n) + " · " + x.tit;
-      var a = T && T[x.k] ? btn({ go: "teoria", arg: x.k, label: lab }) : '<a class="itin-lnk" href="' + esc(url + x.k) + '" target="_blank" rel="noopener">' + esc(lab) + ' ↗</a>';
+      /* (27-12-2026) «ir»: el apartado al que lleva el puente cuando no está en la entrada «k» (que sigue siendo la clave del cuestionario previo) */
+      var a = T && T[x.k] ? btn({ go: "teoria", arg: x.ir || x.k, label: lab }) : '<a class="itin-lnk" href="' + esc(url + (x.ir || x.k)) + '" target="_blank" rel="noopener">' + esc(lab) + ' ↗</a>';
       /* (01-11, sesión 110) cuestionario de conocimientos previos del puente (previosview.js, solo si existe) */
       var pv = window.Previos ? window.Previos.botonPuente(subject === "fil" ? key + "|" + x.k : x.k + "|" + key) : "";
       return '<div class="fin-puente">' + a + '<p>' + esc(x.txt) + '</p>' + pv + '</div>'; }).join("") + '</div>';
   }
   /* (24-10) ampliación de 1.º (actividades_74): enlaces del final del tema a sus apartados nuevos */
   var AMPLIACION_FIL = {
-    "fil-t2": [["#teoria/fil-t2/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas", "Les émotions : le corps qui évalue"], ["#teoria/fil-t2/cultura-identidad-y-diversidad", "Des attitudes aux politiques : cinq modèles de coexistence"]],
+    "fil-t2": [["#teoria/fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas", "Les émotions : le corps qui évalue"], ["#teoria/fil-t2-ampliacion/cultura-identidad-y-diversidad", "Des attitudes aux politiques : cinq modèles de coexistence"]],
     "fil-t3": [["#teoria/fil-t3/1", "Pouvons-nous nous fier à ce que nous percevons et à ce dont nous nous souvenons ?"], ["#teoria/fil-t3/5", "La post-vérité, plus en profondeur"], ["#teoria/fil-t3/7", "Qui a pu faire de la science : des barrières datées"], ["#teoria/fil-t3/7", "L'effet Matilda"]],
     "fil-metafisica": [["#teoria/fil-metafisica/5", "L'intelligence artificielle, objet d'étude philosophique"]],
     "fil-t4": [["#teoria/fil-t4/12", "Pourquoi nous raisonnons mal : les biais cognitifs"]],
@@ -815,7 +816,8 @@
   }
   /* (11-11) el rastro también se rehace al cambiar de tema dentro de #teoria (por la dirección, el buscador o un enlace
      del texto): esos cambios llaman a loadTheory sin pasar por show(), y la miga se quedaba con el tema anterior */
-  function teoriaCambia(k){ renderTeoria(k); var v = document.getElementById("teoria"); if (v && v.classList.contains("active")) crumbs("teoria"); }
+  function teoriaCambia(k){ renderTeoria(G("theoryKey") != null ? G("theoryKey") : k);   /* (27-12-2026) el tema que se ha abierto: k puede ser «tema/apartado» o una dirección que se reenvía a otra entrada */
+    var v = document.getElementById("teoria"); if (v && v.classList.contains("active")) crumbs("teoria"); }
   wrap("loadTheory", teoriaCambia); wrap("loadDeck", renderDeck); wrap("loadQuiz", renderQuiz); wrap("loadClase", renderClase);
 
   /* ---------- itinerario PAU (Historia de la Filosofía) ---------- */
@@ -867,6 +869,7 @@
     /* (25-10, profesor) el apartado 10 de fil-t1 (modelo de examen) y los presocráticos, como exploraciones; «clave/n» = un apartado */
     ["fil-t1", "int", [], ["fil-t1/10", "fil-presocraticos", "fil-utilidad", "fil-t1-lipman", "fil-grandes-preguntas", "fil-montaigne-ensayos", "fil-spinoza-sistema", "fil-comunidades-perseguidos"]],
     ["fil-t2", "ant", [], []],
+    ["fil-t2-ciencias", "ant", [], ["fil-t2-ampliacion"]],   // (27-12-2026) el Tema 2, en dos: la mirada filosófica y las ciencias; lo que había antes, como exploración
     ["fil-t3", "con", ["fil-t3-semmelweis"], ["fil-conciencia-espejo"]],
     ["fil-metafisica", "con", [], []],
     ["fil-t4", "log", [], []],
@@ -885,7 +888,7 @@
       while ((m = re.exec(T[b[0]].html || ""))) {
         var tit = strip(m[1]).replace(/^\s*\d+\.\s*/, ""); a++;
         if (b[3].indexOf(b[0] + "/" + a) >= 0) { aps[b[0] + "/" + a] = tit; continue; }   // apartado que va a «Exploraciones»
-        j++; out += boton(b[0], a, n + "." + j, tit, ga);
+        j++; out += boton(b[0], (T[b[0]].slug || [])[a - 1] || a, n + "." + j, tit, ga);
       }
       b[2].forEach(function(k){ if (!T[k]) return; usadas[k] = 1; j++; out += boton(k, 0, n + "." + j, strip(T[k].title), ga); });
       var exp = b[3].filter(function(k){ if (aps[k]) return true; if (T[k]) { usadas[k] = 1; return true; } return false; }).map(function(k){

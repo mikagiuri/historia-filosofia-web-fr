@@ -27,7 +27,7 @@
     nTarjetas: "{n} cartes", nPreguntas: "{n} questions", anterior: "Thème précédent", siguienteTema: "Thème suivant", anexos: "Explorations", epoca: "L’époque", epocaDe: "Époque : {e}", volverTema: "Retour au thème",
     blEstudiar: "Étudier", blPau: "Préparer la PAU", blPensar: "Penser et écrire", blAmpliar: "Approfondir", pauBadge: "Lecture PAU",
     cronogramas: "Chronogrammes", disertaciones: "Dissertations", comparativas: "Comparatives", polemicas: "Polémiques", comunidades: "Communautés",
-    puenteFil: "Tu le reverras en 2e année de Bachillerato", puenteHf: "Tu l’as déjà vu en 1re année de Bachillerato", hfSig: "HP",
+    puenteFil: "En Histoire de la philosophie (2e année de Bachillerato)", puenteHf: "En Philosophie (1re année de Bachillerato)", hfSig: "HP",
     otraWebHf: "(sur le site de 2e année)", otraWebFil: "(sur le site de 1re année)",   // (02-11, P-118) enlaces que salen a la otra web
     antes: "Avant de commencer : {n} termes",   // (02-11, P-107)
     perseguidos: "Persécutés", duelo: "Duel de raisons", juegos: "Jeux", logica: "Coin de logique", masFondo: "Pour approfondir ce thème",
@@ -160,7 +160,7 @@
   function unidadesDe(tema){
     var C = G("CURSO"); if (!coll("CLASES_IDX") || !Array.isArray(C) || !view("clases")) return [];
     return C.filter(function(u){ return CLASES_TEMA[u.unidad] === tema && u.sesiones && u.sesiones.length; })
-      .map(function(u){ return { go: "clases", arg: sid(u.sesiones[0].n), label: t("unidad", { n: u.unidad }) + " · " + strip(String(u.titulo).replace(/\*\*/g, "")) }; });
+      .map(function(u){ return { go: "clases", arg: sid(u.sesiones[0].n), label: strip(String(u.titulo).replace(/\*\*/g, "")) }; });   /* sin número de unidad: el alumnado no los ve (orden del 05-12) y «Clases» va por temas */
   }
   function items(go_, subject, tema){ return keysOf(go_, subject, tema).map(function(k){ return { go: go_, arg: k, label: labelOf(go_, k), size: sizeOf(go_, k) }; }); }
   function dilemasDe(teoriaKeys){
@@ -371,262 +371,262 @@
   /* (25-10) remapeo de los puentes sobre la teoría nueva de 1.º (los 94 de la opción A, aprobada por el profesor): borrador de Ollama revisable; textos en ui/<lang>.json. Ver 1_vivo/encargos/puentes_remapeo_2026-10-25 */
   var PUENTES = {
     "fil-t1": [
-      {"k":"hf-historicidad","n":1,"tit":"Historicité et universalité de la philosophie","txt":"En 1re tu as vu que la philosophie est une forme de savoir qui s’interroge sur des questions générales."},
-      {"k":"hf-mito","n":3,"tit":"La naissance de la philosophie : du mythe au logos","txt":"En 1re tu as vu que la philosophie naît comme passage du mythe au logos."},
-      {"k":"hf-preso","n":4,"tit":"Le problème de la réalité chez les présocratiques","txt":"En 1re tu as vu que les premiers philosophes ont cherché des explications rationnelles de la nature."},
-      {"k":"hf-platon","n":6,"tit":"Platon : la théorie des Idées et la République","txt":"En 1re tu as vu qu’il y a différents types de savoir et que tous ne se valent pas."},
-      {"k":"hf-metodos","n":2,"tit":"Les méthodes de la philosophie","txt":"En 1re tu as vu que le savoir philosophique est rationnel, critique et argumenté."},
-      {"k":"hf-ilustracion","n":18,"tit":"Le projet des Lumières : puissance et limites de la raison","txt":"En 1re tu as vu que la philosophie rejette le dogmatisme et examine les croyances."},
-      {"k":"hf-kant","n":19,"tit":"La philosophie critique de Kant et le problème de la métaphysique","txt":"En 1re tu as vu que la philosophie se divise en branches selon ses questions."},
-      {"k":"hf-metafisica","n":15,"tit":"Le débat métaphysique moderne : dualisme et matérialisme","txt":"En 1re tu as vu que la métaphysique étudie la réalité et l’être."},
-      {"k":"hf-etica-deber","n":20,"tit":"Éthiques du bonheur et éthiques du devoir : Kant face à l'utilitarisme","txt":"En 1re tu as vu que l’éthique est une branche pratique de la philosophie."},
-      {"k":"hf-analitica","n":24,"tit":"La philosophie analytique : Wittgenstein et le tournant linguistique","txt":"En 1re tu as vu que la philosophie dialogue avec la science et s’occupe de ses fondements."},
-      {"k":"hf-modernidad","n":13,"tit":"La naissance de la modernité : Renaissance, protestantisme et révolution scientifique","txt":"En 1re tu as vu que la science étudie des parcelles vérifiables et que la philosophie interroge les fondements."},
-      {"k":"hf-siglo21","n":27,"tit":"La société actuelle : défis du XXIe siècle","txt":"En 1re tu as vu que la philosophie remplit des fonctions critiques, d’orientation et d’analyse."}
+      {"k":"hf-historicidad","n":1,"tit":"Historicité et universalité de la philosophie","txt":"La philosophie est une forme de savoir qui s’interroge sur des questions générales."},
+      {"k":"hf-mito","n":3,"tit":"La naissance de la philosophie : du mythe au logos","txt":"La philosophie naît comme passage du mythe au logos."},
+      {"k":"hf-preso","n":4,"tit":"Le problème de la réalité chez les présocratiques","txt":"Les premiers philosophes ont cherché des explications rationnelles de la nature."},
+      {"k":"hf-platon","n":6,"tit":"Platon : la théorie des Idées et la République","txt":"Il y a différents types de savoir et tous ne se valent pas."},
+      {"k":"hf-metodos","n":2,"tit":"Les méthodes de la philosophie","txt":"Le savoir philosophique est rationnel, critique et argumenté."},
+      {"k":"hf-ilustracion","n":18,"tit":"Le projet des Lumières : puissance et limites de la raison","txt":"La philosophie rejette le dogmatisme et examine les croyances."},
+      {"k":"hf-kant","n":19,"tit":"La philosophie critique de Kant et le problème de la métaphysique","txt":"La philosophie se divise en branches selon ses questions."},
+      {"k":"hf-metafisica","n":15,"tit":"Le débat métaphysique moderne : dualisme et matérialisme","txt":"La métaphysique étudie la réalité et l’être."},
+      {"k":"hf-etica-deber","n":20,"tit":"Éthiques du bonheur et éthiques du devoir : Kant face à l'utilitarisme","txt":"L’éthique est une branche pratique de la philosophie."},
+      {"k":"hf-analitica","n":24,"tit":"La philosophie analytique : Wittgenstein et le tournant linguistique","txt":"La philosophie dialogue avec la science et s’occupe de ses fondements."},
+      {"k":"hf-modernidad","n":13,"tit":"La naissance de la modernité : Renaissance, protestantisme et révolution scientifique","txt":"La science étudie des parcelles vérifiables et la philosophie interroge les fondements."},
+      {"k":"hf-siglo21","n":27,"tit":"La société actuelle : défis du XXIe siècle","txt":"La philosophie remplit des fonctions critiques, d’orientation et d’analyse."}
     ],
     "hf-historicidad": [
-      {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"Tu as déjà vu en 1re ce qu’est la philosophie ; ici tu distingues son historicité et son universalité."},
-      {"k":"fil-t2","n":2,"tit":"L'être humain : le regard philosophique","txt":"Tu as déjà vu en 1re la question de l’être humain ; ici tu la traites comme une question universelle qui réapparaît dans chaque contexte."},
-      {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Tu as déjà vu en 1re que se demander ce qui existe est inévitable ; ici tu vois comment cette question réapparaît historiquement."},
-      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Tu as déjà vu en 1re la question de la vie bonne ; ici tu vois pourquoi elle réapparaît dans des contextes différents."}
+      {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"Ce qu’est la philosophie ; ici tu distingues son historicité et son universalité."},
+      {"k":"fil-t2","n":2,"tit":"L'être humain : le regard philosophique","txt":"La question de l’être humain ; ici tu la traites comme une question universelle qui réapparaît dans chaque contexte."},
+      {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Se demander ce qui existe est inévitable ; ici tu vois comment cette question réapparaît historiquement."},
+      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"La question de la vie bonne ; ici tu vois pourquoi elle réapparaît dans des contextes différents."}
     ],
     "hf-mito": [
-      {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"Tu as déjà vu en 1re le passage du mythe au logos ; ici tu étudies ses conditions historiques et ses tensions."},
-      {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"Tu as déjà vu en 1re l’affinité entre science et philosophie ; ici tu la repères dans le passage du mythe au logos."}
+      {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"Le passage du mythe au logos ; ici tu étudies ses conditions historiques et ses tensions."},
+      {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"L’affinité entre science et philosophie ; ici tu la repères dans le passage du mythe au logos."}
     ],
     "hf-preso": [
-      {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"Tu as déjà vu en 1re l’origine rationnelle de la philosophie ; ici tu concrétises cette recherche dans le problème de la physis et de l’arché."},
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-problema-de-la-identidad-personal","n":2,"tit":"Pour aller plus loin : corps et esprit, culture, identité et sens","txt":"Tu as déjà vu en 1re l’énigme de l’identité ; ici tu le relies au problème présocratique du changement."},
-      {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Tu as déjà vu en 1re l’opposition apparence/réalité ; ici tu la situes dans le problème présocratique de l’être."},
-      {"k":"fil-t7","n":7,"tit":"Qu’est-ce que l’art ? (Esthétique)","txt":"Tu as déjà vu en 1re la beauté comme nombre ; ici tu reprends les pythagoriciens comme philosophes de la physis."}
+      {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"L’origine rationnelle de la philosophie ; ici tu concrétises cette recherche dans le problème de la physis et de l’arché."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-problema-de-la-identidad-personal","n":2,"tit":"Pour aller plus loin : corps et esprit, culture, identité et sens","txt":"L’énigme de l’identité ; ici tu le relies au problème présocratique du changement."},
+      {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"L’opposition apparence/réalité ; ici tu la situes dans le problème présocratique de l’être."},
+      {"k":"fil-t7","n":7,"tit":"Qu’est-ce que l’art ? (Esthétique)","txt":"La beauté comme nombre ; ici tu reprends les pythagoriciens comme philosophes de la physis."}
     ],
     "hf-platon": [
-      {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"Tu as déjà vu en 1re les types de savoir ; ici tu distingues opinion et science chez Platon."},
-      {"k":"fil-t2","n":2,"tit":"L'être humain : le regard philosophique","txt":"Tu as déjà vu en 1re la séparation corps-âme ; ici Platon la fonde dans sa théorie des Idées."},
-      {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"Tu as déjà vu en 1re la tension sens/raison ; ici tu l’expliques à partir de la théorie platonicienne des Idées."},
-      {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Tu as déjà vu en 1re la suspicion à l’égard des sens ; ici Platon la transforme en théorie des Idées."},
-      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Tu as déjà vu en 1re l’objectivisme moral ; ici Platon lui donne son fondement métaphysique."},
-      {"k":"fil-t6","n":6,"tit":"La vie en société (Philosophie politique)","txt":"Tu as déjà vu en 1re la République comme cité juste ; ici tu connaîtras son fondement : le monde des Idées."},
-      {"k":"fil-t7","n":7,"tit":"Qu’est-ce que l’art ? (Esthétique)","txt":"Tu as déjà vu en 1re que la beauté pouvait se comprendre comme quelque chose d’objectif ; ici Platon l’élève au rang d’Idée."}
+      {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"Les types de savoir ; ici tu distingues opinion et science chez Platon."},
+      {"k":"fil-t2","n":2,"tit":"L'être humain : le regard philosophique","txt":"La séparation corps-âme ; ici Platon la fonde dans sa théorie des Idées."},
+      {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"La tension sens/raison ; ici tu l’expliques à partir de la théorie platonicienne des Idées."},
+      {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"La suspicion à l’égard des sens ; ici Platon la transforme en théorie des Idées."},
+      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"L’objectivisme moral ; ici Platon lui donne son fondement métaphysique."},
+      {"k":"fil-t6","n":6,"tit":"La vie en société (Philosophie politique)","txt":"La République comme cité juste ; ici tu découvres son fondement : le monde des Idées."},
+      {"k":"fil-t7","n":7,"tit":"Qu’est-ce que l’art ? (Esthétique)","txt":"La beauté peut se comprendre comme quelque chose d’objectif ; ici Platon l’élève au rang d’Idée."}
     ],
     "hf-metodos": [
-      {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"Tu as déjà vu en 1re les traits du savoir philosophique ; ici tu les transformes en méthodes : argument, interprétation et recherche."},
-      {"k":"fil-t4","n":4,"tit":"Logique et argumentation","txt":"Tu as déjà vu en 1re qu’Aristote a fondé la logique ; ici tu situes cette méthode dans l’ensemble de la philosophie."}
+      {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"Les traits du savoir philosophique ; ici tu les transformes en méthodes : argument, interprétation et recherche."},
+      {"k":"fil-t4","n":4,"tit":"Logique et argumentation","txt":"Aristote a fondé la logique ; ici tu situes cette méthode dans l’ensemble de la philosophie."}
     ],
     "hf-ilustracion": [
-      {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"Tu as déjà vu en 1re l’attitude critique ; ici les Lumières la transforment en projet public de la raison."},
-      {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"Tu as déjà vu en 1re l’idée de ne pas se laisser tromper ; ici tu la développes comme devise des Lumières, le sapere aude."},
-      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Tu as déjà vu en 1re l’autonomie morale ; ici tu l’inscris dans le projet des Lumières."},
-      {"k":"fil-t6","n":6,"tit":"La vie en société (Philosophie politique)","txt":"Tu as déjà vu en 1re les vagues féministes ; ici la première revendique sa part de la raison des Lumières."}
+      {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"L’attitude critique ; ici les Lumières la transforment en projet public de la raison."},
+      {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"L’idée de ne pas se laisser tromper ; ici tu la développes comme devise des Lumières, le sapere aude."},
+      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"L’autonomie morale ; ici tu l’inscris dans le projet des Lumières."},
+      {"k":"fil-t6","n":6,"tit":"La vie en société (Philosophie politique)","txt":"Les vagues féministes ; ici la première revendique sa part de la raison des Lumières."}
     ],
     "hf-kant": [
-      {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"Tu as déjà vu en 1re les branches de la philosophie ; ici Kant les organise dans ses quatre questions et examine la métaphysique."},
-      {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"Tu as déjà vu en 1re la question « que pouvons-nous connaître ? » ; ici tu l’étudies comme projet critique de Kant."},
-      {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Tu as déjà vu en 1re ce qu’est la métaphysique ; ici Kant examine pourquoi elle ne peut pas être un savoir scientifique."},
-      {"k":"fil-t7","n":7,"tit":"Qu’est-ce que l’art ? (Esthétique)","txt":"Tu as déjà vu en 1re le Kant esthétique ; ici tu l’inscris dans sa critique de la raison."}
+      {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"Les branches de la philosophie ; ici Kant les organise dans ses quatre questions et examine la métaphysique."},
+      {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"La question « que pouvons-nous connaître ? » ; ici tu l’étudies comme projet critique de Kant."},
+      {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Ce qu’est la métaphysique ; ici Kant examine pourquoi elle ne peut pas être un savoir scientifique."},
+      {"k":"fil-t7","n":7,"tit":"Qu’est-ce que l’art ? (Esthétique)","txt":"Le Kant esthétique ; ici tu l’inscris dans sa critique de la raison."}
     ],
     "hf-metafisica": [
-      {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"Tu as déjà vu en 1re ce qu’est la métaphysique ; ici tu entres dans le débat moderne entre dualisme et matérialisme."},
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas","n":2,"tit":"Pour aller plus loin : corps et esprit, culture, identité et sens","txt":"Tu as déjà vu en 1re l’opposition dualisme/monisme ; ici tu la situes dans la métaphysique moderne."},
-      {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Tu as déjà vu en 1re les types de réalité ; ici tu vois le débat moderne entre dualisme et matérialisme."}
+      {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"Ce qu’est la métaphysique ; ici tu entres dans le débat moderne entre dualisme et matérialisme."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas","n":2,"tit":"Pour aller plus loin : corps et esprit, culture, identité et sens","txt":"L’opposition dualisme/monisme ; ici tu la situes dans la métaphysique moderne."},
+      {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Les types de réalité ; ici tu vois le débat moderne entre dualisme et matérialisme."}
     ],
     "hf-etica-deber": [
-      {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"Tu as déjà vu en 1re que l’éthique est une branche ; ici tu distingues les éthiques du bonheur et les éthiques du devoir."},
-      {"k":"fil-t2","n":2,"tit":"L'être humain : le regard philosophique","txt":"Tu as déjà vu en 1re l’idée de personne ; ici Kant la fonde comme fin en soi et dignité."},
-      {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Tu as déjà vu en 1re le problème de la liberté ; ici Kant l’exige pour l’éthique du devoir."},
-      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Tu as déjà vu en 1re l’autonomie kantienne ; ici tu l’intègres dans l’éthique du devoir."}
+      {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"L’éthique est une branche de la philosophie ; ici tu distingues les éthiques du bonheur et les éthiques du devoir."},
+      {"k":"fil-t2","n":2,"tit":"L'être humain : le regard philosophique","txt":"L’idée de personne ; ici Kant la fonde comme fin en soi et dignité."},
+      {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Le problème de la liberté ; ici Kant l’exige pour l’éthique du devoir."},
+      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"L’autonomie kantienne ; ici tu l’intègres dans l’éthique du devoir."}
     ],
     "hf-analitica": [
-      {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"Tu as déjà vu en 1re la relation entre philosophie et science ; ici tu étudies la philosophie des sciences et le tournant linguistique."},
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/conciencia-lenguaje-y-persona","n":2,"tit":"Pour aller plus loin : corps et esprit, culture, identité et sens","txt":"Tu as déjà vu en 1re que le langage définit la personne ; ici tu étudies comment le langage ordonne le monde."},
-      {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"Tu as déjà vu en 1re la vérité des jugements ; ici tu l’analyses à partir du langage et de la logique."},
-      {"k":"fil-t4","n":4,"tit":"Logique et argumentation","txt":"Tu as déjà vu en 1re la logique de Frege et de Russell ; ici tu comprends pourquoi Russell a voulu ordonner le monde en mots."},
-      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Tu as déjà vu en 1re l’émotivisme d’Ayer ; ici tu le situes dans la philosophie analytique."},
-      {"k":"fil-t7","n":7,"tit":"Qu’est-ce que l’art ? (Esthétique)","txt":"Tu as déjà vu en 1re le problème de définir l’art ; ici tu le repenses avec Wittgenstein et les airs de famille."}
+      {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"La relation entre philosophie et science ; ici tu étudies la philosophie des sciences et le tournant linguistique."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/conciencia-lenguaje-y-persona","n":2,"tit":"Pour aller plus loin : corps et esprit, culture, identité et sens","txt":"Le langage définit la personne ; ici tu étudies comment le langage ordonne le monde."},
+      {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"La vérité des jugements ; ici tu l’analyses à partir du langage et de la logique."},
+      {"k":"fil-t4","n":4,"tit":"Logique et argumentation","txt":"La logique de Frege et de Russell ; ici tu comprends pourquoi Russell a voulu ordonner le monde en mots."},
+      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"L’émotivisme d’Ayer ; ici tu le situes dans la philosophie analytique."},
+      {"k":"fil-t7","n":7,"tit":"Qu’est-ce que l’art ? (Esthétique)","txt":"Le problème de définir l’art ; ici tu le repenses avec Wittgenstein et les airs de famille."}
     ],
     "hf-modernidad": [
-      {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"Tu as déjà vu en 1re le dialogue philosophie-science ; ici la révolution scientifique oblige à refonder la connaissance moderne."},
-      {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"Tu as déjà vu en 1re le savoir scientifique ; ici tu le situes dans la révolution scientifique moderne."}
+      {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"Le dialogue philosophie-science ; ici la révolution scientifique oblige à refonder la connaissance moderne."},
+      {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"Le savoir scientifique ; ici tu le situes dans la révolution scientifique moderne."}
     ],
     "hf-siglo21": [
-      {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"Tu as déjà vu en 1re à quoi sert la philosophie ; ici tu appliques ces fonctions aux défis du XXIe siècle."},
-      {"k":"fil-t2","ir":"fil-t2-ciencias/la-socializacion-aprender-a-ser-humano","n":2,"tit":"L'être humain selon les sciences : hominisation et humanisation","txt":"Tu as déjà vu en 1re que la culture construit l’identité et des normes ; ici tu analyses les normes de genre et de corps comme des constructions sociales."},
-      {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"Tu as déjà vu en 1re le problème de la post-vérité ; ici tu l’insères dans les défis du XXIe siècle."},
-      {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Tu as déjà vu en 1re le problème de l’esprit artificiel ; ici tu le relies aux défis du monde virtuel et du care."},
-      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Tu as déjà vu en 1re l’éthique du care ; ici tu l’appliques aux défis du XXIe siècle."},
-      {"k":"fil-t6","n":6,"tit":"La vie en société (Philosophie politique)","txt":"Tu as déjà vu en 1re les défis mondiaux ; ici ils deviennent la carte des problèmes du XXIe siècle."},
-      {"k":"fil-t7","n":7,"tit":"Qu’est-ce que l’art ? (Esthétique)","txt":"Tu as déjà vu en 1re la centralité de l’image ; ici tu l’analyses comme un défi du XXIe siècle."}
+      {"k":"fil-t1","n":1,"tit":"Qu’est-ce que la philosophie ?","txt":"À quoi sert la philosophie ; ici tu appliques ces fonctions aux défis du XXIe siècle."},
+      {"k":"fil-t2","ir":"fil-t2-ciencias/la-socializacion-aprender-a-ser-humano","n":2,"tit":"L'être humain selon les sciences : hominisation et humanisation","txt":"La culture construit l’identité et des normes ; ici tu analyses les normes de genre et de corps comme des constructions sociales."},
+      {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"Le problème de la post-vérité ; ici tu l’insères dans les défis du XXIe siècle."},
+      {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Le problème de l’esprit artificiel ; ici tu le relies aux défis du monde virtuel et du care."},
+      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"L’éthique du care ; ici tu l’appliques aux défis du XXIe siècle."},
+      {"k":"fil-t6","n":6,"tit":"La vie en société (Philosophie politique)","txt":"Les défis mondiaux ; ici ils deviennent la carte des problèmes du XXIe siècle."},
+      {"k":"fil-t7","n":7,"tit":"Qu’est-ce que l’art ? (Esthétique)","txt":"La centralité de l’image ; ici tu l’analyses comme un défi du XXIe siècle."}
     ],
     "fil-t2": [
-      {"k":"hf-antropologia","n":7,"tit":"L'anthropologie classique : Socrate, Platon et Aristote","txt":"En 1re tu as vu que l’être humain est une énigme pour lui-même."},
-      {"k":"hf-existencialismo","n":25,"tit":"L'existentialisme : Heidegger, Sartre et la philosophie espagnole","txt":"En 1re tu as vu que seul l’être humain se demande ce qu’il est."},
-      {"k":"hf-historicidad","n":1,"tit":"Historicité et universalité de la philosophie","txt":"En 1re tu as ouvert une question qui n’est pas seulement scientifique."},
-      {"k":"hf-sofistas","n":5,"tit":"Les Lumières grecques : les sophistes, Socrate et Aspasie","txt":"En 1re tu as distingué les traits naturels et les traits culturels."},
-      {"k":"hf-politica","n":9,"tit":"La politique classique : Platon et Aristote","txt":"En 1re tu as vu qu’Aristote définit l’être humain comme zôon politikón."},
-      {"k":"hf-siglo21","n":27,"tit":"La société actuelle : défis du XXIe siècle","txt":"En 1re tu as vu que l’identité se forme au sein d’une culture."},
-      {"k":"hf-metafisica","n":15,"tit":"Le débat métaphysique moderne : dualisme et matérialisme","txt":"En 1re tu as vu le problème esprit-corps et les positions dualiste et moniste."},
-      {"k":"hf-platon","n":6,"tit":"Platon : la théorie des Idées et la République","txt":"En 1re tu as vu que le dualisme sépare le corps et l’âme."},
-      {"k":"hf-racionalismo","n":14,"tit":"Rationalisme et empirisme : Descartes et Hume","txt":"En 1re tu as vu la conscience de soi et l’introspection."},
-      {"k":"hf-analitica","n":24,"tit":"La philosophie analytique : Wittgenstein et le tournant linguistique","txt":"En 1re tu as vu que le langage est un trait profondément humain."},
-      {"k":"hf-etica-deber","n":20,"tit":"Éthiques du bonheur et éthiques du devoir : Kant face à l'utilitarisme","txt":"En 1re tu as vu la notion de personne comme être conscient et doté de langage."},
-      {"k":"hf-preso","n":4,"tit":"Le problème de la réalité chez les présocratiques","txt":"En 1re tu as vu le problème de l’identité personnelle avec le navire de Thésée."},
-      {"k":"hf-etica","n":8,"tit":"L'éthique classique : intellectualisme, vertus et eudaimonia","txt":"En 1re tu as distingué le sens comme but de la vie."},
-      {"k":"hf-helenismo","n":10,"tit":"L'hellénisme : cynisme, stoïcisme, épicurisme et scepticisme","txt":"En 1re tu as vu qu’il y a plusieurs réponses au sens de la vie."}
+      {"k":"hf-antropologia","n":7,"tit":"L'anthropologie classique : Socrate, Platon et Aristote","txt":"L’être humain est une énigme pour lui-même."},
+      {"k":"hf-existencialismo","n":25,"tit":"L'existentialisme : Heidegger, Sartre et la philosophie espagnole","txt":"Seul l’être humain se demande ce qu’il est."},
+      {"k":"hf-historicidad","n":1,"tit":"Historicité et universalité de la philosophie","txt":"La question de l’être humain, qui n’est pas seulement scientifique."},
+      {"k":"hf-sofistas","n":5,"tit":"Les Lumières grecques : les sophistes, Socrate et Aspasie","txt":"La distinction entre traits naturels et traits culturels."},
+      {"k":"hf-politica","n":9,"tit":"La politique classique : Platon et Aristote","txt":"Aristote définit l’être humain comme zôon politikón."},
+      {"k":"hf-siglo21","n":27,"tit":"La société actuelle : défis du XXIe siècle","txt":"L’identité se forme au sein d’une culture."},
+      {"k":"hf-metafisica","n":15,"tit":"Le débat métaphysique moderne : dualisme et matérialisme","txt":"Le problème esprit-corps et les positions dualiste et moniste."},
+      {"k":"hf-platon","n":6,"tit":"Platon : la théorie des Idées et la République","txt":"Le dualisme sépare le corps et l’âme."},
+      {"k":"hf-racionalismo","n":14,"tit":"Rationalisme et empirisme : Descartes et Hume","txt":"La conscience de soi et l’introspection."},
+      {"k":"hf-analitica","n":24,"tit":"La philosophie analytique : Wittgenstein et le tournant linguistique","txt":"Le langage est un trait profondément humain."},
+      {"k":"hf-etica-deber","n":20,"tit":"Éthiques du bonheur et éthiques du devoir : Kant face à l'utilitarisme","txt":"La notion de personne comme être conscient et doté de langage."},
+      {"k":"hf-preso","n":4,"tit":"Le problème de la réalité chez les présocratiques","txt":"Le problème de l’identité personnelle avec le navire de Thésée."},
+      {"k":"hf-etica","n":8,"tit":"L'éthique classique : intellectualisme, vertus et eudaimonia","txt":"Le sens comme but de la vie."},
+      {"k":"hf-helenismo","n":10,"tit":"L'hellénisme : cynisme, stoïcisme, épicurisme et scepticisme","txt":"Il y a plusieurs réponses au sens de la vie."}
     ],
     "hf-antropologia": [
-      {"k":"fil-t2","n":2,"tit":"L'être humain : le regard philosophique","txt":"Tu as déjà vu en 1re que l’être humain s’interroge sur son propre être ; ici Socrate transforme ce questionnement en méthode philosophique."},
-      {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Tu as déjà vu en 1re la substance aristotélicienne ; ici tu l’utilises pour comprendre l’âme comme forme du corps."}
+      {"k":"fil-t2","n":2,"tit":"L'être humain : le regard philosophique","txt":"L’être humain s’interroge sur son propre être ; ici Socrate transforme ce questionnement en méthode philosophique."},
+      {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"La substance aristotélicienne ; ici tu l’utilises pour comprendre l’âme comme forme du corps."}
     ],
     "hf-existencialismo": [
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-ser-humano-un-enigma-para-si-mismo","n":2,"tit":"Pour aller plus loin : corps et esprit, culture, identité et sens","txt":"Tu as déjà vu en 1re que l’être humain est sujet et objet de sa question ; ici l’existentialisme part de cette autoréférence."},
-      {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"Tu as déjà vu en 1re Ortega et le perspectivisme ; ici tu l’intègres dans la philosophie espagnole de la raison vitale."},
-      {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Tu as déjà vu en 1re la question du temps et du changement ; ici Heidegger la porte à l’existence humaine."},
-      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Tu as déjà vu en 1re que sans liberté il n’y a pas de morale ; ici Sartre fait de la liberté la condition radicale de l’existence."}
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-ser-humano-un-enigma-para-si-mismo","n":2,"tit":"Pour aller plus loin : corps et esprit, culture, identité et sens","txt":"L’être humain est sujet et objet de sa question ; ici l’existentialisme part de cette autoréférence."},
+      {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"Ortega et le perspectivisme ; ici tu l’intègres dans la philosophie espagnole de la raison vitale."},
+      {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"La question du temps et du changement ; ici Heidegger la porte à l’existence humaine."},
+      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Sans liberté il n’y a pas de morale ; ici Sartre fait de la liberté la condition radicale de l’existence."}
     ],
     "hf-sofistas": [
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/naturaleza-o-cultura-un-animal-biologico-y-cultural","n":2,"tit":"Pour aller plus loin : corps et esprit, culture, identité et sens","txt":"Tu as déjà vu en 1re la tension nature-culture ; ici les sophistes la formulent comme physis/nomos."},
-      {"k":"fil-t4","n":4,"tit":"Logique et argumentation","txt":"Tu as déjà vu en 1re les sophismes ; ici tu vois pourquoi Socrate s’est opposé aux sophistes pour leur usage manipulateur de la parole."},
-      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Tu as déjà vu en 1re le relativisme moral ; ici tu le situes dans la polis et chez Protagoras."}
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/naturaleza-o-cultura-un-animal-biologico-y-cultural","n":2,"tit":"Pour aller plus loin : corps et esprit, culture, identité et sens","txt":"La tension nature-culture ; ici les sophistes la formulent comme physis/nomos."},
+      {"k":"fil-t4","n":4,"tit":"Logique et argumentation","txt":"Les sophismes ; ici tu vois pourquoi Socrate s’est opposé aux sophistes pour leur usage manipulateur de la parole."},
+      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Le relativisme moral ; ici tu le situes dans la polis et chez Protagoras."}
     ],
     "hf-politica": [
-      {"k":"fil-t2","n":2,"tit":"L'être humain : le regard philosophique","txt":"Tu as déjà vu en 1re la définition d’animal politique ; ici tu la développes dans la politique classique."},
-      {"k":"fil-t4","n":4,"tit":"Logique et argumentation","txt":"Tu as déjà vu en 1re comment définir ; ici tu utilises cet outil pour comprendre pourquoi Aristote appelle l’être humain « animal politique »."},
-      {"k":"fil-t6","n":6,"tit":"La vie en société (Philosophie politique)","txt":"Tu as déjà vu en 1re l’être humain comme animal social et politique ; ici Platon et Aristote le fondent par leurs textes."},
-      {"k":"fil-t7","n":7,"tit":"Qu’est-ce que l’art ? (Esthétique)","txt":"Tu as déjà vu en 1re que l’art transmet des valeurs de la polis ; ici tu vois comment Platon le réglemente dans sa cité idéale."}
+      {"k":"fil-t2","n":2,"tit":"L'être humain : le regard philosophique","txt":"La définition d’animal politique ; ici tu la développes dans la politique classique."},
+      {"k":"fil-t4","n":4,"tit":"Logique et argumentation","txt":"La définition ; ici tu utilises cet outil pour comprendre pourquoi Aristote appelle l’être humain « animal politique »."},
+      {"k":"fil-t6","n":6,"tit":"La vie en société (Philosophie politique)","txt":"L’être humain comme animal social et politique ; ici Platon et Aristote le fondent par leurs textes."},
+      {"k":"fil-t7","n":7,"tit":"Qu’est-ce que l’art ? (Esthétique)","txt":"L’art transmet des valeurs de la polis ; ici tu vois comment Platon le réglemente dans sa cité idéale."}
     ],
     "hf-racionalismo": [
-      {"k":"fil-t2","n":2,"tit":"L'être humain : le regard philosophique","txt":"Tu as déjà vu en 1re le regard intérieur ; ici Descartes le transforme en première certitude."},
-      {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"Tu as déjà vu en 1re le problème des sources de la connaissance ; ici tu l’incarnes chez Descartes et Hume."},
-      {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Tu as déjà vu en 1re le dualisme esprit-corps ; ici tu l’étudies dans le rationalisme cartésien."},
-      {"k":"fil-t4","n":4,"tit":"Logique et argumentation","txt":"Tu as déjà vu en 1re la différence entre déduction et induction ; ici tu distingues grâce à elle le rationalisme et l’empirisme."},
-      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Tu as déjà vu en 1re l’éthique émotiviste de Hume ; ici tu la relies à son empirisme."},
-      {"k":"fil-t7","n":7,"tit":"Qu’est-ce que l’art ? (Esthétique)","txt":"Tu as déjà vu en 1re le Hume esthétique ; ici tu l’étudies comme figure centrale de l’empirisme."}
+      {"k":"fil-t2","n":2,"tit":"L'être humain : le regard philosophique","txt":"Le regard intérieur ; ici Descartes le transforme en première certitude."},
+      {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"Le problème des sources de la connaissance ; ici tu l’incarnes chez Descartes et Hume."},
+      {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Le dualisme esprit-corps ; ici tu l’étudies dans le rationalisme cartésien."},
+      {"k":"fil-t4","n":4,"tit":"Logique et argumentation","txt":"La différence entre déduction et induction ; ici tu distingues grâce à elle le rationalisme et l’empirisme."},
+      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"L’éthique émotiviste de Hume ; ici tu la relies à son empirisme."},
+      {"k":"fil-t7","n":7,"tit":"Qu’est-ce que l’art ? (Esthétique)","txt":"Le Hume esthétique ; ici tu l’étudies comme figure centrale de l’empirisme."}
     ],
     "hf-etica": [
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-sentido-de-la-existencia","n":2,"tit":"Pour aller plus loin : corps et esprit, culture, identité et sens","txt":"Tu as déjà vu en 1re la question de la fin de la vie ; ici Aristote y répond par l’eudaimonia."},
-      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Tu as déjà vu en 1re la différence entre morale et éthique ; ici tu la situes chez les auteurs classiques."},
-      {"k":"fil-t7","n":7,"tit":"Qu’est-ce que l’art ? (Esthétique)","txt":"Tu as vu en 1re le rôle formateur des émotions dans l’art ; tu le relies ici à l’éthique d’Aristote."}
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-sentido-de-la-existencia","n":2,"tit":"Pour aller plus loin : corps et esprit, culture, identité et sens","txt":"La question de la fin de la vie ; ici Aristote y répond par l’eudaimonia."},
+      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"La différence entre morale et éthique ; ici tu la situes chez les auteurs classiques."},
+      {"k":"fil-t7","n":7,"tit":"Qu’est-ce que l’art ? (Esthétique)","txt":"Le rôle formateur des émotions dans l’art ; tu le relies ici à l’éthique d’Aristote."}
     ],
     "hf-helenismo": [
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-sentido-de-la-existencia","n":2,"tit":"Pour aller plus loin : corps et esprit, culture, identité et sens","txt":"Tu as vu en 1re les réponses au sens ; tu compares ici les thérapies des écoles hellénistiques."},
-      {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"Tu as vu en 1re le scepticisme comme attitude ; tu l’étudies ici comme école hellénistique."},
-      {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Tu as vu en 1re le débat sur la liberté ; tu le retrouves ici dans les écoles hellénistiques."},
-      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Tu as vu en 1re l’éthique eudémoniste ; tu en vois ici les dérives hellénistiques."}
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-sentido-de-la-existencia","n":2,"tit":"Pour aller plus loin : corps et esprit, culture, identité et sens","txt":"Les réponses au sens ; tu compares ici les thérapies des écoles hellénistiques."},
+      {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"Le scepticisme comme attitude ; tu l’étudies ici comme école hellénistique."},
+      {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Le débat sur la liberté ; tu le retrouves ici dans les écoles hellénistiques."},
+      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"L’éthique eudémoniste ; tu en vois ici les dérives hellénistiques."}
     ],
     "fil-t3": [
-      {"k":"hf-kant","n":19,"tit":"La philosophie critique de Kant et le problème de la métaphysique","txt":"En 1re, tu as ouvert la question des limites de la connaissance humaine."},
-      {"k":"hf-racionalismo","n":14,"tit":"Rationalisme et empirisme : Descartes et Hume","txt":"En 1re, tu as vu que les sens et la raison rivalisent comme sources de la connaissance."},
-      {"k":"hf-platon","n":6,"tit":"Platon : la théorie des Idées et la République","txt":"En 1re, tu as distingué les sens et la raison comme voies de connaissance."},
-      {"k":"hf-helenismo","n":10,"tit":"L'hellénisme : cynisme, stoïcisme, épicurisme et scepticisme","txt":"En 1re, tu as vu le scepticisme comme posture face à la connaissance."},
-      {"k":"hf-analitica","n":24,"tit":"La philosophie analytique : Wittgenstein et le tournant linguistique","txt":"En 1re, tu as vu la vérité comme propriété de nos jugements."},
-      {"k":"hf-posmodernidad","n":23,"tit":"Nietzsche et la postmodernité : Habermas face aux rupturistes","txt":"En 1re, tu as examiné la notion de vérité et ses critères."},
-      {"k":"hf-siglo21","n":27,"tit":"La société actuelle : défis du XXIe siècle","txt":"En 1re, tu as vu comment la post-vérité et les fake news manipulent la conviction."},
-      {"k":"hf-modernidad","n":13,"tit":"La naissance de la modernité : Renaissance, protestantisme et révolution scientifique","txt":"En 1re, tu as vu la science comme système de connaissances rationnelles."},
-      {"k":"hf-existencialismo","n":25,"tit":"L'existentialisme : Heidegger, Sartre et la philosophie espagnole","txt":"En 1re, tu as vu le perspectivisme d’Ortega et le rôle de la représentation."},
-      {"k":"hf-ilustracion","n":18,"tit":"Le projet des Lumières : puissance et limites de la raison","txt":"En 1re, tu as vu que connaître sert à ne pas se laisser tromper."},
-      {"k":"hf-sospecha","n":21,"tit":"Les philosophes du soupçon : Marx, Nietzsche et Freud","txt":"En 1re, tu as appris à te méfier de ce qui semble évident."},
-      {"k":"hf-mito","n":3,"tit":"La naissance de la philosophie : du mythe au logos","txt":"En 1re, tu as vu que la science et la philosophie naissent d’une même attitude rationnelle."}
+      {"k":"hf-kant","n":19,"tit":"La philosophie critique de Kant et le problème de la métaphysique","txt":"La question des limites de la connaissance humaine."},
+      {"k":"hf-racionalismo","n":14,"tit":"Rationalisme et empirisme : Descartes et Hume","txt":"Les sens et la raison rivalisent comme sources de la connaissance."},
+      {"k":"hf-platon","n":6,"tit":"Platon : la théorie des Idées et la République","txt":"Les sens et la raison comme voies de connaissance."},
+      {"k":"hf-helenismo","n":10,"tit":"L'hellénisme : cynisme, stoïcisme, épicurisme et scepticisme","txt":"Le scepticisme comme posture face à la connaissance."},
+      {"k":"hf-analitica","n":24,"tit":"La philosophie analytique : Wittgenstein et le tournant linguistique","txt":"La vérité comme propriété de nos jugements."},
+      {"k":"hf-posmodernidad","n":23,"tit":"Nietzsche et la postmodernité : Habermas face aux rupturistes","txt":"La notion de vérité et ses critères."},
+      {"k":"hf-siglo21","n":27,"tit":"La société actuelle : défis du XXIe siècle","txt":"Comment la post-vérité et les fake news manipulent la conviction."},
+      {"k":"hf-modernidad","n":13,"tit":"La naissance de la modernité : Renaissance, protestantisme et révolution scientifique","txt":"La science comme système de connaissances rationnelles."},
+      {"k":"hf-existencialismo","n":25,"tit":"L'existentialisme : Heidegger, Sartre et la philosophie espagnole","txt":"Le perspectivisme d’Ortega et le rôle de la représentation."},
+      {"k":"hf-ilustracion","n":18,"tit":"Le projet des Lumières : puissance et limites de la raison","txt":"Connaître sert à ne pas se laisser tromper."},
+      {"k":"hf-sospecha","n":21,"tit":"Les philosophes du soupçon : Marx, Nietzsche et Freud","txt":"Se méfier de ce qui semble évident."},
+      {"k":"hf-mito","n":3,"tit":"La naissance de la philosophie : du mythe au logos","txt":"La science et la philosophie naissent d’une même attitude rationnelle."}
     ],
     "hf-posmodernidad": [
-      {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"Tu as vu en 1re la question de la vérité ; tu la mets ici en crise avec Nietzsche et la postmodernité."},
-      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Tu as vu en 1re le soupçon nietzschéen ; tu en vois ici l’héritage postmoderne."},
-      {"k":"fil-t7","n":7,"tit":"Qu’est-ce que l’art ? (Esthétique)","txt":"Tu as vu en 1re la rupture de Duchamp ; tu la lis ici comme symptôme de la postmodernité."}
+      {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"La question de la vérité ; tu la mets ici en crise avec Nietzsche et la postmodernité."},
+      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Le soupçon nietzschéen ; tu en vois ici l’héritage postmoderne."},
+      {"k":"fil-t7","n":7,"tit":"Qu’est-ce que l’art ? (Esthétique)","txt":"La rupture de Duchamp ; tu la lis ici comme symptôme de la postmodernité."}
     ],
     "hf-sospecha": [
-      {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"Tu as vu en 1re la nécessité de ne pas se laisser tromper ; tu l’appliques ici comme soupçon philosophique."},
-      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Tu as vu en 1re le soupçon moral de Nietzsche ; tu le compares ici avec Marx et Freud."},
-      {"k":"fil-t6","n":6,"tit":"La vie en société (Philosophie politique)","txt":"Tu as vu en 1re la critique marxiste du pacte entre inégaux ; ici, Marx inaugure le soupçon économique."},
-      {"k":"fil-t7","n":7,"tit":"Qu’est-ce que l’art ? (Esthétique)","txt":"Tu as vu en 1re que l’art transmet des valeurs et des intérêts ; tu appliques ici le soupçon philosophique."}
+      {"k":"fil-t3","n":3,"tit":"Que pouvons-nous connaître ?","txt":"La nécessité de ne pas se laisser tromper ; tu l’appliques ici comme soupçon philosophique."},
+      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Le soupçon moral de Nietzsche ; tu le compares ici avec Marx et Freud."},
+      {"k":"fil-t6","n":6,"tit":"La vie en société (Philosophie politique)","txt":"La critique marxiste du pacte entre inégaux ; ici, Marx inaugure le soupçon économique."},
+      {"k":"fil-t7","n":7,"tit":"Qu’est-ce que l’art ? (Esthétique)","txt":"L’art transmet des valeurs et des intérêts ; tu appliques ici le soupçon philosophique."}
     ],
     "fil-metafisica": [
-      {"k":"hf-kant","n":19,"tit":"La philosophie critique de Kant et le problème de la métaphysique","txt":"En 1re, tu as vu que la science ne remplace pas la métaphysique."},
-      {"k":"hf-historicidad","n":1,"tit":"Historicité et universalité de la philosophie","txt":"En 1re, tu as ouvert la question de la réalité et de l’existence."},
-      {"k":"hf-preso","n":4,"tit":"Le problème de la réalité chez les présocratiques","txt":"En 1re, tu as vu le soupçon de Parménide que le monde n’est pas ce qu’il paraît."},
-      {"k":"hf-platon","n":6,"tit":"Platon : la théorie des Idées et la République","txt":"En 1re, tu as vu que le réel peut ne pas être ce qui apparaît."},
-      {"k":"hf-metafisica","n":15,"tit":"Le débat métaphysique moderne : dualisme et matérialisme","txt":"En 1re, tu as distingué monisme, pluralisme, idéalisme et matérialisme."},
-      {"k":"hf-antropologia","n":7,"tit":"L'anthropologie classique : Socrate, Platon et Aristote","txt":"En 1re, tu as vu que la substance est le concret composé de matière et de forme."},
-      {"k":"hf-medieval","n":11,"tit":"La philosophie médiévale : étapes, méthodes et problème des universaux","txt":"En 1re, tu as distingué substance, essence et accidents."},
-      {"k":"hf-fe-razon","n":12,"tit":"Foi et raison : l'assimilation de la philosophie grecque et l'existence de Dieu","txt":"En 1re, tu as séparé essence et existence."},
-      {"k":"hf-racionalismo","n":14,"tit":"Rationalisme et empirisme : Descartes et Hume","txt":"En 1re, tu as vu le dualisme de Descartes et son problème d’interaction."},
-      {"k":"hf-siglo21","n":27,"tit":"La société actuelle : défis du XXIe siècle","txt":"En 1re, tu t’es demandé si une intelligence artificielle pourrait penser."},
-      {"k":"hf-existencialismo","n":25,"tit":"L'existentialisme : Heidegger, Sartre et la philosophie espagnole","txt":"En 1re, tu as vu que le temps pose le problème de l’identité."},
-      {"k":"hf-helenismo","n":10,"tit":"L'hellénisme : cynisme, stoïcisme, épicurisme et scepticisme","txt":"En 1re, tu as distingué déterminisme, libertarianisme et compatibilisme."},
-      {"k":"hf-etica-deber","n":20,"tit":"Éthiques du bonheur et éthiques du devoir : Kant face à l'utilitarisme","txt":"En 1re, tu as vu que sans liberté, blâmer ou féliciter n’aurait pas de sens."}
+      {"k":"hf-kant","n":19,"tit":"La philosophie critique de Kant et le problème de la métaphysique","txt":"La science ne remplace pas la métaphysique."},
+      {"k":"hf-historicidad","n":1,"tit":"Historicité et universalité de la philosophie","txt":"La question de la réalité et de l’existence."},
+      {"k":"hf-preso","n":4,"tit":"Le problème de la réalité chez les présocratiques","txt":"Le soupçon de Parménide que le monde n’est pas ce qu’il paraît."},
+      {"k":"hf-platon","n":6,"tit":"Platon : la théorie des Idées et la République","txt":"Le réel peut ne pas être ce qui apparaît."},
+      {"k":"hf-metafisica","n":15,"tit":"Le débat métaphysique moderne : dualisme et matérialisme","txt":"Monisme, pluralisme, idéalisme et matérialisme."},
+      {"k":"hf-antropologia","n":7,"tit":"L'anthropologie classique : Socrate, Platon et Aristote","txt":"La substance est le concret composé de matière et de forme."},
+      {"k":"hf-medieval","n":11,"tit":"La philosophie médiévale : étapes, méthodes et problème des universaux","txt":"Substance, essence et accidents."},
+      {"k":"hf-fe-razon","n":12,"tit":"Foi et raison : l'assimilation de la philosophie grecque et l'existence de Dieu","txt":"La distinction entre essence et existence."},
+      {"k":"hf-racionalismo","n":14,"tit":"Rationalisme et empirisme : Descartes et Hume","txt":"Le dualisme de Descartes et son problème d’interaction."},
+      {"k":"hf-siglo21","n":27,"tit":"La société actuelle : défis du XXIe siècle","txt":"La question de savoir si une intelligence artificielle pourrait penser."},
+      {"k":"hf-existencialismo","n":25,"tit":"L'existentialisme : Heidegger, Sartre et la philosophie espagnole","txt":"Le temps pose le problème de l’identité."},
+      {"k":"hf-helenismo","n":10,"tit":"L'hellénisme : cynisme, stoïcisme, épicurisme et scepticisme","txt":"Déterminisme, libertarianisme et compatibilisme."},
+      {"k":"hf-etica-deber","n":20,"tit":"Éthiques du bonheur et éthiques du devoir : Kant face à l'utilitarisme","txt":"Sans liberté, blâmer ou féliciter n’aurait pas de sens."}
     ],
     "hf-medieval": [
-      {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Tu as vu en 1re ce qu’est une essence ; tu vois ici le débat médiéval sur son existence hors de l’esprit."},
-      {"k":"fil-t4","n":4,"tit":"Logique et argumentation","txt":"Tu as vu en 1re les propositions A, E, I, O ; tu te demandes ici si leurs termes universels existent réellement."}
+      {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Ce qu’est une essence ; tu vois ici le débat médiéval sur son existence hors de l’esprit."},
+      {"k":"fil-t4","n":4,"tit":"Logique et argumentation","txt":"Les propositions A, E, I, O ; tu te demandes ici si leurs termes universels existent réellement."}
     ],
     "hf-fe-razon": [
-      {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"Tu as vu en 1re la distinction entre essence et existence ; Thomas d’Aquin l’emploie ici pour parler de Dieu."},
-      {"k":"fil-t4","n":4,"tit":"Logique et argumentation","txt":"Tu as vu en 1re le rasoir d’Ockham ; tu le mets ici en relation avec la pensée de Guillaume d’Ockham et sa conception des rapports foi-raison."}
+      {"k":"fil-metafisica","n":"M","tit":"La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)","txt":"La distinction entre essence et existence ; Thomas d’Aquin l’emploie ici pour parler de Dieu."},
+      {"k":"fil-t4","n":4,"tit":"Logique et argumentation","txt":"Le rasoir d’Ockham ; tu le mets ici en relation avec la pensée de Guillaume d’Ockham et sa conception des rapports foi-raison."}
     ],
     "fil-t4": [
-      {"k":"hf-metodos","n":2,"tit":"Les méthodes de la philosophie","txt":"En 1re, tu as vu que la logique naît avec Aristote comme étude de la forme du raisonnement."},
-      {"k":"hf-racionalismo","n":14,"tit":"Rationalisme et empirisme : Descartes et Hume","txt":"En 1re, tu as vu que la déduction garantit la conclusion et que l’induction ne fait que la rendre probable."},
-      {"k":"hf-analitica","n":24,"tit":"La philosophie analytique : Wittgenstein et le tournant linguistique","txt":"En 1re, tu as vu que Frege et Russell ont créé la logique formelle qui fonde l’informatique et la philosophie analytique."},
-      {"k":"hf-medieval","n":11,"tit":"La philosophie médiévale : étapes, méthodes et problème des universaux","txt":"En 1re, tu as vu que les propositions catégoriques parlent de tous ou de certains S."},
-      {"k":"hf-sofistas","n":5,"tit":"Les Lumières grecques : les sophistes, Socrate et Aspasie","txt":"En 1re, tu as vu que reconnaître les sophismes, c’est se défendre contre la tromperie et la manipulation."},
-      {"k":"hf-fe-razon","n":12,"tit":"Foi et raison : l'assimilation de la philosophie grecque et l'existence de Dieu","txt":"En 1re, tu as vu que le rasoir d’Ockham demande de ne pas multiplier les hypothèses sans nécessité."},
-      {"k":"hf-politica","n":9,"tit":"La politique classique : Platon et Aristote","txt":"En 1re, tu as vu qu’une bonne définition combine genre prochain et différence spécifique."}
+      {"k":"hf-metodos","n":2,"tit":"Les méthodes de la philosophie","txt":"La logique naît avec Aristote comme étude de la forme du raisonnement."},
+      {"k":"hf-racionalismo","n":14,"tit":"Rationalisme et empirisme : Descartes et Hume","txt":"La déduction garantit la conclusion et l’induction ne fait que la rendre probable."},
+      {"k":"hf-analitica","n":24,"tit":"La philosophie analytique : Wittgenstein et le tournant linguistique","txt":"Frege et Russell ont créé la logique formelle qui fonde l’informatique et la philosophie analytique."},
+      {"k":"hf-medieval","n":11,"tit":"La philosophie médiévale : étapes, méthodes et problème des universaux","txt":"Les propositions catégoriques parlent de tous ou de certains S."},
+      {"k":"hf-sofistas","n":5,"tit":"Les Lumières grecques : les sophistes, Socrate et Aspasie","txt":"Reconnaître les sophismes, c’est se défendre contre la tromperie et la manipulation."},
+      {"k":"hf-fe-razon","n":12,"tit":"Foi et raison : l'assimilation de la philosophie grecque et l'existence de Dieu","txt":"Le rasoir d’Ockham demande de ne pas multiplier les hypothèses sans nécessité."},
+      {"k":"hf-politica","n":9,"tit":"La politique classique : Platon et Aristote","txt":"Une bonne définition combine genre prochain et différence spécifique."}
     ],
     "fil-t5": [
-      {"k":"hf-etica","n":8,"tit":"L'éthique classique : intellectualisme, vertus et eudaimonia","txt":"En 1re, tu as distingué morale et éthique et tu as ouvert la question de la vie bonne."},
-      {"k":"hf-historicidad","n":1,"tit":"Historicité et universalité de la philosophie","txt":"En 1re, tu as posé la question de la vie bonne comme problème éthique."},
-      {"k":"hf-etica-deber","n":20,"tit":"Éthiques du bonheur et éthiques du devoir : Kant face à l'utilitarisme","txt":"En 1re, tu as vu que la morale présuppose la liberté et que Kant oppose autonomie et hétéronomie."},
-      {"k":"hf-existencialismo","n":25,"tit":"L'existentialisme : Heidegger, Sartre et la philosophie espagnole","txt":"En 1re, tu as lié liberté et responsabilité morale."},
-      {"k":"hf-helenismo","n":10,"tit":"L'hellénisme : cynisme, stoïcisme, épicurisme et scepticisme","txt":"En 1re, tu as étudié les éthiques matérielles qui recherchent le bonheur."},
-      {"k":"hf-ilustracion","n":18,"tit":"Le projet des Lumières : puissance et limites de la raison","txt":"En 1re, tu as opposé autonomie et hétéronomie."},
-      {"k":"hf-racionalismo","n":14,"tit":"Rationalisme et empirisme : Descartes et Hume","txt":"En 1re, tu as vu l’émotivisme de Hume : les jugements moraux expriment des sentiments."},
-      {"k":"hf-analitica","n":24,"tit":"La philosophie analytique : Wittgenstein et le tournant linguistique","txt":"En 1re, tu as vu qu’Ayer transforme l’émotivisme en analyse du langage moral."},
-      {"k":"hf-sofistas","n":5,"tit":"Les Lumières grecques : les sophistes, Socrate et Aspasie","txt":"En 1re, tu as distingué objectivisme, relativisme et subjectivisme moral."},
-      {"k":"hf-platon","n":6,"tit":"Platon : la théorie des Idées et la République","txt":"En 1re, tu as vu que l’objectivisme moral affirme des vérités morales universelles."},
-      {"k":"hf-utilitarismo","n":17,"tit":"Utilitarisme et libéralisme : les bases du capitalisme","txt":"En 1re, tu as étudié le calcul félicifique de Bentham."},
-      {"k":"hf-sospecha","n":21,"tit":"Les philosophes du soupçon : Marx, Nietzsche et Freud","txt":"En 1re, tu as vu la généalogie de la morale de Nietzsche."},
-      {"k":"hf-posmodernidad","n":23,"tit":"Nietzsche et la postmodernité : Habermas face aux rupturistes","txt":"En 1re, tu as étudié la critique nietzschéenne de la morale."},
-      {"k":"hf-siglo21","n":27,"tit":"La société actuelle : défis du XXIe siècle","txt":"En 1re, tu as étudié l’éthique du care de Noddings et Tronto."},
-      {"k":"hf-beauvoir","n":26,"tit":"Le féminisme contemporain : Simone de Beauvoir","txt":"En 1re, tu as vu l’éthique du care comme théorie propre."},
-      {"k":"hf-capitalismo","n":22,"tit":"La critique du capitalisme : de Marx à Rawls","txt":"En 1re, tu as distingué l’éthique de minima et les éthiques de maxima."}
+      {"k":"hf-etica","n":8,"tit":"L'éthique classique : intellectualisme, vertus et eudaimonia","txt":"La différence entre morale et éthique, et la question de la vie bonne."},
+      {"k":"hf-historicidad","n":1,"tit":"Historicité et universalité de la philosophie","txt":"La question de la vie bonne comme problème éthique."},
+      {"k":"hf-etica-deber","n":20,"tit":"Éthiques du bonheur et éthiques du devoir : Kant face à l'utilitarisme","txt":"La morale présuppose la liberté et Kant oppose autonomie et hétéronomie."},
+      {"k":"hf-existencialismo","n":25,"tit":"L'existentialisme : Heidegger, Sartre et la philosophie espagnole","txt":"Le lien entre liberté et responsabilité morale."},
+      {"k":"hf-helenismo","n":10,"tit":"L'hellénisme : cynisme, stoïcisme, épicurisme et scepticisme","txt":"Les éthiques matérielles qui recherchent le bonheur."},
+      {"k":"hf-ilustracion","n":18,"tit":"Le projet des Lumières : puissance et limites de la raison","txt":"Autonomie face à hétéronomie."},
+      {"k":"hf-racionalismo","n":14,"tit":"Rationalisme et empirisme : Descartes et Hume","txt":"L’émotivisme de Hume : les jugements moraux expriment des sentiments."},
+      {"k":"hf-analitica","n":24,"tit":"La philosophie analytique : Wittgenstein et le tournant linguistique","txt":"Ayer transforme l’émotivisme en analyse du langage moral."},
+      {"k":"hf-sofistas","n":5,"tit":"Les Lumières grecques : les sophistes, Socrate et Aspasie","txt":"Objectivisme, relativisme et subjectivisme moral."},
+      {"k":"hf-platon","n":6,"tit":"Platon : la théorie des Idées et la République","txt":"L’objectivisme moral affirme des vérités morales universelles."},
+      {"k":"hf-utilitarismo","n":17,"tit":"Utilitarisme et libéralisme : les bases du capitalisme","txt":"Le calcul félicifique de Bentham."},
+      {"k":"hf-sospecha","n":21,"tit":"Les philosophes du soupçon : Marx, Nietzsche et Freud","txt":"La généalogie de la morale de Nietzsche."},
+      {"k":"hf-posmodernidad","n":23,"tit":"Nietzsche et la postmodernité : Habermas face aux rupturistes","txt":"La critique nietzschéenne de la morale."},
+      {"k":"hf-siglo21","n":27,"tit":"La société actuelle : défis du XXIe siècle","txt":"L’éthique du care de Noddings et Tronto."},
+      {"k":"hf-beauvoir","n":26,"tit":"Le féminisme contemporain : Simone de Beauvoir","txt":"L’éthique du care comme théorie propre."},
+      {"k":"hf-capitalismo","n":22,"tit":"La critique du capitalisme : de Marx à Rawls","txt":"L’éthique de minima et les éthiques de maxima."}
     ],
     "hf-utilitarismo": [
-      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Tu as vu en 1re l’utilitarisme ; tu le mets ici en relation avec le libéralisme et le capitalisme."},
-      {"k":"fil-t6","n":6,"tit":"La vie en société (Philosophie politique)","txt":"Tu as vu en 1re les grandes idéologies ; ici, le libéralisme est étudié comme fondement du capitalisme."}
+      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"L’utilitarisme ; tu le mets ici en relation avec le libéralisme et le capitalisme."},
+      {"k":"fil-t6","n":6,"tit":"La vie en société (Philosophie politique)","txt":"Les grandes idéologies ; ici, le libéralisme est étudié comme fondement du capitalisme."}
     ],
     "hf-beauvoir": [
-      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Tu as vu en 1re l’éthique du care ; tu l’inscris ici dans le féminisme contemporain."},
-      {"k":"fil-t6","n":6,"tit":"La vie en société (Philosophie politique)","txt":"Tu as vu en 1re les vagues du féminisme ; ici, ses idées sont pensées en profondeur avec Beauvoir et Butler."}
+      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"L’éthique du care ; tu l’inscris ici dans le féminisme contemporain."},
+      {"k":"fil-t6","n":6,"tit":"La vie en société (Philosophie politique)","txt":"Les vagues du féminisme ; ici, ses idées sont pensées en profondeur avec Beauvoir et Butler."}
     ],
     "hf-capitalismo": [
-      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"Tu as vu en 1re l’éthique de minima ; tu la relies ici à Rawls et Habermas."},
-      {"k":"fil-t6","n":6,"tit":"La vie en société (Philosophie politique)","txt":"Tu as vu en 1re le voile d’ignorance ; ici, Rawls se comprend à l’issue du débat ouvert par Marx."},
-      {"k":"fil-t7","n":7,"tit":"Qu’est-ce que l’art ? (Esthétique)","txt":"Tu as vu en 1re le débat sur le rôle politique de l’art ; tu le situes ici dans la critique du capitalisme."}
+      {"k":"fil-t5","n":5,"tit":"Les questions de l'éthique","txt":"L’éthique de minima ; tu la relies ici à Rawls et Habermas."},
+      {"k":"fil-t6","n":6,"tit":"La vie en société (Philosophie politique)","txt":"Le voile d’ignorance ; ici, Rawls se comprend à l’issue du débat ouvert par Marx."},
+      {"k":"fil-t7","n":7,"tit":"Qu’est-ce que l’art ? (Esthétique)","txt":"Le débat sur le rôle politique de l’art ; tu le situes ici dans la critique du capitalisme."}
     ],
     "fil-t6": [
-      {"k":"hf-politica","n":9,"tit":"La politique classique : Platon et Aristote","txt":"En 1re, tu as vu pourquoi l’être humain est un « animal politique » ; en terminale, tu verras comment Platon et Aristote ont fondé la philosophie politique."},
-      {"k":"hf-contrato","n":16,"tit":"L'origine de la société et du pouvoir : Machiavel et le contrat social","txt":"En 1re, tu as vu l’État comme pacte face à la communauté naturelle ; en terminale, tu liras Hobbes, Locke et Rousseau dans leurs propres textes."},
-      {"k":"hf-platon","n":6,"tit":"Platon : la théorie des Idées et la République","txt":"En 1re, tu as imaginé avec Platon la cité juste ; en terminale, tu verras la théorie des Idées qui la sous-tend."},
-      {"k":"hf-capitalismo","n":22,"tit":"La critique du capitalisme : de Marx à Rawls","txt":"En 1re, tu as conçu la société juste derrière le voile d’ignorance ; en terminale, Rawls apparaîtra comme réponse à la critique du capitalisme."},
-      {"k":"hf-utilitarismo","n":17,"tit":"Utilitarisme et libéralisme : les bases du capitalisme","txt":"En 1re, tu as esquissé le libéralisme et le socialisme ; en terminale, tu verras les fondements philosophiques du libéralisme et sa critique."},
-      {"k":"hf-siglo21","n":27,"tit":"La société actuelle : défis du XXIe siècle","txt":"En 1re, tu as entrevu les défis d’aujourd’hui ; en terminale, tu les penseras avec les philosophes du XXIe siècle."},
-      {"k":"hf-ilustracion","n":18,"tit":"Le projet des Lumières : puissance et limites de la raison","txt":"En 1re, tu as parcouru les vagues du féminisme ; en terminale, tu verras naître la première au sein des Lumières."},
-      {"k":"hf-beauvoir","n":26,"tit":"Le féminisme contemporain : Simone de Beauvoir","txt":"En 1re, tu as étudié le féminisme et la perspective de genre ; en terminale, tu liras Simone de Beauvoir et Judith Butler."},
-      {"k":"hf-sospecha","n":21,"tit":"Les philosophes du soupçon : Marx, Nietzsche et Freud","txt":"En 1re, tu as lu la critique de la société capitaliste par Marx ; en terminale, il sera l’un des maîtres du soupçon."}
+      {"k":"hf-politica","n":9,"tit":"La politique classique : Platon et Aristote","txt":"Pourquoi l’être humain est un « animal politique » et comment Platon et Aristote ont fondé la philosophie politique."},
+      {"k":"hf-contrato","n":16,"tit":"L'origine de la société et du pouvoir : Machiavel et le contrat social","txt":"L’État comme pacte face à la communauté naturelle, dans les textes de Hobbes, Locke et Rousseau."},
+      {"k":"hf-platon","n":6,"tit":"Platon : la théorie des Idées et la République","txt":"La cité juste de Platon et la théorie des Idées qui la sous-tend."},
+      {"k":"hf-capitalismo","n":22,"tit":"La critique du capitalisme : de Marx à Rawls","txt":"La société juste derrière le voile d’ignorance : Rawls répond à la critique du capitalisme."},
+      {"k":"hf-utilitarismo","n":17,"tit":"Utilitarisme et libéralisme : les bases du capitalisme","txt":"Le libéralisme et le socialisme : les fondements philosophiques du libéralisme et sa critique."},
+      {"k":"hf-siglo21","n":27,"tit":"La société actuelle : défis du XXIe siècle","txt":"Les défis d’aujourd’hui, pensés avec les philosophes du XXIe siècle."},
+      {"k":"hf-ilustracion","n":18,"tit":"Le projet des Lumières : puissance et limites de la raison","txt":"Les vagues du féminisme : la première naît au sein des Lumières."},
+      {"k":"hf-beauvoir","n":26,"tit":"Le féminisme contemporain : Simone de Beauvoir","txt":"Le féminisme et la perspective de genre, avec Simone de Beauvoir et Judith Butler."},
+      {"k":"hf-sospecha","n":21,"tit":"Les philosophes du soupçon : Marx, Nietzsche et Freud","txt":"La critique de la société capitaliste : Marx, l’un des maîtres du soupçon."}
     ],
     "hf-contrato": [
-      {"k":"fil-t6","n":6,"tit":"La vie en société (Philosophie politique)","txt":"Tu as vu en 1re l’idée du pacte ; ici, chaque contractualiste défend la sienne, texte à texte."}
+      {"k":"fil-t6","n":6,"tit":"La vie en société (Philosophie politique)","txt":"L’idée du pacte ; ici, chaque contractualiste défend la sienne, texte à texte."}
     ],
     "fil-t7": [
-      {"k":"hf-preso","n":4,"tit":"Le problème de la réalité chez les présocratiques","txt":"En 1re, tu as vu que les pythagoriciens expliquaient la beauté par le nombre et la proportion."},
-      {"k":"hf-platon","n":6,"tit":"Platon : la théorie des Idées et la République","txt":"En 1re, tu as vu la conception objective de la beauté chez les Grecs."},
-      {"k":"hf-racionalismo","n":14,"tit":"Rationalisme et empirisme : Descartes et Hume","txt":"En 1re, tu as vu que Hume unit la subjectivité du goût et le critère du critique."},
-      {"k":"hf-kant","n":19,"tit":"La philosophie critique de Kant et le problème de la métaphysique","txt":"En 1re, tu as vu que Kant distingue le goût de la simple préférence personnelle."},
-      {"k":"hf-analitica","n":24,"tit":"La philosophie analytique : Wittgenstein et le tournant linguistique","txt":"En 1re, tu as vu que définir l’art est difficile en raison de la diversité des œuvres."},
-      {"k":"hf-etica","n":8,"tit":"L'éthique classique : intellectualisme, vertus et eudaimonia","txt":"En 1re, tu as vu que l’art peut éduquer ou purifier les émotions et les valeurs."},
-      {"k":"hf-capitalismo","n":22,"tit":"La critique du capitalisme : de Marx à Rawls","txt":"En 1re, tu as vu que l’art peut s’engager ou revendiquer son autonomie."},
-      {"k":"hf-sospecha","n":21,"tit":"Les philosophes du soupçon : Marx, Nietzsche et Freud","txt":"En 1re, tu as vu que l’art n’est pas innocent et peut servir des intérêts."},
-      {"k":"hf-politica","n":9,"tit":"La politique classique : Platon et Aristote","txt":"En 1re, tu as vu que l’art a une dimension politique."},
-      {"k":"hf-posmodernidad","n":23,"tit":"Nietzsche et la postmodernité : Habermas face aux rupturistes","txt":"En 1re, tu as vu que l’art contemporain rompt avec les certitudes classiques."},
-      {"k":"hf-siglo21","n":27,"tit":"La société actuelle : défis du XXIe siècle","txt":"En 1re, tu as vu que l’esthétique contemporaine est surtout audiovisuelle."}
+      {"k":"hf-preso","n":4,"tit":"Le problème de la réalité chez les présocratiques","txt":"Les pythagoriciens expliquaient la beauté par le nombre et la proportion."},
+      {"k":"hf-platon","n":6,"tit":"Platon : la théorie des Idées et la République","txt":"La conception objective de la beauté chez les Grecs."},
+      {"k":"hf-racionalismo","n":14,"tit":"Rationalisme et empirisme : Descartes et Hume","txt":"Hume unit la subjectivité du goût et le critère du critique."},
+      {"k":"hf-kant","n":19,"tit":"La philosophie critique de Kant et le problème de la métaphysique","txt":"Kant distingue le goût de la simple préférence personnelle."},
+      {"k":"hf-analitica","n":24,"tit":"La philosophie analytique : Wittgenstein et le tournant linguistique","txt":"Définir l’art est difficile en raison de la diversité des œuvres."},
+      {"k":"hf-etica","n":8,"tit":"L'éthique classique : intellectualisme, vertus et eudaimonia","txt":"L’art peut éduquer ou purifier les émotions et les valeurs."},
+      {"k":"hf-capitalismo","n":22,"tit":"La critique du capitalisme : de Marx à Rawls","txt":"L’art peut s’engager ou revendiquer son autonomie."},
+      {"k":"hf-sospecha","n":21,"tit":"Les philosophes du soupçon : Marx, Nietzsche et Freud","txt":"L’art n’est pas innocent et peut servir des intérêts."},
+      {"k":"hf-politica","n":9,"tit":"La politique classique : Platon et Aristote","txt":"L’art a une dimension politique."},
+      {"k":"hf-posmodernidad","n":23,"tit":"Nietzsche et la postmodernité : Habermas face aux rupturistes","txt":"L’art contemporain rompt avec les certitudes classiques."},
+      {"k":"hf-siglo21","n":27,"tit":"La société actuelle : défis du XXIe siècle","txt":"L’esthétique contemporaine est surtout audiovisuelle."}
     ]
   };
   var WEB_REPO = { fil: "aula-de-filosofia-web", hf: "historia-filosofia-web" };
@@ -664,12 +664,21 @@
      dicen a cuál van, «(en la web de 2.º)», sin estilos nuevos. */
   function marcarOtraWeb(root){
     if (!root) return;
+    var liso = function(s){ return String(s).replace(/\s+/g, " ").toLowerCase(); }, cajas = [], textos = [];
     root.querySelectorAll('a[href^="#"]').forEach(function(a){
       if (a.dataset.otraWeb) return;
       var dir = a.getAttribute("href").slice(1), otra = otraWebDe(dir); if (!otra) return;
       a.dataset.otraWeb = otra;
       a.setAttribute("href", urlOtraWeb(otra, dir)); a.target = "_blank"; a.rel = "noopener";
-      a.insertAdjacentText("afterend", " " + t(otra === "hf" ? "otraWebHf" : "otraWebFil"));
+      /* si el párrafo ya lo dice («está en la web de 2.º, en…»), no se repite. En neerlandés la etiqueta tiene dos partes
+         («…, in het Engels»): solo se quita la que ya está dicha. */
+      var caja = a.closest("p,li,td,blockquote"), i = cajas.indexOf(caja);
+      if (caja && i < 0){ i = cajas.push(caja) - 1; textos.push(liso(caja.textContent)); }
+      var rot = t(otra === "hf" ? "otraWebHf" : "otraWebFil").replace(/^\(|\)$/g, "").split(", ")
+        .filter(function(x){ return !caja || textos[i].indexOf(liso(x)) < 0; });
+      if (!rot.length) return;
+      a.insertAdjacentText("afterend", " (" + rot.join(", ") + ")");
+      if (caja) textos[i] += " " + liso(rot.join(", "));   // varios enlaces en un párrafo: se dice una vez
     });
   }
   /* (01-11) los enlaces que no se han marcado al pintar (otras vistas) también se abren en la otra web publicada,
@@ -908,7 +917,7 @@
     var T = coll("THEORY"), ks = temasDe(subject, true), C = G("CURSO");
     if (!ks.length && subject === "ipc" && Array.isArray(C) && view("clases")){   // 2.º ESO en castellano: las unidades de «Clases»
       return '<div class="sec-head"><h2 class="sec">' + esc(t("unidades")) + '</h2></div><ol class="itin-temas" style="--c:var(--ipc)">' + C.filter(function(u){ return u.sesiones && u.sesiones.length; }).map(function(u){
-        return '<li><button type="button" data-igo="clases" data-iarg="' + esc(sid(u.sesiones[0].n)) + '"><span class="temas-n">' + esc(t("unidad", { n: u.unidad })) + '</span><span class="temas-t">' + esc(strip(String(u.titulo).replace(/\*\*/g, ""))) + '</span></button></li>';
+        return '<li><button type="button" data-igo="clases" data-iarg="' + esc(sid(u.sesiones[0].n)) + '"><span class="temas-t">' + esc(strip(String(u.titulo).replace(/\*\*/g, ""))) + '</span></button></li>';
       }).join("") + '</ol>';
     }
     if (!ks.length) return "";
@@ -947,7 +956,7 @@
              presocráticos; «Filosofía · Tema 5», helenismo) va sangrado bajo su tema y NO repite la ficha «Tema N» */
           var declaraN = extra && !anexo && temaNum(T[k]) != null;
           var li = '<li' + (extra ? ' class="temas-extra"' : '') + ga + '><button type="button" data-igo="teoria" data-iarg="' + esc(k) + '">' +
-            (T[k].sigla ? '<span class="temas-n">' + esc(T[k].sigla) + '</span>' : typeof n === "number" && !anexo && !declaraN ? '<span class="temas-n">' + esc(t("tema", { n: n })) + '</span>' : '') + '<span class="temas-t">' + esc(anexo ? strip(T[k].title).replace(/^[^\s-]+ - /, "") : strip(T[k].title)) + (subject === "hf" && !anexo && typeof impBadge === "function" ? ' ' + impBadge("tema", typeof n === "number" && !T[k].sigla ? n : k) : '') + '</span>' + (subject === "hf" && PAU_TEMAS[n] ? '<span class="temas-pau">' + esc(t("pauBadge")) + '</span>' : '') + (anexo && T[k].clase ? '<span class="temas-anexo">En classe</span>' : '') + '</button></li>';
+            (T[k].sigla ? '<span class="temas-n">' + esc(T[k].sigla) + '</span>' : typeof n === "number" && !anexo && !declaraN ? '<span class="temas-n">' + esc(t("tema", { n: n })) + '</span>' : '') + '<span class="temas-t">' + esc(anexo ? strip(T[k].title).replace(/^[^\s-]+ - /, "") : strip(T[k].title)) + (subject === "hf" && !anexo && typeof impBadge === "function" ? ' ' + impBadge("tema", typeof n === "number" && !T[k].sigla ? n : k) : '') + '</span>' + (subject === "hf" && PAU_TEMAS[n] ? '<span class="temas-pau">' + esc(t("pauBadge")) + '</span>' : '') + '</button></li>';
           if (anexo) exp.push(li);
           else { if (!extra) { flush(); nTemas++; } out += li; }
         });

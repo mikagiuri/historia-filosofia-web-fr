@@ -843,7 +843,7 @@ const CITAS = [
   "id": "jaspers",
   "img": "media/retratos/citas/jaspers.jpg",
   "sen": "Jaspers dit que la philosophie n'est pas un savoir achevé, mais un chemin : l'essentiel est de continuer à questionner, car chaque réponse ouvre de nouvelles questions.",
-  "uso": "Pour présenter ce qu'est la philosophie en début d'année, ou dans une dissertation sur la différence entre philosophie et science."
+  "uso": "Pour présenter ce qu'est la philosophie, ou dans une dissertation sur la différence entre philosophie et science."
  },
  {
   "c": "Les philosophes n'ont fait qu'interpréter le monde de diverses manières ; il s'agit de le transformer.",

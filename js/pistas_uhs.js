@@ -1001,7 +1001,7 @@ const PISTAS = [
   "unidad": "hf-fe-razon",
   "materia": "Philosophie · Augustin d'Hippone",
   "titulo": "Si Dieu est bon, d'où vient le mal ?",
-  "lede": "La question qui a accompagné Augustin pendant la moitié de sa vie et l'une des plus posées du programme. Demande seulement les indices dont tu as besoin.",
+  "lede": "La question qui a accompagné Augustin pendant la moitié de sa vie et l'une des plus posées du programme de la PAU. Demande seulement les indices dont tu as besoin.",
   "ciclos": [
    {
     "fase": "Phase 1 · Rappel",

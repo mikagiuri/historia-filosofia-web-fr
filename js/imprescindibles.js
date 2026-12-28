@@ -1073,7 +1073,7 @@ const IMPRESCINDIBLES = {
  "temasHf": {
   "1": [
    3,
-   "Savoir du décret sans astérisque : point de départ du cours"
+   "Savoir du décret sans astérisque"
   ],
   "2": [
    3,

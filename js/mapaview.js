@@ -12,15 +12,11 @@ const MAPA_TXT = {
 };
 const MAPA_SUBJ = { fil: "Philosophie 1re année de Bachillerato", hf: "Histoire de la philosophie 2e année de Bachillerato", ipc: "Pensée critique 2e ESO" };
 const MAPA_DESC = {
-  inicio: "Page d’accueil de l’atelier, avec les trois matières et l’emploi du temps.",
   fil: "La fiche de la matière : thèmes, ressources et comment étudier.",
   hf: "La fiche de la matière : thèmes, ressources et comment étudier.",
   ipc: "La fiche de la matière : unités, ressources et comment étudier.",
-  sesiones: "Ce qu’on fait à chaque séance de cours.",
-  calendario: "Les dates de l’année scolaire, les évaluations et les examens.",
-  tiempo: "La répartition du temps de chaque thème.",
   teoria: "Le cours de chaque thème, avec ses explorations pour aller plus loin.",
-  clases: "Le cours de Pensée critique, séance par séance.",
+  clases: "Séances de Pensée critique, regroupées par thèmes.",
   materiales: "Fiches, activités et documents à télécharger.",
   cuentos: "Des histoires pour penser, avec leurs questions.",
   tarjetas: "Cartes de révision : la question au recto, la réponse au verso.",
@@ -61,7 +57,6 @@ const MAPA_DESC = {
   logica_pca: "Les pièges de la discussion, pour savoir les reconnaître.",
   unidad: "Toutes les questions d’une unité, réunies.",
   rubricas: "Comment sont corrigés les travaux et les examens.",
-  evidencias: "Des traces d’apprentissage de l’année dernière.",
   recursos: "Liens et outils externes.",
   prepara_PAU: "Comment se déroule l’examen d’accès à l’université.",
   comentario: "Comment faire un commentaire de texte, avec des exemples corrigés.",

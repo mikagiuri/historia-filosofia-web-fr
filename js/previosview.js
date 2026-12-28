@@ -2,7 +2,7 @@
 /* ===== Conocimientos previos (01-11, sesión 110; MUESTRA, solo web local) ===== depende de: previos.js (PREVIOS), theory.js
    Un cuestionario corto por puente sobre lo que el alumnado debería traer del curso anterior. Se abre en una ventana
    superpuesta (<dialog>), así que no desplaza el contenido del tema (regla 4.1 de docs/35). Dos puertas:
-   la caja del puente («Lo volverás a ver en 2.º» / «Ya lo viste en 1.º», itinerario.js) y el índice del tema de destino
+   la caja del puente («En Historia de la Filosofía de 2.º» / «En Filosofía de 1.º», itinerario.js) y el índice del tema de destino
    (theoryview.js). Dos modos: «En clase» (sin pistas, letra grande para proyectar) y «Por mi cuenta» (con pistas
    graduadas y remisión al apartado del curso anterior). El resultado se guarda en este navegador (aula-previos-<clave>). */
 (function(){
@@ -10,13 +10,13 @@
   /* textos de interfaz: cadenas enteras (así los traduce web_i18n/ui/<lang>.json) */
   const TX = {
     titulo: "Connaissances préalables", boton: "Que te rappelles-tu ? Quiz préalable",
-    toc1: "Avant de commencer : que te rappelles-tu de la 1re année ?", toc4: "Avant de commencer : que te rappelles-tu de la 4e ESO ?",
-    elige: "Il y a un quiz pour chaque thème de l'année précédente qui est en lien avec celui-ci. Choisis-en un ou fais-les tous ensemble.",
+    toc1: "Avant de commencer : de quoi te souviens-tu ?", toc4: "Avant de commencer : de quoi te souviens-tu ?",
+    elige: "Il y a un quiz pour chaque thème qui est en lien avec celui-ci. Choisis-en un ou fais-les tous ensemble.",
     todos: "Tous ensemble", modo: "Comment vas-tu le faire ?",
     grupo: "En classe, en groupe", grupoD: "Sans indices et en gros caractères, pour projeter. On répond tous ensemble et on corrige immédiatement.",
-    solo: "Tout seul, avec des indices", soloD: "Chaque question a des indices un par un et te dit où tu l'as vu. Ne demande que ceux dont tu as besoin.",
+    solo: "Tout seul, avec des indices", soloD: "Chaque question a des indices un par un et te dit dans quelle section c’est expliqué. Ne demande que ceux dont tu as besoin.",
     preg: "Question {n} sur {t}", pista: "J’ai besoin d’un indice", otra: "Un autre indice", pistaN: "Indice {n}",
-    donde: "Où l'ai-je vu ?", lovi: "Tu l’as vu en", noEs: "Ce n'est pas ça. Demande un indice ou réessaie.",
+    donde: "Où est-ce expliqué ?", lovi: "C’est expliqué en", noEs: "Ce n'est pas ça. Demande un indice ou réessaie.",
     mostrar: "Afficher la réponse", sig: "Suivant", fin: "Voir le résultat", cerrar: "Fermer",
     repetir: "Recommencer", otroModo: "Changer de mode",
     resSolo: "{p} sur {m} points", resGrupo: "{p} sur {t} réussies du premier coup",

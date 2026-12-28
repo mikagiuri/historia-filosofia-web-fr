@@ -4,7 +4,7 @@ const EJE_CRONOLOGICO = {
  "title": "Histoire de la philosophie",
  "sub": "Périodes, événements et auteurs",
  "txt": {
-  "filtro": "Axe du cours",
+  "filtro": "Axe général",
   "siglos": "Siècles",
   "evento": "Événement qui l'ouvre",
   "reps": "Représentants",

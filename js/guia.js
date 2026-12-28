@@ -19,7 +19,7 @@ const GUIA = {
   },
   {
    "type": "p",
-   "x": "Le site réunit en un seul endroit tout ce que nous travaillons en classe : la théorie de chaque thème, des résumés, des cartes de révision, des quiz, des exercices, des jeux et tout ce qu’il faut pour les examens."
+   "x": "Le site réunit en un seul endroit des ressources pour étudier la philosophie : la théorie de chaque thème, des résumés, des cartes de révision, des quiz, des exercices et des jeux."
   },
   {
    "type": "p",
@@ -253,7 +253,7 @@ const GUIA = {
     },
     {
      "nombre": "Indices",
-     "texto": "Des questions clés du programme auxquelles répondre par toi-même, avec des indices qui se dévoilent un par un, du plus vague à celui qui te donne presque la réponse.",
+     "texto": "Des questions clés auxquelles répondre par toi-même, avec des indices qui se dévoilent un par un, du plus vague à celui qui te donne presque la réponse.",
      "view": "pistas"
     },
     {
@@ -362,7 +362,7 @@ const GUIA = {
     },
     {
      "nombre": "Lectures",
-     "texto": "Des textes courts d’auteurs classiques et actuels, un ou deux par thème, à lire en classe pour préparer la dissertation.",
+     "texto": "Des textes courts d’auteurs classiques et actuels, un ou deux par thème, à lire et pour préparer la dissertation.",
      "view": "lecturas"
     }
    ]
@@ -392,7 +392,7 @@ const GUIA = {
     },
     {
      "nombre": "Biographies",
-     "texto": "Les biographies des penseurs qui apparaissent dans la théorie : qui ils étaient, ce qu’ils ont pensé et dans quels thèmes nous les étudions. En haut, les boutons Persécutés (des philosophes et des scientifiques à qui leur façon de penser a coûté la vie, la liberté ou la patrie) et Communautés (écoles et groupes de penseurs).",
+     "texto": "Les biographies des penseurs qui apparaissent dans la théorie : qui ils étaient, ce qu’ils ont pensé et dans quels thèmes ils apparaissent. En haut, les boutons Persécutés (des philosophes et des scientifiques à qui leur façon de penser a coûté la vie, la liberté ou la patrie) et Communautés (écoles et groupes de penseurs).",
      "view": "biografias"
     },
     {
@@ -596,11 +596,11 @@ const GUIA = {
     },
     {
      "nombre": "Le site remplace-t-il les cours ou le manuel ?",
-     "texto": "Non. C’est une aide pour étudier et réviser ce que nous travaillons en classe."
+     "texto": "Non. C’est une aide pour étudier et réviser."
     },
     {
      "nombre": "J’ai trouvé une erreur",
-     "texto": "Dis-le à ton professeur ou à ta professeure : le site est corrigé et s’enrichit pendant toute l’année."
+     "texto": "Dis-le à ton professeur ou à ta professeure : le site est corrigé et s’enrichit en permanence."
     }
    ]
   }

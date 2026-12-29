@@ -5912,6 +5912,165 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Determinatio",
+  "id": "g-determinatio",
+  "et": "Du latin *determinare*, « fixer les limites ».",
+  "area": "Méthode",
+  "bloque": "B",
+  "temaN": 11,
+  "tema": "La philosophie médiévale",
+  "def": "La réponse par laquelle le maître médiéval clôt une dispute : il résout la question et répond à chaque objection."
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Ante rem / In re / Post rem",
+  "id": "g-ante-rem",
+  "et": "Du latin *res*, « chose » : « avant la chose », « dans la chose » et « après la chose ».",
+  "area": "Métaphysique",
+  "bloque": "B",
+  "temaN": 11,
+  "tema": "La philosophie médiévale",
+  "def": "Les trois manières de situer l'universel : dans l'esprit de Dieu (*ante rem*), dans chaque individu (*in re*) ou dans notre esprit, comme concept (*post rem*).",
+  "biografia": [
+   "tomas",
+   "ockham"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Indulgence",
+  "id": "g-indulgencia",
+  "et": "Du latin *indulgentia*, « bienveillance, pardon ».",
+  "area": "Religion",
+  "bloque": "B",
+  "unidad": "B3",
+  "tema": "Renaissance et science",
+  "def": "Dans l'Église catholique, la remise de la peine qui reste due pour un péché déjà pardonné en confession. Leur vente provoqua les 95 thèses de Luther.",
+  "biografia": [
+   "lutero"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Excommunication",
+  "id": "g-excomunion",
+  "et": "Du latin *ex*, « hors de », et *communio*, « communauté ».",
+  "area": "Religion",
+  "bloque": "B",
+  "unidad": "B3",
+  "tema": "Renaissance et science",
+  "def": "Peine par laquelle l'Église exclut quelqu'un de la communauté des fidèles.",
+  "biografia": [
+   "lutero"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Sola fide / Sola gratia / Sola scriptura",
+  "id": "g-solas",
+  "et": "Du latin : « par la foi seule », « par la grâce seule » et « par l'Écriture seule ».",
+  "area": "Religion",
+  "bloque": "B",
+  "unidad": "B3",
+  "tema": "Renaissance et science",
+  "def": "Les trois formules qui résument la doctrine de Luther : c'est la foi qui sauve et non les œuvres, le salut est un don de Dieu et l'autorité ultime est la Bible.",
+  "biografia": [
+   "lutero"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Géocentrisme",
+  "id": "g-geocentrismo",
+  "et": "Du grec γῆ (*gê*), « terre », et κέντρον (*kéntron*), « centre ».",
+  "area": "Épistémologie",
+  "bloque": "B",
+  "unidad": "B3",
+  "tema": "Renaissance et science",
+  "def": "Modèle du cosmos qui place la Terre immobile au centre et fait tourner les astres autour d'elle. Aristote et Ptolémée l'ont défendu.",
+  "biografia": [
+   "aristoteles"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Corporéisme",
+  "id": "g-corporeismo",
+  "et": "Du latin *corpus, corporis*, « corps ».",
+  "area": "Métaphysique",
+  "bloque": "B",
+  "unidad": "B5",
+  "tema": "Le débat métaphysique moderne",
+  "def": "Thèse de Hobbes : tout ce qui existe est corps. Il n'y a pas de substances incorporelles.",
+  "biografia": [
+   "hobbes"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Compatibilisme",
+  "id": "g-compatibilismo",
+  "et": "Du latin *compati*, « souffrir avec un autre » et, de là, « pouvoir aller ensemble ».",
+  "area": "Métaphysique",
+  "bloque": "B",
+  "unidad": "B5",
+  "tema": "Le débat métaphysique moderne",
+  "def": "Position selon laquelle la liberté et la nécessité peuvent aller ensemble : un acte qui a des causes est libre si rien d'extérieur ne l'empêche. Elle est soutenue par Hobbes, puis par Hume.",
+  "biografia": [
+   "hobbes",
+   "hume"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Homme-machine",
+  "id": "g-hombre-maquina",
+  "et": "Titre de l'ouvrage *L'Homme machine* (1747).",
+  "area": "Anthropologie",
+  "bloque": "B",
+  "unidad": "B5",
+  "tema": "Le débat métaphysique moderne",
+  "def": "Thèse de La Mettrie : l'être humain est une machine complexe, et ce que nous appelons âme est le fonctionnement de ses organes.",
+  "biografia": [
+   "lamettrie"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Fatalisme",
+  "id": "g-fatalismo",
+  "et": "Du latin *fatum*, « ce qui est dit, le destin ».",
+  "area": "Métaphysique",
+  "bloque": "B",
+  "unidad": "B5",
+  "tema": "Le débat métaphysique moderne",
+  "def": "Doctrine selon laquelle rien ne peut arriver autrement. Chez d'Holbach, elle s'appuie sur les causes naturelles, non sur un destin écrit.",
+  "biografia": [
+   "holbach"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 2,
   "impg": 13,
   "t": "Besoins radicaux",

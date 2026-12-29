@@ -3,1193 +3,1193 @@ const IMPRESCINDIBLES = {
  "autores": {
   "platon": [
    5,
-   "Lecture PAU (La République, VII) et axe du bloc A"
+   "Au programme de la PAU : on lit le livre VII de La République."
   ],
   "descartes": [
    5,
-   "Lecture PAU (Discours de la méthode, II-IV) ; texte de l'Ej. 1 à la session ordinaire de la PAU 2026"
+   "Au programme de la PAU : on lit le Discours de la méthode, parties II à IV."
   ],
   "kant": [
    5,
-   "Lecture PAU (Qu'est-ce que les Lumières ?) ; Lumières et autonomie, ce qui tombe le plus"
+   "Au programme de la PAU : on lit « Qu'est-ce que les Lumières ? »."
   ],
   "nietzsche": [
    5,
-   "Lecture PAU (Ecce homo, « Pourquoi je suis une fatalité »)"
+   "Au programme de la PAU : on lit un chapitre d'Ecce homo, « Pourquoi je suis une fatalité »."
   ],
   "beauvoir": [
    5,
-   "Lecture PAU (Le Deuxième Sexe, Conclusion) ; texte de l'Ej. 1 à la session extraordinaire 2026"
+   "Au programme de la PAU : on lit la conclusion du Deuxième Sexe."
   ],
   "protagoras": [
    4,
-   "Décret 5* : « les sophistes et Socrate » ; Ej. 3 PAU 2026 (critiques des sophistes)"
+   "Les critiques des sophistes sont déjà tombées à la PAU."
   ],
   "gorgias": [
    4,
-   "Sophistes (décret 5*) ; même Ej. 3 PAU 2026"
+   "Les critiques des sophistes sont déjà tombées à la PAU."
   ],
   "socrates": [
    4,
-   "Décret 5* et 8* ; intellectualisme moral (dissertation PAU 2026) et critique des sophistes (Ej. 3 PAU 2026)"
+   "L'intellectualisme moral et sa critique des sophistes sont déjà tombés à la PAU."
   ],
   "aspasia": [
    4,
-   "Nommée dans le décret (5*) ; la session extraordinaire 2026 a demandé « la femme dans la culture grecque et médiévale »"
+   "La femme dans la culture grecque est déjà tombée à la PAU."
   ],
   "diogenes": [
    4,
-   "P1 : figure du cynisme (école avec astérisque, 10*)"
+   "La figure la plus connue du cynisme, l'une des quatre écoles hellénistiques."
   ],
   "aristoteles": [
    4,
-   "Décret 6*-9 ; contrepoint obligé de Platon dans la 1.2 A"
+   "Le contrepoint obligé de Platon."
   ],
   "pirron": [
    4,
-   "P1 : fondateur du scepticisme (école avec astérisque, 10*)"
+   "A fondé le scepticisme, l'une des quatre écoles hellénistiques."
   ],
   "epicuro": [
    4,
-   "P1 : fondateur de l'épicurisme (école avec astérisque, 10*) ; dissertations sur le bonheur"
+   "A fondé l'épicurisme, l'une des quatre écoles hellénistiques, et aide à écrire sur le bonheur."
   ],
   "zenon": [
    4,
-   "P1 : fondateur du stoïcisme (école avec astérisque, 10*)"
+   "A fondé le stoïcisme, l'une des quatre écoles hellénistiques."
   ],
   "agustin": [
    4,
-   "Décret 11* ; La Cité de Dieu et problème du mal, parmi ce qui est le plus demandé"
+   "La Cité de Dieu et le problème du mal sont parmi les sujets les plus demandés."
   ],
   "tomas": [
    4,
-   "Décret 11*-12* ; foi et raison (Ej. 3 session extraordinaire 2026) et cinq voies"
+   "La relation entre la foi et la raison est déjà tombée à la PAU ; les cinq voies sont de lui."
   ],
   "ockham": [
    4,
-   "Nommé dans le décret 11* ; séparation foi-raison"
+   "Indispensable pour comprendre la séparation entre la foi et la raison."
   ],
   "hobbes": [
    4,
-   "Décret 15 et 16* : matérialisme et contrat"
+   "Indispensable pour comprendre le matérialisme et le contrat social."
   ],
   "locke": [
    4,
-   "Décret 16* : contrat et droits naturels ; empirisme à comparer avec Descartes"
+   "Indispensable pour comprendre le contrat social et les droits naturels, et pour comparer l'empirisme avec Descartes."
   ],
   "hume": [
    4,
-   "Décret 14* : pendant de Descartes dans rationalisme-empirisme (Ej. 3 session extraordinaire 2026)"
+   "On le compare à Descartes, et cette comparaison est déjà tombée à la PAU."
   ],
   "rousseau": [
    4,
-   "Décret 16* : volonté générale"
+   "Indispensable pour comprendre le contrat social et la volonté générale."
   ],
   "bentham": [
    4,
-   "Décret 17* et 20* : utilitarisme"
+   "Indispensable pour comprendre l'utilitarisme."
   ],
   "gouges": [
    4,
-   "Décret 18* : première vague féministe"
+   "L'une des figures de la première vague féministe."
   ],
   "wollstonecraft": [
    4,
-   "Décret 18* : première vague féministe ; Ej. 3 PAU 2026 « apports de la pensée féministe »"
+   "L'une des figures de la première vague féministe ; la pensée féministe est déjà tombée à la PAU."
   ],
   "mill": [
    4,
-   "Décret 17* et 20* : utilitarisme face à Kant"
+   "Indispensable pour comparer l'utilitarisme avec l'éthique de Kant."
   ],
   "marx": [
    4,
-   "Décret 21*-22* ; aliénation (PAU 2025), le plus demandé du XIXe siècle"
+   "C'est ce qui est le plus demandé du XIXe siècle ; l'aliénation est déjà tombée à la PAU."
   ],
   "freud": [
    4,
-   "Décret 21* : maîtres du soupçon"
+   "L'un des trois « maîtres du soupçon », avec Marx et Nietzsche."
   ],
   "ortega": [
    4,
-   "Décret 25 (3) + P2 : « projet ouvert », dissertation de la session extraordinaire 2026"
+   "Son idée de l'être humain comme projet ouvert est déjà tombée à la PAU."
   ],
   "horkheimer": [
    4,
-   "Décret 22* : École de Francfort"
+   "Indispensable pour comprendre l'École de Francfort."
   ],
   "adorno": [
    4,
-   "Décret 22* : École de Francfort"
+   "Indispensable pour comprendre l'École de Francfort."
   ],
   "zambrano": [
    4,
-   "Décret 25 avec astérisque propre (raison poétique)"
+   "Indispensable pour comprendre la raison poétique."
   ],
   "sartre": [
    4,
-   "Décret 25 ; comparaison naturelle avec Beauvoir ; dissertation session extraordinaire 2026 (projet ouvert)"
+   "On le compare à Beauvoir, et son idée de projet ouvert est déjà tombée à la PAU."
   ],
   "arendt": [
    5,
-   "Révision du professeur (20-10-2026) : Hannah Arendt, PAU"
+   "Au programme de la PAU."
   ],
   "habermas": [
    4,
-   "Décret 22-23* : polémique avec Popper et réforme de la modernité"
+   "Indispensable pour comprendre le débat sur la modernité et la polémique avec Popper."
   ],
   "tales": [
    3,
-   "Décret 3-4 ; passage du mythe au logos"
+   "Aide à comprendre le passage du mythe au logos."
   ],
   "anaximandro": [
    3,
-   "Présocratique : le décret nomme « les présocratiques » (4) ; apeiron"
+   "Présocratique ; l'idée de l'apeiron est de lui."
   ],
   "anaximenes": [
    3,
-   "Présocratique (groupe nommé dans le décret, 4)"
+   "L'un des présocratiques, les premiers philosophes grecs."
   ],
   "pitagoras": [
    3,
-   "Décret 4 ; mathématique et âme chez Platon"
+   "Aide à comprendre les mathématiques et l'âme chez Platon."
   ],
   "jenofanes": [
    3,
-   "Présocratique (groupe nommé, 3-4) : critique de la religion"
+   "Présocratique connu pour sa critique de la religion."
   ],
   "heraclito": [
    3,
-   "Décret 4 ; le devenir, l'autre moitié du problème de Platon"
+   "Aide à comprendre le problème du changement, dont Platon hérite."
   ],
   "parmenides": [
    3,
-   "Décret 4 (présocratiques) ; P1 : sans l'être immuable, on ne comprend pas la théorie des Idées"
+   "Sans son être immuable, on ne comprend pas la théorie des Idées de Platon."
   ],
   "anaxagoras": [
    3,
-   "Présocratique (groupe nommé, 4) : noûs"
+   "Présocratique ; l'idée du noûs est de lui."
   ],
   "empedocles": [
    3,
-   "Présocratique (groupe nommé, 4)"
+   "L'un des présocratiques, les premiers philosophes grecs."
   ],
   "zenon_elea": [
    3,
-   "Présocratique (groupe nommé, 4) : paradoxes"
+   "Présocratique connu pour ses paradoxes."
   ],
   "meliso": [
    3,
-   "Présocratique éléate (groupe nommé, 4)"
+   "Présocratique de l'école d'Élée."
   ],
   "leucipo": [
    3,
-   "Présocratique (groupe nommé, 4) : atomisme"
+   "Présocratique ; l'atomisme commence avec lui."
   ],
   "filolao": [
    3,
-   "Présocratique pythagoricien (groupe nommé, 4)"
+   "Présocratique de l'école pythagoricienne."
   ],
   "democrito": [
    3,
-   "Décret 4 ; atomisme, racine du matérialisme moderne (15)"
+   "Son atomisme est la racine du matérialisme moderne."
   ],
   "antistenes": [
    3,
-   "Cynique (10*)"
+   "Aide à comprendre le cynisme."
   ],
   "arquitas": [
    3,
-   "Présocratique pythagoricien (groupe nommé, 4)"
+   "Présocratique de l'école pythagoricienne."
   ],
   "crates": [
    3,
-   "Cynique (10*)"
+   "Aide à comprendre le cynisme."
   ],
   "cleantes": [
    3,
-   "Stoïcien (10*)"
+   "Aide à comprendre le stoïcisme."
   ],
   "timon": [
    3,
-   "Sceptique (10*)"
+   "Aide à comprendre le scepticisme."
   ],
   "arcesilao": [
    3,
-   "Sceptique académique (10*)"
+   "Aide à comprendre le scepticisme."
   ],
   "crisipo": [
    3,
-   "Stoïcien (10*)"
+   "Aide à comprendre le stoïcisme."
   ],
   "carneades": [
    3,
-   "Sceptique académique (10*)"
+   "Aide à comprendre le scepticisme."
   ],
   "seneca": [
    3,
-   "Décret 10* : stoïcisme ; dissertation sur le bonheur"
+   "Aide à comprendre le stoïcisme et à écrire sur le bonheur."
   ],
   "epicteto": [
    3,
-   "Stoïcien (école avec astérisque dans le décret, 10*)"
+   "Aide à comprendre le stoïcisme."
   ],
   "marco_aurelio": [
    3,
-   "Stoïcien (10*)"
+   "Aide à comprendre le stoïcisme."
   ],
   "hipatia": [
    3,
-   "Nommée dans le décret 10"
+   "Fait partie des noms à connaître."
   ],
   "anselmo": [
    3,
-   "Décret 11 : existence de Dieu « chez les différents auteurs »"
+   "Aide à comprendre les arguments sur l'existence de Dieu."
   ],
   "hildegarda": [
    3,
-   "Nommée dans le décret 11 ; femme médiévale (session extraordinaire 2026)"
+   "La femme dans la culture médiévale est déjà tombée à la PAU."
   ],
   "averroes": [
    3,
-   "Décret 12* : foi et raison (double vérité)"
+   "Aide à comprendre le débat entre la foi et la raison."
   ],
   "maquiavelo": [
    3,
-   "Nommé dans le décret 16*"
+   "Fait partie des noms à connaître."
   ],
   "copernico": [
    3,
-   "Décret 13* : révolution scientifique"
+   "Aide à comprendre la révolution scientifique."
   ],
   "lutero": [
    3,
-   "Décret 13* : protestantisme"
+   "Aide à comprendre le protestantisme."
   ],
   "calvino": [
    3,
-   "Décret 13 : protestantisme"
+   "Aide à comprendre le protestantisme."
   ],
   "francis_bacon": [
    3,
-   "Décret 13* : méthode inductive ; comparaison avec Descartes"
+   "Il défend la méthode inductive, que l'on compare à celle de Descartes."
   ],
   "galileo": [
    3,
-   "Décret 13* : révolution scientifique"
+   "Aide à comprendre la révolution scientifique."
   ],
   "kepler": [
    3,
-   "Décret 13 : révolution scientifique"
+   "Aide à comprendre la révolution scientifique."
   ],
   "newton": [
    3,
-   "Décret 13* : révolution scientifique"
+   "Aide à comprendre la révolution scientifique."
   ],
   "montesquieu": [
    3,
-   "Décret 16 et 18 : séparation des pouvoirs"
+   "Aide à comprendre la séparation des pouvoirs."
   ],
   "voltaire": [
    3,
-   "Décret 18 : projet des Lumières"
+   "Aide à comprendre les Lumières."
   ],
   "lamettrie": [
    3,
-   "Décret 15 : « le matérialisme de Hobbes aux Lumières »"
+   "Aide à comprendre le matérialisme des Lumières."
   ],
   "diderot": [
    3,
-   "Décret 18 : projet des Lumières (l'Encyclopédie)"
+   "Aide à comprendre les Lumières et l'Encyclopédie."
   ],
   "helvetius": [
    3,
-   "Décret 15 : matérialisme des Lumières"
+   "Aide à comprendre le matérialisme des Lumières."
   ],
   "dalembert": [
    3,
-   "Décret 18 : projet des Lumières (l'Encyclopédie)"
+   "Aide à comprendre les Lumières et l'Encyclopédie."
   ],
   "holbach": [
    3,
-   "Décret 15 : matérialisme des Lumières"
+   "Aide à comprendre le matérialisme des Lumières."
   ],
   "smith": [
    3,
-   "Décret 17* : libéralisme et origine du capitalisme"
+   "Aide à comprendre le libéralisme et l'origine du capitalisme."
   ],
   "condorcet": [
    3,
-   "Décret 18 : projet des Lumières, progrès et droits"
+   "Aide à comprendre les Lumières et leur idée du progrès et des droits."
   ],
   "hegel": [
    3,
-   "Non nommé (2) + P1 : clé de la dialectique de Marx (21-22)"
+   "Sans sa dialectique, on ne comprend pas celle de Marx."
   ],
   "comte": [
    3,
-   "Nommé dans le décret 13"
+   "Fait partie des noms à connaître."
   ],
   "feuerbach": [
    3,
-   "Non nommé (2) + P1 : aliénation religieuse, pont vers Marx (21)"
+   "Son idée de l'aliénation religieuse est le pont vers Marx."
   ],
   "unamuno": [
    3,
-   "Nommé dans le décret 25"
+   "Fait partie des noms à connaître."
   ],
   "russell": [
    3,
-   "Décret 24 : philosophie analytique"
+   "Aide à comprendre la philosophie analytique."
   ],
   "moore": [
    3,
-   "Décret 24 : philosophie analytique"
+   "Aide à comprendre la philosophie analytique."
   ],
   "schlick": [
    3,
-   "Décret 24 : philosophie analytique (Cercle de Vienne)"
+   "Aide à comprendre la philosophie analytique et le Cercle de Vienne."
   ],
   "wittgenstein": [
    3,
-   "Nommé dans le décret 24"
+   "Fait partie des noms à connaître."
   ],
   "heidegger": [
    3,
-   "Nommé dans le décret 25"
+   "Fait partie des noms à connaître."
   ],
   "carnap": [
    3,
-   "Décret 24 : philosophie analytique (Cercle de Vienne)"
+   "Aide à comprendre la philosophie analytique et le Cercle de Vienne."
   ],
   "benjamin": [
    3,
-   "École de Francfort (22*)"
+   "Aide à comprendre l'École de Francfort."
   ],
   "marcuse": [
    3,
-   "École de Francfort (22*)"
+   "Aide à comprendre l'École de Francfort."
   ],
   "popper": [
    3,
-   "Décret 22 : polémique Popper-Habermas"
+   "Aide à comprendre la polémique entre Popper et Habermas."
   ],
   "camus": [
    3,
-   "Décret 25 : existentialisme"
+   "Aide à comprendre l'existentialisme."
   ],
   "rawls": [
    3,
-   "Nommé dans le décret 22"
+   "Fait partie des noms à connaître."
   ],
   "lyotard": [
    3,
-   "Fin des métarécits (23*)"
+   "Aide à comprendre la fin des métarécits, une idée centrale de la postmodernité."
   ],
   "bauman": [
    3,
-   "Décret 27* (4) − P3 : un seul de la liste suffit"
+   "Aide à comprendre les défis du XXIe siècle."
   ],
   "deleuze": [
    3,
-   "Décret 23 : héritage postmoderne"
+   "Aide à comprendre la postmodernité."
   ],
   "foucault": [
    3,
-   "Partisans de la rupture face à Habermas (23*)"
+   "Aide à comprendre la postmodernité, face à Habermas."
   ],
   "txillardegi": [
    3,
-   "Nommé dans le décret 24"
+   "Fait partie des noms à connaître."
   ],
   "baudrillard": [
    3,
-   "Décret 23 : héritage postmoderne, simulacre"
+   "Aide à comprendre la postmodernité et l'idée de simulacre."
   ],
   "derrida": [
    3,
-   "Décret 23 : héritage postmoderne, déconstruction"
+   "Aide à comprendre la postmodernité et la déconstruction."
   ],
   "rorty": [
    3,
-   "Décret 23 : héritage postmoderne"
+   "Aide à comprendre la postmodernité."
   ],
   "vattimo": [
    3,
-   "Décret 23 : héritage postmoderne, pensée faible"
+   "Aide à comprendre la postmodernité et la pensée faible."
   ],
   "azurmendi": [
    3,
-   "Nommé dans le décret 20"
+   "Fait partie des noms à connaître."
   ],
   "nussbaum": [
    3,
-   "Décret 27* (4) − P3 : un seul de la liste suffit"
+   "Aide à comprendre les défis du XXIe siècle."
   ],
   "butler": [
    3,
-   "Décret 27* (4) − P3 (un seul de la liste suffit) ; continuité de Beauvoir (26)"
+   "Prolonge des idées de Beauvoir et aide à comprendre les défis du XXIe siècle."
   ],
   "han": [
    3,
-   "Décret 27* (4) − P3 : un seul de la liste suffit"
+   "Aide à comprendre les défis du XXIe siècle."
   ],
   "herrero": [
    3,
-   "Décret 27* (4) − P3 : un seul de la liste suffit"
+   "Aide à comprendre les défis du XXIe siècle."
   ],
   "klein": [
    3,
-   "Décret 27* (4) − P3 : un seul de la liste suffit"
+   "Aide à comprendre les défis du XXIe siècle."
   ],
   "preciado": [
    3,
-   "Décret 27* (4) − P3 : un seul de la liste suffit"
+   "Aide à comprendre les défis du XXIe siècle."
   ],
   "homero": [
    2,
-   "Contexte du mythe (3)"
+   "Aide à comprendre le mythe."
   ],
   "hesiodo": [
    2,
-   "Contexte du mythe (3)"
+   "Aide à comprendre le mythe."
   ],
   "plotino": [
    2,
-   "Pont de Platon à Augustin (11-12)"
+   "Le pont entre Platon et Augustin."
   ],
   "boecio": [
    2,
-   "Universaux et foi-raison (11)"
+   "Aide à comprendre le problème des universaux et le débat entre la foi et la raison."
   ],
   "avicena": [
    2,
-   "Foi et raison dans l'islam (12)"
+   "Aide à comprendre la foi et la raison dans l'islam."
   ],
   "abelardo": [
    2,
-   "Problème des universaux (11)"
+   "Aide à comprendre le problème des universaux."
   ],
   "maimonides": [
    2,
-   "Foi et raison dans le judaïsme (12)"
+   "Aide à comprendre la foi et la raison dans le judaïsme."
   ],
   "pizan": [
    2,
-   "Femme médiévale (11) et utopies"
+   "Aide à comprendre la place de la femme au Moyen Âge et les utopies."
   ],
   "pico": [
    2,
-   "Dignité humaine à la Renaissance (13)"
+   "Aide à comprendre la dignité humaine à la Renaissance."
   ],
   "erasmo": [
    2,
-   "Humanisme (13)"
+   "Aide à comprendre l'humanisme."
   ],
   "tomas_moro": [
    2,
-   "Utopie (13, 16)"
+   "Aide à comprendre les utopies."
   ],
   "montaigne": [
    2,
-   "Scepticisme moderne, contexte de Descartes (13-14)"
+   "Aide à comprendre Descartes, qui répond au scepticisme de son époque."
   ],
   "isabel": [
    2,
-   "Interlocutrice de Descartes (14-15)"
+   "Elle a débattu avec Descartes de sa philosophie."
   ],
   "spinoza": [
    2,
-   "Débat sur la substance (15) : monisme face à Descartes"
+   "Son monisme s'oppose au dualisme de Descartes."
   ],
   "leibniz": [
    2,
-   "Débat sur la substance (15) et rationalisme (14)"
+   "Aide à comprendre le rationalisme et le débat sur la substance."
   ],
   "berkeley": [
    2,
-   "Empirisme (14)"
+   "Aide à comprendre l'empirisme."
   ],
   "schopenhauer": [
    2,
-   "Arrière-plan de Nietzsche (21, 23)"
+   "Aide à comprendre Nietzsche."
   ],
   "darwin": [
    2,
-   "Arrière-plan du soupçon (21)"
+   "Aide à comprendre les « maîtres du soupçon »."
   ],
   "kierkegaard": [
    2,
-   "Précurseur de l'existentialisme (25)"
+   "Le précurseur de l'existentialisme."
   ],
   "zetkin": [
    2,
-   "Critique du capitalisme (22)"
+   "Aide à comprendre la critique du capitalisme."
   ],
   "husserl": [
    2,
-   "Phénoménologie, arrière-plan de Heidegger (25)"
+   "Aide à comprendre Heidegger, qui part de sa phénoménologie."
   ],
   "salome": [
    2,
-   "Interlocutrice de Nietzsche (23)"
+   "Aide à comprendre Nietzsche."
   ],
   "luxemburgo": [
    2,
-   "Critique du capitalisme (22)"
+   "Aide à comprendre la critique du capitalisme."
   ],
   "maeztu": [
    2,
-   "Philosophie au Pays basque (25)"
+   "Aide à comprendre la philosophie au Pays basque."
   ],
   "gramsci": [
    2,
-   "Hégémonie, critique du capitalisme (22)"
+   "Aide à comprendre l'hégémonie et la critique du capitalisme."
   ],
   "gaos": [
    2,
-   "École de Madrid et exil (25)"
+   "Aide à comprendre l'École de Madrid et l'exil."
   ],
   "ricoeur": [
    2,
-   "A forgé l'expression « maîtres du soupçon » (21)"
+   "A forgé l'expression « maîtres du soupçon »."
   ],
   "kuhn": [
    2,
-   "Philosophie des sciences (24)"
+   "Aide à comprendre la philosophie des sciences."
   ],
   "solon": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "lao_zi": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "confucio": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "policleto": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "buda": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "trasimaco": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "hipias": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "aristipo": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "espeusipo": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "mencio": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "teofrasto": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "hiparquia": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "straton": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "ciceron": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "quintiliano": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "tertuliano": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "isidoro": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "al_kindi": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "escoto_erigena": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "al_ghazali": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "avempace": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "eloisa": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "alberto_magno": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "buenaventura": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "roger_bacon": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "llull": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "porete": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "dante": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "duns_escoto": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "nicolas_cusa": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "leonardo": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "vitoria": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "las_casas": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "sepulveda": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "vives": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "servet": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "giordano_bruno": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "suarez": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "campanella": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "harvey": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "gracian": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "pascal": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "malebranche": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "bayle": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "feijoo": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "du_chatelet": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "euler": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "mably": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "baumgarten": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "morelly": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "lessing": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "mendelssohn": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "hamann": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "jefferson": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "jacobi": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "paley": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "lamarck": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "herder": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "jovellanos": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "goethe": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "roux": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "hamilton": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "godwin": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "hebert": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "schiller": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "babeuf": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "saint-simon": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "buonarroti": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "fichte": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "malthus": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "schleiermacher": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "holderlin": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "leclerc": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "owen": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "fourier": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "novalis": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "schlegel": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "laborde": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "thompson": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "schelling": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "lamennais": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "cabet": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "heine": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "balzac": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "de_morgan": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "gay": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "considerant": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "dezamy": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "proudhon": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "balmes": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "dickens": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "buchner": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "boole": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "mendel": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "wallace": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "tylor": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "venn": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "kropotkin": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "james": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "frege": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "bergson": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "dewey": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "whitehead": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "weber": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "curie": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "kollontai": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "scheler": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "einstein": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "jaspers": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "sapir": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "duchamp": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "whorf": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "gadamer": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "ryle": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "copleston": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "weil": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "turing": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "shannon": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "franklin": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "danto": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "feyerabend": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "dickie": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "wilson": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "heller": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "debord": [
    1,
-   "N'apparaît pas dans la théorie d'HF (curiosité ou 1re année)"
+   "Pour aller plus loin."
   ],
   "ingham": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "chalmers": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ],
   "bostrom": [
    1,
-   "Seulement dans des explorations ou en contexte (approfondissement)"
+   "Pour aller plus loin."
   ]
  },
  "temasHf": {
   "1": [
    3,
-   "Savoir du décret sans astérisque"
+   "Le point de départ : pourquoi la philosophie est à la fois historique et universelle."
   ],
   "2": [
    3,
-   "Révision du professeur (20-10-2026)"
+   "Aide à comprendre comment travaille la philosophie."
   ],
   "3": [
    3,
-   "Révision du professeur (20-10-2026)"
+   "Aide à comprendre comment naît la philosophie."
   ],
   "4": [
    3.5,
-   "Révision du professeur (20-10-2026)"
+   "Aide à comprendre Platon et Aristote."
   ],
   "5": [
    4,
-   "Décret : « les sophistes et Socrate* » ; Ej. 3 de la PAU 2026"
+   "Les critiques des sophistes sont déjà tombées à la PAU."
   ],
   "6": [
    5,
-   "Lecture PAU : La République, VII"
+   "Au programme de la PAU : on lit le livre VII de La République."
   ],
   "7": [
    5,
-   "Révision du professeur (20-10-2026)"
+   "Indispensable pour comprendre Platon, au programme de la PAU."
   ],
   "8": [
    5,
-   "Révision du professeur (20-10-2026)"
+   "Indispensable pour comprendre Platon, au programme de la PAU."
   ],
   "9": [
    5,
-   "Révision du professeur (20-10-2026)"
+   "Indispensable pour comprendre Platon, au programme de la PAU."
   ],
   "10": [
    4,
-   "Décret : « stoïcisme, épicurisme, cynisme et scepticisme* »"
+   "Présente les quatre écoles hellénistiques."
   ],
   "11": [
    3,
-   "Révision du professeur (20-10-2026)"
+   "Aide à comprendre la philosophie du Moyen Âge."
   ],
   "12": [
    3.5,
-   "Révision du professeur (20-10-2026)"
+   "La relation entre la foi et la raison est déjà tombée à la PAU."
   ],
   "13": [
    3.5,
-   "Révision du professeur (20-10-2026)"
+   "Aide à comprendre Descartes et le début de la philosophie moderne."
   ],
   "14": [
    5,
-   "Lecture PAU : Discours de la méthode, II-IV"
+   "Au programme de la PAU : on lit le Discours de la méthode, parties II à IV."
   ],
   "15": [
    5,
-   "Révision du professeur (20-10-2026)"
+   "Indispensable pour comprendre Descartes, au programme de la PAU."
   ],
   "16": [
    4,
-   "Décret : « origine et fondement de la société et du pouvoir* »"
+   "Indispensable pour comprendre le contrat social : d'où viennent la société et le pouvoir."
   ],
   "17": [
    3.5,
-   "Révision du professeur (20-10-2026)"
+   "Aide à comprendre la critique du capitalisme par Marx."
   ],
   "18": [
    5,
-   "Lecture PAU : Qu'est-ce que les Lumières ?"
+   "Au programme de la PAU : on lit « Qu'est-ce que les Lumières ? »."
   ],
   "19": [
    5,
-   "Révision du professeur (20-10-2026)"
+   "Indispensable pour comprendre Kant, au programme de la PAU."
   ],
   "20": [
    4,
-   "Décret : « l'éthique kantienne face à l'utilitarisme* »"
+   "Indispensable pour comparer l'utilitarisme avec l'éthique de Kant."
   ],
   "21": [
    5,
-   "Lecture de la PAU : Ecce Homo (Nietzsche) et Marx ; révision du professeur (20-10-2026)"
+   "Au programme de la PAU : on lit Ecce homo, de Nietzsche, et Marx y est aussi."
   ],
   "22": [
    4,
-   "Décret : « École de Francfort* » et « Hannah Arendt* »"
+   "Indispensable pour comprendre l'École de Francfort et Hannah Arendt."
   ],
   "23": [
    3,
-   "Révision du professeur (20-10-2026) : la lecture de Nietzsche pour la PAU se travaille au thème 21"
+   "Aide à comprendre ce qui reste de Nietzsche dans la postmodernité."
   ],
   "24": [
    3,
-   "Décret, sans astérisque"
+   "Aide à comprendre la philosophie analytique."
   ],
   "25": [
    3.5,
-   "Révision du professeur (20-10-2026)"
+   "Aide à comprendre Sartre et Beauvoir."
   ],
   "26": [
    5,
-   "Lecture de la PAU : Le Deuxième Sexe (Simone de Beauvoir)"
+   "Au programme de la PAU : on lit la conclusion du Deuxième Sexe."
   ],
   "27": [
    3,
-   "Révision du professeur (20-10-2026)"
+   "Aide à comprendre les défis du XXIe siècle."
   ],
   "hf-ap": [
    5,
-   "Révision du professeur (20-10-2026) : Platon, lecture de la PAU (République VII)"
+   "Au programme de la PAU : on lit le livre VII de La République."
   ],
   "hf-aa": [
    5,
-   "Révision du professeur (20-10-2026) : Aristote, le système complet"
+   "Le système complet d'Aristote, contrepoint obligé de Platon."
   ],
   "hf-descartes-makro": [
    5,
-   "Révision du professeur (20-10-2026) : lecture de la PAU (Discours de la méthode II-IV)"
+   "Au programme de la PAU : on lit le Discours de la méthode, parties II à IV."
   ]
  },
  "diccionarioGrupos": {
@@ -1203,7 +1203,7 @@ const IMPRESCINDIBLES = {
   ],
   "3": [
    5,
-   "Intellectualisme moral : décret (avec astérisque) et dissertation de la PAU 2026"
+   "L'intellectualisme moral est déjà tombé à la PAU, dans la dissertation."
   ],
   "4": [
    5,
@@ -1227,19 +1227,19 @@ const IMPRESCINDIBLES = {
   ],
   "9": [
    4,
-   "Savoir avec astérisque du décret (bloc A : de la Grèce à l'hellénisme)"
+   "Vocabulaire de base, de la Grèce à l'hellénisme."
   ],
   "10": [
    4,
-   "Savoir avec astérisque du décret (bloc B : du Moyen Âge à la Modernité)"
+   "Vocabulaire de base, du Moyen Âge à la Modernité."
   ],
   "11": [
    4,
-   "Savoir avec astérisque du décret (bloc C : de la Modernité à la postmodernité)"
+   "Vocabulaire de base, de la Modernité à la postmodernité."
   ],
   "12": [
    3,
-   "Le curriculum le nomme sans astérisque, ou il est nécessaire pour comprendre ce qui précède"
+   "Nécessaire pour comprendre l'essentiel."
   ],
   "13": [
    2,
@@ -1251,7 +1251,7 @@ const IMPRESCINDIBLES = {
   ],
   "15": [
    4,
-   "Vocabulaire de base de l'Éthique de Spinoza (thème 15, niveau 5 dans la révision du professeur du 20-10-2026)"
+   "Vocabulaire de base de l'Éthique de Spinoza."
   ]
  }
 };

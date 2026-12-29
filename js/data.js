@@ -12568,7 +12568,7 @@ const QUIZZES = {
     "fb": "Tous deux sont matérialistes : la pensée n'est pas l'œuvre d'une âme à part, mais de la matière."
    },
    {
-    "q": "En quoi le dualisme et le matérialisme diffèrent-ils à propos de la liberté ?",
+    "q": "En quoi le dualisme de Descartes et le matérialisme de d'Holbach diffèrent-ils à propos de la liberté ?",
     "o": [
      "Pour le dualisme, c'est une illusion ; pour le matérialisme, elle est propre au cerveau",
      "Pour le dualisme, elle est réelle et propre à l'âme ; pour le matérialisme, c'est une illusion",
@@ -12576,7 +12576,7 @@ const QUIZZES = {
      "Tous deux la nient, parce qu'ils acceptent que tout est soumis à des lois physiques"
     ],
     "a": 1,
-    "fb": "Descartes situe la liberté dans la res cogitans ; le matérialisme, en acceptant le déterminisme, la voit comme une illusion."
+    "fb": "Descartes situe la liberté dans la res cogitans ; d'Holbach, en acceptant le déterminisme, la voit comme une illusion."
    },
    {
     "q": "Qu'ont en commun l'occasionnalisme de Malebranche et la glande pinéale de Descartes ?",

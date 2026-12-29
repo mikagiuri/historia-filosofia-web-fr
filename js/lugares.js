@@ -638,6 +638,404 @@ const LUGARES = {
    }
   ]
  },
+ "hume": {
+  "titulo": "Les lieux de Hume",
+  "intro": "Hume est né et mort à Édimbourg, mais il a passé ailleurs ses années décisives : il a écrit sa première œuvre dans un village de France, l'a publiée à Londres et, devenu célèbre, a été diplomate à Paris, où les salons l'ont accueilli comme une célébrité. Entre deux voyages, il revenait toujours en Écosse.",
+  "nota": "La ligne suit l'ordre du voyage et simplifie beaucoup. Les longs séjours à Ninewells, le domaine familial proche de la frontière anglaise, sont ici rattachés à Édimbourg. Il manque, entre autres, l'année passée à Reims (1734-1735), celle où il fut précepteur d'un jeune marquis près de Londres (1745-1746) et l'expédition militaire sur la côte de Bretagne, où il servit de secrétaire au général St. Clair (1746). En 1748, sur le chemin de Turin, la mission diplomatique passa aussi par La Haye et par Vienne.",
+  "notaFronteras": "Les frontières sont celles des environs de 1760, en pleine guerre de Sept Ans. L'Angleterre et l'Écosse formaient depuis 1707 un seul royaume, la Grande-Bretagne, qui avait le même roi que l'Irlande. L'Allemagne et l'Italie n'existaient pas en tant qu'États : le Saint-Empire romain germanique (ici d'une seule couleur) réunissait des centaines de principautés, dont la Prusse et l'Autriche, et Turin était la capitale du royaume de Sardaigne, de la maison de Savoie. Les Pays-Bas du Sud, la Belgique d'aujourd'hui, appartenaient à l'Autriche.",
+  "marco": [
+   -7.2,
+   44.2,
+   10.6,
+   57
+  ],
+  "fronteras": 1760,
+  "ruta": [
+   1,
+   2,
+   3,
+   4,
+   1,
+   5,
+   1,
+   6,
+   4,
+   1
+  ],
+  "curvas": {
+   "1>6": -0.3
+  },
+  "rotulos": [
+   {
+    "t": "Royaume de Grande-Bretagne",
+    "tipo": "pais",
+    "lon": -1.3,
+    "lat": 53,
+    "partir": true
+   },
+   {
+    "t": "Irlande",
+    "tipo": "menor",
+    "lon": -6.75,
+    "lat": 53.55
+   },
+   {
+    "t": "Royaume de France",
+    "tipo": "pais",
+    "lon": 2.6,
+    "lat": 46.6,
+    "partir": true
+   },
+   {
+    "t": "Provinces-Unies",
+    "tipo": "menor",
+    "lon": 5.6,
+    "lat": 52.3,
+    "partir": true
+   },
+   {
+    "t": "Pays-Bas autrichiens",
+    "tipo": "menor",
+    "lon": 4.6,
+    "lat": 50.55,
+    "partir": true
+   },
+   {
+    "t": "Saint-Empire romain germanique",
+    "tipo": "pais",
+    "lon": 7.5,
+    "lat": 49.3,
+    "partir": true
+   },
+   {
+    "t": "Confédération suisse",
+    "tipo": "menor",
+    "lon": 8.2,
+    "lat": 46.85,
+    "partir": true
+   },
+   {
+    "t": "Royaume de Sardaigne",
+    "tipo": "menor",
+    "lon": 7.3,
+    "lat": 44.55
+   },
+   {
+    "t": "Danemark",
+    "tipo": "menor",
+    "lon": 9.3,
+    "lat": 56.2
+   },
+   {
+    "t": "Mer du Nord",
+    "tipo": "mar",
+    "lon": 3,
+    "lat": 55.3
+   },
+   {
+    "t": "Mer d'Irlande",
+    "tipo": "mar",
+    "lon": -4.85,
+    "lat": 53.85,
+    "partir": true
+   },
+   {
+    "t": "La Manche",
+    "tipo": "mar",
+    "lon": -2.5,
+    "lat": 50,
+    "partir": true
+   },
+   {
+    "t": "Golfe de Gascogne",
+    "tipo": "mar",
+    "lon": -4.5,
+    "lat": 45.6,
+    "partir": true
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Édimbourg",
+    "fechas": "1711-1734, 1751-1763 et 1769-1776",
+    "lon": -3.188,
+    "lat": 55.953,
+    "t": "Il naît le 26 avril 1711 (le 7 mai selon le calendrier actuel) dans une famille de la petite noblesse écossaise, et grandit à Ninewells, le domaine familial. Il entre très jeune à l'université, qu'il quitte sans achever ses études. Ses idées religieuses lui ferment la chaire d'Édimbourg (1745) et celle de Glasgow (1752). De 1752 à 1757, il est bibliothécaire de la Faculté des avocats et écrit l'<em>Histoire d'Angleterre</em> (1754-1762). Il passe ici ses dernières années, dans la Nouvelle Ville, et meurt le 25 août 1776."
+   },
+   {
+    "lugar": "Bristol",
+    "fechas": "1734",
+    "lon": -2.588,
+    "lat": 51.454,
+    "t": "Après quelques années d'étude solitaire qui le laissent épuisé, il tente sa chance dans le commerce : il entre comme employé chez un négociant en sucre. Il tient quelques mois et décide de partir pour la France, où la vie est bon marché, afin de se consacrer uniquement à la philosophie."
+   },
+   {
+    "lugar": "La Flèche",
+    "fechas": "1735-1737",
+    "lon": -0.075,
+    "lat": 47.699,
+    "t": "Après un an à Reims, il s'installe dans ce bourg de l'Anjou, près du collège des jésuites où avait étudié Descartes, et discute avec les pères dans leur bibliothèque. Il y écrit la plus grande partie du <em>Traité de la nature humaine</em>, avant d'avoir vingt-six ans."
+   },
+   {
+    "lugar": "Londres",
+    "fechas": "1737-1739 et 1766-1769",
+    "lon": -0.128,
+    "lat": 51.507,
+    "t": "Il cherche un éditeur pour le <em>Traité</em>, qui paraît sans nom d'auteur en 1739 (le dernier livre en 1740). Selon ses propres mots, il « tomba mort-né des presses » : il n'eut presque aucun lecteur. Il revient en 1766 de Paris avec Rousseau, qui rompt bientôt avec lui en l'accusant de comploter contre lui ; en 1767-1768, il est sous-secrétaire d'État du gouvernement britannique."
+   },
+   {
+    "lugar": "Turin",
+    "fechas": "1748",
+    "lon": 7.687,
+    "lat": 45.07,
+    "t": "Comme secrétaire du général St. Clair, il accompagne une mission diplomatique et militaire auprès des cours de Vienne et de Turin, en uniforme d'officier. Pendant son absence paraît à Londres l'ouvrage qui refond la première partie du <em>Traité</em> : celui qui s'appelle depuis 1758 <em>Enquête sur l'entendement humain</em>."
+   },
+   {
+    "lugar": "Paris",
+    "fechas": "1763-1766",
+    "lon": 2.352,
+    "lat": 48.857,
+    "t": "Il arrive comme secrétaire de l'ambassadeur britannique, lord Hertford, et en 1765 reste quelques mois à la tête de l'ambassade. Les salons l'accueillent comme une célébrité, « le bon David », et il fréquente Diderot, D'Alembert et le baron d'Holbach. À son retour, en janvier 1766, il emmène en Angleterre Rousseau, persécuté en France et en Suisse."
+   }
+  ]
+ },
+ "rousseau": {
+  "titulo": "Les lieux de Rousseau",
+  "intro": "Rousseau signait « citoyen de Genève », mais il quitta sa ville à quinze ans et vécut presque toujours de passage. La Savoie, Paris et Venise l'ont formé ; la condamnation de ses livres, en 1762, fit de lui un fugitif qui alla de la Suisse à l'Angleterre avant de revenir en France sous un faux nom.",
+  "nota": "La ligne suit l'ordre du voyage et simplifie beaucoup. En 1730 et 1731, il erra en Suisse et en France ; en 1740-1741, il fut précepteur à Lyon, et de 1767 à 1770, de retour en France et sous le faux nom de Renou, il vécut à Trye, près de Gisors, puis dans le Dauphiné, où il épousa Thérèse en 1768.",
+  "notaFronteras": "Les frontières sont celles des environs de 1760. Genève était une petite république indépendante, alliée des cantons suisses, et Neuchâtel, une principauté du roi de Prusse, elle aussi alliée des Suisses. La Savoie, avec Annecy et Chambéry, et le Piémont, avec Turin, formaient avec l'île de Sardaigne le royaume du même nom. L'Italie et l'Allemagne n'existaient pas en tant qu'États : Venise était une république, Milan appartenait à l'Autriche et le Saint-Empire (ici d'une seule couleur) réunissait des centaines de principautés.",
+  "marco": [
+   -5.7,
+   44.5,
+   13.7,
+   53.7
+  ],
+  "fronteras": 1760,
+  "agrupar": true,
+  "detalle": [
+   {
+    "marco": [
+     2,
+     48.62,
+     2.98,
+     49.347
+    ],
+    "en": [
+     0.02,
+     0
+    ],
+    "debajo": true,
+    "ancho": 0.5
+   },
+   {
+    "marco": [
+     5.45,
+     44.93,
+     7.95,
+     47.23
+    ],
+    "en": [
+     0.55,
+     0
+    ],
+    "debajo": true,
+    "ancho": 0.43,
+    "lagos": true
+   }
+  ],
+  "ruta": [
+   1,
+   2,
+   3,
+   2,
+   4,
+   5,
+   6,
+   5,
+   1,
+   5,
+   7,
+   8,
+   9,
+   10,
+   5,
+   11
+  ],
+  "curvas": {
+   "5>6": 0,
+   "6>5": 0.15,
+   "4>5": 0.06,
+   "1>5": 0.06,
+   "10>5": 0.02
+  },
+  "rotulos": [
+   {
+    "t": "Royaume de Grande-Bretagne",
+    "tipo": "pais",
+    "lon": -3.3,
+    "lat": 51.5,
+    "partir": true
+   },
+   {
+    "t": "Royaume de France",
+    "tipo": "pais",
+    "lon": 3,
+    "lat": 45.2,
+    "partir": true
+   },
+   {
+    "t": "Provinces-Unies",
+    "tipo": "menor",
+    "lon": 5.7,
+    "lat": 52.4,
+    "partir": true
+   },
+   {
+    "t": "Pays-Bas autrichiens",
+    "tipo": "menor",
+    "lon": 4.6,
+    "lat": 50.6,
+    "partir": true
+   },
+   {
+    "t": "Saint-Empire romain germanique",
+    "tipo": "pais",
+    "lon": 10.4,
+    "lat": 50,
+    "partir": true
+   },
+   {
+    "t": "Confédération suisse",
+    "tipo": "menor",
+    "lon": 7.2,
+    "lat": 46.62,
+    "partir": true,
+    "det": 2
+   },
+   {
+    "t": "Royaume de Sardaigne",
+    "tipo": "menor",
+    "lon": 7.2,
+    "lat": 45.75,
+    "partir": true,
+    "det": 2
+   },
+   {
+    "t": "Milan",
+    "tipo": "menor",
+    "lon": 9.25,
+    "lat": 45.45
+   },
+   {
+    "t": "République de Venise",
+    "tipo": "menor",
+    "lon": 10.75,
+    "lat": 44.98,
+    "partir": true
+   },
+   {
+    "t": "Mer du Nord",
+    "tipo": "mar",
+    "lon": 3.4,
+    "lat": 53.4
+   },
+   {
+    "t": "La Manche",
+    "tipo": "mar",
+    "lon": -1.8,
+    "lat": 50.1,
+    "partir": true
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Genève",
+    "det": 2,
+    "fechas": "1712-1728 et 1754",
+    "lon": 6.146,
+    "lat": 46.204,
+    "t": "Il naît le 28 juin 1712, fils d'un horloger ; sa mère meurt quelques jours après. Son père lui apprend à lire avec des romans et avec Plutarque, et quand il doit fuir la ville après une querelle, l'enfant est confié à un pasteur du village de Bossey. Il est apprenti graveur jusqu'au jour où, à quinze ans, il revient d'une promenade, trouve fermées les portes de la ville et décide de ne pas rentrer. En 1754, il revient et retrouve la foi calviniste et sa qualité de citoyen de Genève."
+   },
+   {
+    "lugar": "Annecy",
+    "det": 2,
+    "fechas": "1728-1730",
+    "lon": 6.129,
+    "lat": 45.899,
+    "t": "Un curé l'envoie chez Françoise-Louise de Warens, une dame convertie au catholicisme qui accueille de jeunes protestants. Elle sera sa protectrice et, des années plus tard, sa maîtresse ; il l'appelle « maman ». Il vit chez elle, entre allées et venues, jusqu'en 1730."
+   },
+   {
+    "lugar": "Turin",
+    "det": 2,
+    "fechas": "1728-1729",
+    "lon": 7.687,
+    "lat": 45.07,
+    "t": "Madame de Warens l'envoie à l'hospice des catéchumènes, où il abjure le calvinisme et devient catholique. Il sert ensuite comme laquais dans des maisons nobles. Dans les <em>Confessions</em>, il raconte qu'il vola un ruban et accusa du vol une servante innocente : un remords qui ne le quitta jamais."
+   },
+   {
+    "lugar": "Chambéry (Les Charmettes)",
+    "det": 2,
+    "fechas": "1731-1740",
+    "lon": 5.928,
+    "lat": 45.556,
+    "t": "Il revient auprès de madame de Warens, qui vit désormais à Chambéry, la capitale de la Savoie. Aux Charmettes, une maison de campagne aux portes de la ville où il vit à partir de 1735 ou 1736, il passe les années qu'il appela les plus heureuses de sa vie et se forme seul, en lisant philosophie, sciences et musique."
+   },
+   {
+    "lugar": "Paris",
+    "fechas": "1742-1743, 1744-1756 et 1770-1778",
+    "lon": 2.352,
+    "lat": 48.857,
+    "det": true,
+    "t": "Il arrive avec un nouveau système pour noter la musique, que l'Académie des sciences n'accepte pas. Il vit de la copie de partitions, rencontre Thérèse Levasseur, sa compagne jusqu'à sa mort (les cinq enfants qu'ils ont, il les laisse aux Enfants-Trouvés), et entre dans le cercle de Diderot : il rédige les articles de musique de l'<em>Encyclopédie</em>. Il devient célèbre avec le <em>Discours sur les sciences et les arts</em> (1750) et publie le <em>Discours sur l'origine de l'inégalité</em> (1755). Il revient en 1770 et passe ses dernières années à copier de la musique et à écrire les <em>Rêveries du promeneur solitaire</em>."
+   },
+   {
+    "lugar": "Venise",
+    "fechas": "1743-1744",
+    "lon": 12.338,
+    "lat": 45.434,
+    "t": "Il travaille comme secrétaire de l'ambassadeur de France, le comte de Montaigu. Il découvre la musique italienne, qu'il défendra face à la française. Après un an de disputes avec l'ambassadeur, qui ne le paie pas, il s'en va. C'est ici, selon les <em>Confessions</em>, qu'il conçoit un grand ouvrage sur les institutions politiques, d'où sortira <em>Du contrat social</em>."
+   },
+   {
+    "lugar": "Montmorency",
+    "fechas": "1756-1762",
+    "lon": 2.322,
+    "lat": 48.989,
+    "det": true,
+    "t": "Madame d'Épinay lui prête une maisonnette dans la forêt, l'Ermitage ; après avoir rompu avec elle et avec Diderot, il s'installe au village. Ce sont ses années les plus fécondes : <em>Julie ou la Nouvelle Héloïse</em> (1761), <em>Du contrat social</em> et l'<em>Émile</em> (1762). Le Parlement de Paris condamne l'<em>Émile</em> pour ses idées religieuses et ordonne son arrestation : le 9 juin 1762, il s'enfuit en Suisse."
+   },
+   {
+    "lugar": "Môtiers",
+    "det": 2,
+    "fechas": "1762-1765",
+    "lon": 6.611,
+    "lat": 46.911,
+    "t": "Genève aussi condamne ses livres, et Berne le chasse de son territoire. Il se réfugie dans ce village de la principauté de Neuchâtel, dont le souverain est le roi de Prusse, Frédéric II. Il écrit les <em>Lettres écrites de la montagne</em> (1764) contre les autorités de Genève. En septembre 1765, après un sermon contre lui, les habitants lapident sa maison de nuit."
+   },
+   {
+    "lugar": "Île Saint-Pierre",
+    "det": 2,
+    "fechas": "1765",
+    "lon": 7.181,
+    "lat": 47.083,
+    "t": "Il passe six semaines sur cette île du lac de Bienne, alors bernoise : selon la cinquième des <em>Rêveries</em>, les jours les plus heureux de sa vie, à herboriser et à se laisser aller en barque. Berne l'expulse en octobre."
+   },
+   {
+    "lugar": "Wootton",
+    "fechas": "1766-1767",
+    "lon": -1.835,
+    "lat": 52.998,
+    "t": "Hume l'amène en Angleterre en janvier 1766 et lui obtient une pension du roi. Il s'installe dans une maison de campagne du Staffordshire, Wootton Hall, et commence les <em>Confessions</em>. Persuadé que Hume et ses amis complotent contre lui, il rompt publiquement avec lui et, en mai 1767, rentre en France."
+   },
+   {
+    "lugar": "Ermenonville",
+    "fechas": "1778",
+    "lon": 2.695,
+    "lat": 49.126,
+    "det": true,
+    "t": "En mai 1778, il accepte l'invitation du marquis de Girardin dans son parc d'Ermenonville, au nord de Paris. Il y meurt le 2 juillet et on l'enterre dans l'île des Peupliers, au milieu du lac. En 1794, la Révolution transfère ses restes au Panthéon de Paris."
+   }
+  ]
+ },
  "platon": {
   "titulo": "Les lieux de Platon",
   "intro": "Platon est resté athénien toute sa vie, mais il a quitté sa cité pour apprendre et pour tenter de porter la philosophie au pouvoir. Après la mort de Socrate, il se réfugie dans la ville voisine de Mégare ; vers quarante ans, il voyage dans le sud de l'Italie et en Sicile, où il retourne deux fois, déjà âgé, dans l'espoir d'éduquer un tyran. Son monde n'était pas un pays : il était fait de centaines de cités grecques indépendantes, dispersées sur les côtes de la Méditerranée, de la Sicile à l'Asie Mineure.",

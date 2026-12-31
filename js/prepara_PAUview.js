@@ -18,9 +18,9 @@ const PAU_GRUPOS = [
     ["guia-modelos-ej1", "Corrigé"]], mas: ["comentario", "exemples corrigés de chaque auteur"] },
   { t: "Exercice 2 · Dissertation", d: "3 points : pour, contre et ton avis.", g: [
     ["guia-disertacion", "Méthode"], ["guia-modelos-dis", "Corrigé"]], mas: ["disertaciones", "un guide par auteur et les dilemmes"] },
-  { t: "Exercice 3 · Repenser l’Histoire de la philosophie", d: "3 points : exposer une question de l’Histoire de la philosophie.", g: [
+  { t: "Exercice 3 · Réexaminer l’Histoire de la philosophie", d: "3 points : exposer une question de l’Histoire de la philosophie.", g: [
     ["ejercicio3", "Ce qui est demandé"], ["guia-tema", "Méthode"], ["comparativas-temas", "Révision par thèmes"], ["guia-modelos-ej3", "Corrigé"]] },
-  { t: "Les cinq lectures", d: "Quels fragments entrent et d’où viennent les citations.", g: [
+  { t: "Les cinq lectures", d: "Quels fragments sont tombés et d’où viennent les citations.", g: [
     ["guia-fragmentos", "Fragments"], ["guia-bibliografia", "Sources"]], mas: ["lecturas", "les textes complets avec leur guide"] },
   { t: "Entraîne-toi : examens blancs", d: "Examens complets au format 2026.", g: [
     ["simulacros-intro", "Comment les utiliser"], ["simulacro1", "Examen blanc"], ["simulacro2", "Examen blanc"], ["simulacro3", "Examen blanc"], ["simulacro4", "Examen blanc"]] }

@@ -314,7 +314,7 @@ const GUIA = {
    "rows": [
     {
      "nombre": "Prépare la PAU",
-     "texto": "Un index avec 6 groupes repliables, dans l’ordre de l’examen : <strong>Connaître l’examen</strong>, <strong>Exercice 1 · Compréhension de texte</strong>, <strong>Exercice 2 · Dissertation</strong>, <strong>Exercice 3 · Repenser la HF</strong>, <strong>Les cinq lectures</strong> et <strong>Pratique : simulations</strong>. Ouvre chaque guide depuis son lien et passe de l’un à l’autre avec les boutons <strong>Précédent</strong> et <strong>Suivant</strong>. Inclut <strong>Réponses corrigées</strong> : modèles corrigés de l’Exercice 1, de la dissertation et de l’Exercice 3.",
+     "texto": "Un index avec 6 groupes repliables, dans l’ordre de l’examen : <strong>Connaître l’examen</strong>, <strong>Exercice 1 · Compréhension de texte</strong>, <strong>Exercice 2 · Dissertation</strong>, <strong>Exercice 3 · Réexaminer la HF</strong>, <strong>Les cinq lectures</strong> et <strong>Pratique : simulations</strong>. Ouvre chaque guide depuis son lien et passe de l’un à l’autre avec les boutons <strong>Précédent</strong> et <strong>Suivant</strong>. Inclut <strong>Réponses corrigées</strong> : modèles corrigés de l’Exercice 1, de la dissertation et de l’Exercice 3.",
      "view": "prepara_PAU"
     },
     {

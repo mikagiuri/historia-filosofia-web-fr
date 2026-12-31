@@ -502,7 +502,7 @@ const PISTAS = [
   "unidad": "hf-antropologia",
   "materia": "Philosophie · Platon",
   "titulo": "Comment est l'âme selon Platon, et qu'est-ce qu'être juste ?",
-  "lede": "Le point le plus souvent tombé à la PAU : les trois parties de l'âme, leurs vertus et leur reflet dans la cité. Ne demande que les indices dont tu as besoin.",
+  "lede": "Le point de Platon le plus souvent tombé à la PAU : les trois parties de l'âme, leurs vertus et leur reflet dans la cité. Ne demande que les indices dont tu as besoin.",
   "ciclos": [
    {
     "fase": "Phase 1 · Rappel",

@@ -503,7 +503,7 @@ const DILEMAS = [
   "debate": {
    "epoca": "1887",
    "texto": "« La révolte des esclaves dans la morale commence lorsque le ressentiment lui-même devient créateur et engendre des valeurs. […] Alors que toute morale noble naît d'un oui triomphant à soi-même, la morale des esclaves dit non à ce qui est extérieur. »",
-   "fuente": "Nietzsche, La Généalogie de la morale, I, 10 (texte de la PAU).",
+   "fuente": "Nietzsche, La Généalogie de la morale, I, 10.",
    "unidad": "hf-sospecha"
   },
   "preguntas": [

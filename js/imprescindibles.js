@@ -1199,7 +1199,7 @@ const IMPRESCINDIBLES = {
   ],
   "2": [
    5,
-   "L'âme chez Platon : la question qui est le plus tombée à la PAU"
+   "L'âme chez Platon : celle de ses questions qui est le plus tombée à la PAU"
   ],
   "3": [
    5,

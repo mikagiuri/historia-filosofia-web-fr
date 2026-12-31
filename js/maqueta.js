@@ -1542,7 +1542,7 @@ const MAQUETA = {
  "hf-beauvoir-9": {
   "tipo": "crono",
   "id": "C9-KRO-01",
-  "pie": "Le chronogramme montre le féminisme comme mouvement social avec des vagues et des jalons, non comme une liste d’autrices."
+  "pie": "Le chronogramme montre le féminisme comme mouvement social avec des vagues, non comme une liste d’autrices."
  },
  "hf-beauvoir-22": {
   "tipo": "esquema",

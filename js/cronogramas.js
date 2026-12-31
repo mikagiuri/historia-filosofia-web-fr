@@ -702,13 +702,6 @@ const CRONOGRAMAS = [
     "note": "Musée et Bibliothèque, fondés par les Ptolémées (v. 295 av. J.-C.) ; le quartier du Musée est détruit en 272 apr. J.-C."
    },
    {
-    "name": "Chaires d'Athènes",
-    "start": 176,
-    "end": null,
-    "grp": 2,
-    "note": "Marc Aurèle dote Athènes de quatre chaires : platonicienne, aristotélicienne, stoïcienne et épicurienne (176 apr. J.-C.)"
-   },
-   {
     "name": "École de Plotin à Rome",
     "start": 244,
     "end": 270,
@@ -721,37 +714,6 @@ const CRONOGRAMAS = [
     "end": 610,
     "grp": 2,
     "note": "Néoplatoniciens d'Alexandrie : d'Hypatie (m. 415) à Étienne d'Alexandrie, qui passe à Constantinople (v. 610)"
-   }
-  ],
-  "events": []
- },
- {
-  "id": "A9-KRO-01",
-  "code": "A9-KRO-01",
-  "title": "A9 · Parcours chronologique",
-  "type": "timeline",
-  "start": -508,
-  "end": -322,
-  "axes": [
-   {
-    "name": "La démocratie athénienne",
-    "start": -508,
-    "end": -322
-   },
-   {
-    "name": "Platon",
-    "start": -427,
-    "end": -347
-   },
-   {
-    "name": "Aristote",
-    "start": -384,
-    "end": -322
-   },
-   {
-    "name": "La crise de la polis",
-    "start": -431,
-    "end": -322
    }
   ],
   "events": []
@@ -781,9 +743,6 @@ const CRONOGRAMAS = [
    },
    {
     "name": "Pensée politique"
-   },
-   {
-    "name": "Événements"
    }
   ],
   "axes": [
@@ -921,81 +880,6 @@ const CRONOGRAMAS = [
     "end": 1342,
     "note": "Le Défenseur de la paix",
     "grp": 5
-   },
-   {
-    "name": "Christianisme, religion officielle",
-    "start": 380,
-    "note": "Édit de Thessalonique, de l'empereur Théodose Ier",
-    "grp": 6
-   },
-   {
-    "name": "Sac de Rome",
-    "start": 410,
-    "note": "Augustin répond avec La Cité de Dieu",
-    "grp": 6
-   },
-   {
-    "name": "Chute de Rome en Occident",
-    "start": 476,
-    "note": "Fin de l'Empire romain d'Occident",
-    "grp": 6
-   },
-   {
-    "name": "Règle de saint Benoît",
-    "start": 530,
-    "note": "Vers 530 : la base des monastères d'Occident",
-    "grp": 6
-   },
-   {
-    "name": "L'islam dans la Péninsule",
-    "start": 711,
-    "note": "Début d'al-Andalus",
-    "grp": 6
-   },
-   {
-    "name": "Charlemagne, empereur",
-    "start": 800,
-    "note": "Écoles, latin soigné et copie de livres dans tout son royaume",
-    "grp": 6
-   },
-   {
-    "name": "Schisme d'Orient",
-    "start": 1054,
-    "note": "Les Églises de Rome et de Constantinople se séparent",
-    "grp": 6
-   },
-   {
-    "name": "Croisades",
-    "start": 1096,
-    "end": 1291,
-    "note": "De la première croisade à la perte d'Acre",
-    "grp": 6
-   },
-   {
-    "name": "Université de Paris",
-    "start": 1215,
-    "note": "Année de ses statuts ; elle enseignait déjà avant",
-    "grp": 6
-   },
-   {
-    "name": "Condamnation de Paris",
-    "start": 1277,
-    "note": "L'évêque Tempier condamne 219 thèses",
-    "grp": 6
-   },
-   {
-    "name": "Les papes à Avignon",
-    "start": 1309,
-    "end": 1377,
-    "note": "La papauté quitte Rome",
-    "grp": 6
-   },
-   {
-    "name": "Peste noire",
-    "start": 1347,
-    "end": 1351,
-    "note": "Une part énorme de la population européenne meurt",
-    "grp": 6
    }
   ],
   "events": [],
@@ -1666,6 +1550,12 @@ const CRONOGRAMAS = [
     "grp": 0
    },
    {
+    "name": "L'Encyclopédie",
+    "start": 1751,
+    "end": 1772,
+    "grp": 0
+   },
+   {
     "name": "David Hume",
     "start": 1711,
     "end": 1776,
@@ -1741,68 +1631,6 @@ const CRONOGRAMAS = [
   ],
   "events": [],
   "groupsLabel": "Courants"
- },
- {
-  "id": "B2-KRO-01",
-  "code": "B2-KRO-01",
-  "title": "B2 · Parcours chronologique",
-  "type": "timeline",
-  "start": 354,
-  "end": 1347,
-  "axes": [
-   {
-    "name": "Augustin",
-    "start": 354,
-    "end": 430
-   },
-   {
-    "name": "La réception latine d'Aristote",
-    "start": 1120,
-    "end": 1270
-   },
-   {
-    "name": "Thomas d'Aquin",
-    "start": 1225,
-    "end": 1274
-   },
-   {
-    "name": "Ockham",
-    "start": 1287,
-    "end": 1347
-   }
-  ],
-  "events": []
- },
- {
-  "id": "B7-KRO-01",
-  "code": "B7-KRO-01",
-  "title": "B7 · Parcours chronologique",
-  "type": "timeline",
-  "start": 1650,
-  "end": 1800,
-  "axes": [
-   {
-    "name": "Les premières Lumières",
-    "start": 1650,
-    "end": 1750
-   },
-   {
-    "name": "L'Encyclopédie",
-    "start": 1751,
-    "end": 1772
-   },
-   {
-    "name": "Rousseau",
-    "start": 1712,
-    "end": 1778
-   },
-   {
-    "name": "La Révolution française",
-    "start": 1789,
-    "end": 1799
-   }
-  ],
-  "events": []
  },
  {
   "id": "C-XIX-KRO-01",
@@ -2606,14 +2434,9 @@ const CRONOGRAMAS = [
   "code": "C10-KRO-01",
   "title": "Chronogramme des défis du XXIe siècle",
   "type": "timeline",
-  "start": 1980,
+  "start": 1985,
   "end": 2026,
   "axes": [
-   {
-    "name": "La mondialisation néolibérale",
-    "start": 1980,
-    "end": 2026
-   },
    {
     "name": "La critique du capitalisme de Klein",
     "start": 1999,

@@ -2,13 +2,11 @@
 const EJE_CRONOLOGICO = {
  "subject": "hf",
  "title": "Histoire de la philosophie",
- "sub": "Périodes, événements et auteurs",
+ "sub": "Périodes et auteurs",
  "txt": {
   "filtro": "Axe général",
   "siglos": "Siècles",
-  "evento": "Événement qui l'ouvre",
   "reps": "Représentants",
-  "leyenda": "Événements qui marquent le passage d'une période à l'autre",
   "desliza": "Fais glisser pour voir tout l'axe →"
  },
  "ticks": [
@@ -294,43 +292,6 @@ const EJE_CRONOLOGICO = {
      ]
     }
    ]
-  }
- ],
- "events": [
-  {
-   "name": "Le passage du mythe au logos",
-   "date": "VIe s. av. J.-C.",
-   "year": -600,
-   "fila": 0,
-   "lado": 1
-  },
-  {
-   "name": "Chute de Rome",
-   "date": "476",
-   "year": 476,
-   "fila": 0,
-   "lado": 0
-  },
-  {
-   "name": "Colomb en Amérique",
-   "date": "1492",
-   "year": 1492,
-   "fila": 0,
-   "lado": -1
-  },
-  {
-   "name": "Révolution scientifique",
-   "date": "XVIe – XVIIe s.",
-   "year": 1600,
-   "fila": 1,
-   "lado": -1
-  },
-  {
-   "name": "Crise de la raison des Lumières",
-   "date": "v. 1800",
-   "year": 1800,
-   "fila": 0,
-   "lado": 1
   }
  ]
 };

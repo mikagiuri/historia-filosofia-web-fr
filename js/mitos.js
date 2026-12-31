@@ -171,7 +171,7 @@ const MITOS = [
   "nom": "Θησεύς, roi d'Athènes",
   "rel": "Thésée revient à Athènes après avoir tué le Minotaure en Crète, sur un bateau à trente rames. Pour l'honorer, les Athéniens conservent ce bateau pendant des siècles. Quand une planche pourrit, ils l'enlèvent et en mettent une neuve. Avec le temps, il ne reste plus une seule planche du bateau d'origine. Est-ce encore le bateau de Thésée ?",
   "o": "Plutarque, Vie de Thésée 23, 1, qui rapporte que les philosophes en discutaient comme d'un exemple de ce qui croît et change. Thomas Hobbes, dans le De corpore (II, 11, 7), y a ajouté une complication : et si quelqu'un gardait les vieilles planches et construisait avec elles un autre bateau ?",
-  "sen": "C'est la question de l'identité à travers le changement : ce qui fait qu'une chose reste la même quand toutes ses parties changent. Est-ce la matière, la forme, l'histoire, le nom ? Cela vaut aussi pour les personnes : presque toutes les cellules de notre corps se renouvellent au fil des années, et nous continuons à dire « je ».",
+  "sen": "C'est la question de l'identité à travers le changement : ce qui fait qu'une chose reste la même quand toutes ses parties changent. Est-ce la matière, la forme, l'histoire, le nom ? Cela vaut aussi pour les personnes : beaucoup de cellules de notre corps se renouvellent au fil des années, et nous continuons à dire « je ».",
   "uso": "En métaphysique (identité, changement et permanence), avec Héraclite et Aristote, et dans le thème du moi et de l'identité personnelle.",
   "p": "Es-tu la même personne qu'à cinq ans ? Si tu réponds oui, qu'est-ce qui s'est maintenu ?",
   "amb": "realidad",

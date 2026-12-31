@@ -2243,7 +2243,7 @@ const CRONOGRAMAS = [
   "porGrupo": true,
   "groups": [
    {
-    "name": "Féminisme des Lumières",
+    "name": "Première vague : le féminisme des Lumières",
     "color": "#2f6fd6"
    },
    {
@@ -2280,13 +2280,13 @@ const CRONOGRAMAS = [
     "name": "John Stuart Mill",
     "start": 1806,
     "end": 1873,
-    "grp": 0
+    "grp": 1
    },
    {
     "name": "Harriet Taylor Mill",
     "start": 1807,
     "end": 1858,
-    "grp": 0
+    "grp": 1
    },
    {
     "name": "Elizabeth Cady Stanton",

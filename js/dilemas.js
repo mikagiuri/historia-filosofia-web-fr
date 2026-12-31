@@ -265,16 +265,22 @@ const DILEMAS = [
   "emoji": "📜",
   "etiqueta": "Vérité et autorité",
   "titulo": "La double vérité",
-  "situacion": "Tu es professeur à l'université de Paris en 1270. Tu enseignes Aristote, qui démontre avec de bons arguments que le monde est éternel. Ta foi enseigne qu'il a été créé. Un collègue propose la solution attribuée à Averroès : comme philosophe, tu enseignes ce que la raison démontre ; comme croyant, tu crois ce que la foi révèle, et les deux vérités ne se mélangent pas. L'évêque est sur le point d'interdire cette solution.",
+  "situacion": "Tu es professeur à l'université de Paris en 1270. Tu enseignes Aristote, qui démontre avec de bons arguments que le monde est éternel. Ta foi enseigne qu'il a été créé. Un collègue propose cette solution : comme philosophe, tu enseignes ce que la raison démontre ; comme croyant, tu crois ce que la foi révèle, et les deux vérités ne se mélangent pas. L'évêque est sur le point d'interdire cette solution.",
   "a": "Accepter la double vérité : la raison a son domaine et la foi le sien ; obliger l'une à se soumettre à l'autre, c'est détruire les deux.",
-  "b": "La rejeter : la vérité est unique ; si la raison et la foi se contredisent, l'une des deux se trompe, et il faut chercher où.",
+  "b": "La rejeter : la vérité est unique ; si la raison et la foi semblent se contredire, il y a une erreur quelque part, et il faut chercher où.",
   "pregunta": "Peut-il y avoir deux vérités incompatibles et toutes deux valables ? Est-il honnête de croire une chose comme scientifique et une autre comme personne ?",
   "enjuego": "L'unité de la vérité, la liberté de la recherche face à l'autorité, et la naissance de la séparation entre savoir et croire.",
   "escuelas": [
    {
-    "quien": "Averroès et les averroïstes latins (Siger de Brabant)",
+    "quien": "Les averroïstes latins (Siger de Brabant), selon leurs accusateurs",
     "elige": "A",
-    "porque": "La philosophie est le savoir démonstratif ; la religion, le même contenu en images pour le peuple. Chacune s'adresse à son public ; le conflit est apparent."
+    "porque": "Comme philosophes, ils exposent ce que conclut la raison ; comme croyants, ils croient ce qu'enseigne la foi. L'évêque leur reprocha d'admettre deux vérités contraires, mais rien n'indique qu'ils l'aient défendu ainsi."
+   },
+   {
+    "quien": "Averroès",
+    "elige": "B",
+    "porque": "La vérité ne contredit pas la vérité. Si une démonstration heurte la lettre d'un texte sacré, il faut interpréter le texte. Il y a une seule vérité et plusieurs chemins vers elle.",
+    "biografia": "averroes"
    },
    {
     "quien": "Thomas d'Aquin",
@@ -289,8 +295,8 @@ const DILEMAS = [
    },
    {
     "quien": "Galilée, des siècles plus tard",
-    "elige": "A",
-    "porque": "« L'Écriture enseigne comment on va au ciel, non comment va le ciel » : deux livres, celui de la révélation et celui de la nature, avec deux langages. La double vérité devient la charte de liberté de la science."
+    "elige": "B",
+    "porque": "« L'Écriture enseigne comment on va au ciel, non comment va le ciel » : il y a deux livres, celui de la révélation et celui de la nature, avec deux langages. Mais tous deux disent vrai et ne peuvent se contredire. S'ils semblent se heurter, il faut mieux interpréter l'Écriture."
    }
   ],
   "debate": {
@@ -524,14 +530,14 @@ const DILEMAS = [
   "titulo": "Il ne faisait qu'obéir aux ordres",
   "situacion": "Jérusalem, 1961. Adolf Eichmann, le fonctionnaire qui a organisé les trains vers les camps d'extermination, se défend : il ne haïssait personne, il n'a tué personne de ses mains, il a respecté les lois de son État et les ordres de ses supérieurs ; désobéir aurait été, dans son monde, l'immoral. Hannah Arendt, qui assiste au procès, écrit que ce n'était pas un monstre mais un homme qui avait cessé de penser. Tu fais partie du jury.",
   "a": "Coupable sans circonstances atténuantes : obéir n'excuse pas ; chacun est responsable de ce qu'il fait, et « exécuter des ordres » est l'excuse de tous les bourreaux.",
-  "b": "Coupable, mais le verdict ne suffit pas : si un être humain normal a pu faire cela simplement parce qu'il ne pensait pas, le problème n'est pas lui mais un système qui fabrique des obéissants ; ne juger que lui est trop commode.",
+  "b": "Coupable, mais le verdict ne suffit pas : si un être humain normal a pu faire cela simplement parce qu'il ne pensait pas, il faut aussi se demander quel système fabrique des gens obéissants ; ne juger que lui est trop commode.",
   "pregunta": "Une personne peut-elle être responsable du mal qu'elle commet en obéissant ? Le mal est-il un choix ou une absence de pensée ?",
   "enjuego": "La banalité du mal, la responsabilité individuelle au sein d'un système, et la relation entre penser et bien agir.",
   "escuelas": [
    {
     "quien": "Hannah Arendt",
     "elige": "B",
-    "porque": "Eichmann était coupable et devait mourir ; mais ce qui était terrible, c'était sa normalité : l'incapacité de penser du point de vue d'un autre. Le mal radical n'exige pas de méchanceté, seulement de cesser de juger. Et cela peut arriver à n'importe qui.",
+    "porque": "Eichmann était coupable et devait mourir ; mais ce qui était terrible, c'était sa normalité : l'incapacité de penser du point de vue d'un autre. Un mal immense n'exige pas de méchanceté : il suffit de cesser de penser. Et cela peut arriver à n'importe qui.",
     "biografia": "arendt"
    },
    {

@@ -279,7 +279,7 @@ const PALABRA = {
   "materia": "Philosophie",
   "texto": [
    "Dans l'Athènes démocratique, celui qui savait parler commandait : à l'assemblée, on votait les lois et la guerre, et devant les tribunaux, chacun se défendait seul. Les <strong>sophistes</strong> vendaient ce savoir : Gorgias se vantait de pouvoir convaincre de n'importe quoi.",
-   "Platon s'est méfié de ce pouvoir. Dans le <em>Gorgias</em>, il compare la rhétorique à la cosmétique : elle donne l'apparence de la santé sans la donner. Aristote, son disciple, ne le nie pas, mais il va plus loin : si l'on peut convaincre par des ruses, on peut aussi convaincre par des raisons, et cela <strong>s'enseigne</strong>. C'est pourquoi il écrit une <em>Rhétorique</em> et une <em>Poétique</em> : deux <em>tékhnai</em>, deux arts qui ont des règles."
+   "Platon s'est méfié de ce pouvoir. Dans le <em>Gorgias</em>, il compare la rhétorique à la cuisine : elle fait plaisir, mais elle ne donne pas la santé. Aristote, son disciple, ne le nie pas, mais il va plus loin : si l'on peut convaincre par des ruses, on peut aussi convaincre par des raisons, et cela <strong>s'enseigne</strong>. C'est pourquoi il écrit une <em>Rhétorique</em> et une <em>Poétique</em> : deux <em>tékhnai</em>, deux arts qui ont des règles."
   ],
   "cuidado": "Attention : pour les Grecs, la <em>tékhne</em> n'est pas la « technique » au sens des machines. C'est tout savoir-faire capable d'expliquer pourquoi il fonctionne : la médecine, la navigation, la menuiserie… et aussi parler et écrire.",
   "lineaTit": "Des sophistes à l'école",

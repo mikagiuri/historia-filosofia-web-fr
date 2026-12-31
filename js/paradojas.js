@@ -173,7 +173,7 @@ const PARADOJAS = [
   "enunciado": "Les Athéniens conservaient le navire de Thésée et remplaçaient les planches pourries par des neuves, jusqu'à ce qu'il n'en reste plus une seule d'origine. Est-ce toujours le navire de Thésée ? Et si quelqu'un avait gardé les vieilles planches et les assemblait de nouveau, lequel des deux serait le navire de Thésée ?",
   "problema": "Si l'identité dépend de la matière, le navire reconstruit avec les vieilles planches est celui de Thésée. Si elle dépend de la continuité (il n'a jamais cessé de naviguer ni d'être entretenu), c'est le navire réparé. Ils ne peuvent pas l'être tous les deux, car ce sont deux navires.",
   "salidas": "<ul><li>L'identité dépend de la <strong>forme et de la fonction</strong>, non de la matière (une idée proche d'Aristote).</li><li>L'identité dépend de la <strong>continuité</strong> dans le temps.</li><li>« Être le même » est en partie une <strong>convention</strong> : cela dépend de la raison pour laquelle nous posons la question (un musée, un registre de navires, un procès).</li></ul>",
-  "pensar": "Les cellules de ton corps se renouvellent presque toutes en quelques années. Qu'est-ce qui fait que tu restes toi ?"
+  "pensar": "Beaucoup de cellules de ton corps se renouvellent en quelques années, mais presque tous tes neurones durent toute la vie. Qu'est-ce qui fait que tu restes toi ?"
  },
  {
   "id": "sivispacem",

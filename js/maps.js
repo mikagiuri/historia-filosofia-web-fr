@@ -154,6 +154,6 @@ const MAPS = {
   "subject": "hf",
   "tema": "Histoire de la philosophie · Féminisme",
   "title": "Simone de Beauvoir et le féminisme",
-  "md": "# Beauvoir et le féminisme\n## « On ne naît pas femme, on le devient »\n- Il n'existe pas d'**essence** féminine fixe\n- Le genre est une **construction culturelle**\n## L'altérité — *Le Deuxième Sexe*\n- L'homme se définit comme **sujet** absolu\n- La femme, comme **« l'Autre »**, le secondaire\n- Dialectique du **maître et de l'esclave** appliquée au genre\n## Émancipation\n- **Éducation** dans l'égalité\n- **Autonomie économique** par le travail\n- Droits sur son propre corps\n## Vagues du féminisme\n- **Des Lumières** — Wollstonecraft, De Gouges\n- **Suffragiste**\n- **Contemporain** — Beauvoir, Butler, Amorós"
+  "md": "# Beauvoir et le féminisme\n## « On ne naît pas femme, on le devient »\n- Il n'existe pas d'**essence** féminine fixe\n- Le genre est une **construction culturelle**\n## L'altérité — *Le Deuxième Sexe*\n- L'homme se définit comme **sujet** absolu\n- La femme, comme **« l'Autre »**, le secondaire\n- Dialectique du **maître et de l'esclave** appliquée au genre\n## Émancipation\n- **Éducation** dans l'égalité\n- **Autonomie économique** par le travail\n- Droits sur son propre corps\n## Vagues du féminisme\n- **Première vague** — des Lumières (Wollstonecraft, De Gouges) au suffragisme\n- **Deuxième vague** — Friedan et Millett, à partir de Beauvoir ; en Espagne, Amorós\n- **Troisième vague** — Butler"
  }
 };

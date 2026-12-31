@@ -374,8 +374,8 @@ const DECKS = {
    ],
    [
     "💡",
-    "« La raison et la foi conduisent toutes deux à la vérité ; il ne peut y avoir d'opposition entre le vrai révélé et le vrai démontré. »",
-    "Averroès — La vérité ne contredit pas la vérité (Tahafut al-Tahafut I)"
+    "« La vérité ne contredit pas la vérité, mais s'accorde avec elle et témoigne en sa faveur. »",
+    "Averroès — Une seule vérité (Discours décisif, 12)"
    ],
    [
     "💡",
@@ -5398,7 +5398,7 @@ const QUIZZES = {
     "fb": "L'éthique du care révèle que, derrière l'image abstraite de l'autonomie, la vie repose sur l'interdépendance et sur un travail de soin invisibilisé (section « L'éthique du care et l'interdépendance »)."
    },
    {
-    "q": "Que revendiquait la première vague féministe (le suffragisme) ?",
+    "q": "Que revendiquait le suffragisme, au sein de la première vague féministe ?",
     "o": [
      "Que le genre est une construction sociale et culturelle, et non une simple donnée biologique.",
      "Le droit de vote des femmes et l'égalité juridique.",
@@ -5406,7 +5406,7 @@ const QUIZZES = {
      "Que la liberté n'est pas abstraite, mais conditionnée par des conditions matérielles et sociales."
     ],
     "a": 1,
-    "fb": "La première vague, le suffragisme, a centré ses revendications sur le droit de vote et l'égalité juridique des femmes (concept « Les vagues »)."
+    "fb": "La première vague naît avec les Lumières et va jusqu'au suffragisme, qui a centré ses revendications sur le droit de vote et l'égalité juridique des femmes (concept « Les vagues »)."
    },
    {
     "q": "Que signifie, pour Butler, que le genre est performatif ?",
@@ -6693,7 +6693,7 @@ const QUIZZES = {
      "la raison est inutile."
     ],
     "a": 1,
-    "fb": "Elle sépare les domaines : vérité de foi et vérité de raison chacune de son côté."
+    "fb": "Elle sépare les domaines : vérité de foi et vérité de raison, chacune de son côté. Rien n'indique que quelqu'un l'ait défendue ainsi, et Averroès, à qui on l'a attribuée, soutenait le contraire."
    },
    {
     "q": "Pour saint Augustin, « croire pour comprendre » signifie que…",
@@ -11396,7 +11396,7 @@ const QUIZZES = {
     "o": [
      "Avec la synthèse de la foi et de la raison de Thomas d'Aquin.",
      "Avec le « crois pour comprendre » d'Augustin.",
-     "Avec la « double vérité » attribuée à Averroès.",
+     "Avec la « double vérité » reprochée aux averroïstes.",
      "Avec le « je crois parce que c'est absurde » de Tertullien."
     ],
     "a": 3,
@@ -11461,7 +11461,7 @@ const QUIZZES = {
     "q": "Une scientifique a deux théories qui expliquent aussi bien un phénomène et choisit celle qui suppose le moins d'entités. Quel principe applique-t-elle ?",
     "o": [
      "La théorie augustinienne de l'illumination.",
-     "La double vérité averroïste.",
+     "La « double vérité » reprochée aux averroïstes.",
      "Le rasoir d'Ockham.",
      "La voie thomiste de la contingence."
     ],
@@ -11529,7 +11529,7 @@ const QUIZZES = {
      "Celle de Tertullien : la foi n'a pas besoin de la raison.",
      "Celle de Thomas : la raison prépare et défend la foi.",
      "Celle d'Ockham : la raison n'atteint pas la foi.",
-     "Celle d'Averroès : chaque domaine a sa vérité."
+     "Celle qu'on reprocha aux averroïstes : chaque domaine a sa vérité."
     ],
     "a": 1,
     "fb": "Thomas soutient que foi et raison collaborent : la raison prépare le chemin à la foi et la défend contre ses critiques."
@@ -11540,10 +11540,10 @@ const QUIZZES = {
      "Le « crois pour comprendre » d'Augustin.",
      "La collaboration thomiste entre foi et raison.",
      "Le « je crois parce que c'est absurde » de Tertullien.",
-     "La « double vérité » attribuée à Averroès."
+     "La « double vérité » reprochée aux averroïstes."
     ],
     "a": 3,
-    "fb": "La « double vérité » attribuée à Averroès par ses disciples latins admet une vérité pour la foi et une autre pour la raison, même si elles ne coïncident pas."
+    "fb": "La « double vérité » admet une vérité pour la foi et une autre pour la raison, même si elles ne coïncident pas. On l'a reprochée aux averroïstes ; Averroès lui-même soutenait que la vérité ne contredit pas la vérité."
    },
    {
     "q": "Pourquoi la création chrétienne suppose-t-elle un Dieu personnel et non un principe impersonnel ?",
@@ -11592,7 +11592,7 @@ const QUIZZES = {
    {
     "q": "Dans l'enseignement médiéval, que sont le trivium et le quadrivium ?",
     "o": [
-     "Les cinq voies de Thomas et les deux vérités d'Averroès.",
+     "Les cinq voies de Thomas et les commentaires d'Averroès.",
      "Les étapes que parcourt l'âme dans son ascension vers Dieu.",
      "Les sept arts libéraux, de la grammaire à l'astronomie.",
      "Les degrés de perfection des créatures, selon Thomas."
@@ -11645,7 +11645,7 @@ const QUIZZES = {
     "fb": "C'est la thèse de Plotin ; Augustin la corrige en affirmant que la matière, créée par Dieu, est bonne."
    },
    {
-    "q": "Qu'est-ce qui distingue la position de Thomas d'Aquin de la « double vérité » attribuée à Averroès ?",
+    "q": "Qu'est-ce qui distingue la position de Thomas d'Aquin de la « double vérité » reprochée aux averroïstes ?",
     "o": [
      "Pour Thomas, il n'y a pas deux vérités : foi et raison collaborent.",
      "Thomas admet deux vérités opposées, une par domaine.",
@@ -11653,12 +11653,12 @@ const QUIZZES = {
      "Thomas soutient que la raison n'atteint rien de Dieu."
     ],
     "a": 0,
-    "fb": "La « double vérité » attribuée à Averroès admet une vérité pour la foi et une autre pour la raison ; Thomas soutient que les deux collaborent et que la raison prépare et défend la foi."
+    "fb": "La « double vérité » admet une vérité pour la foi et une autre pour la raison ; Thomas soutient que les deux collaborent et que la raison prépare et défend la foi. Averroès aussi, à qui on a attribué cette thèse, défendait une seule vérité."
    },
    {
     "q": "Une catéchiste explique qu'il faut d'abord accepter la foi et qu'ensuite la raison aide à comprendre ce que l'on croit. Quelle position suit-elle ?",
     "o": [
-     "La « double vérité » attribuée à Averroès.",
+     "La « double vérité » reprochée aux averroïstes.",
      "La séparation d'Ockham.",
      "Le « je crois parce que c'est absurde » de Tertullien.",
      "Le « crois pour comprendre » d'Augustin."
@@ -13719,7 +13719,7 @@ const QUIZZES = {
      "Elles proposent une éducation différente pour chaque sexe selon sa fonction."
     ],
     "a": 2,
-    "fb": "Toutes deux incarnent la première vague féministe : elles prennent au sérieux l'universalité des Lumières et exigent qu'elle inclue aussi les femmes."
+    "fb": "Avec elles commence la première vague féministe : elles prennent au sérieux l'universalité des Lumières et exigent qu'elle inclue aussi les femmes."
    },
    {
     "q": "Quelle relation la Déclaration des droits de la femme (1791) entretient-elle avec la Déclaration de 1789 ?",
@@ -21302,7 +21302,7 @@ const QUIZZES = {
     "fb": "Pour Arendt, la terreur n'est pas seulement un instrument pour maintenir le pouvoir : c'est le mécanisme pour obtenir le contrôle total, en semant la peur et l'isolement."
    },
    {
-    "q": "Lors du procès d'Eichmann, Arendt a observé que ce n'était pas un monstre sadique, mais un bureaucrate qui se contentait d'exécuter des ordres. Quelle conclusion en a-t-elle tirée ?",
+    "q": "Lors du procès d'Eichmann, Arendt a observé que ce n'était pas un monstre sadique, mais un bureaucrate qui ne s'arrêtait pas pour réfléchir à ce qu'il faisait. Quelle conclusion en a-t-elle tirée ?",
     "o": [
      "Que le mal naît toujours d'une intention délibérément mauvaise",
      "Que seuls les fanatiques idéologiques commettent des atrocités",

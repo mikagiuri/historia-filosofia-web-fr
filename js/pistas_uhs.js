@@ -3848,7 +3848,7 @@ const PISTAS = [
        "<strong>La promesse</strong> → les Lumières proclament des droits naturels, égaux pour tous, face aux privilèges de l'Ancien Régime.",
        "<strong>La faille</strong> → en pratique, le « citoyen » est un homme : les femmes sont exclues du vote, des fonctions publiques et de l'égalité devant la loi.",
        "<strong>La réponse de De Gouges</strong> → réécrire la Déclaration pour y inclure la femme et en appeler à la raison même des Lumières. Elle y joint en outre d'autres causes : la pauvreté et l'opposition à l'esclavage.",
-       "<strong>Première vague</strong> → c'est ainsi qu'on appelle ce premier féminisme des XVIIIe et XIXe siècles, centré sur l'égalité des droits civils, politiques et éducatifs."
+       "<strong>Première vague</strong> → c'est ainsi qu'on appelle le féminisme qui va des Lumières au suffragisme (du XVIIIe au XXe siècle), centré sur l'égalité des droits civils, politiques et éducatifs."
       ],
       "comprobacion": {
        "boton": "Vérifier ma compréhension",

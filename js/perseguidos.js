@@ -233,7 +233,7 @@ const PERSEGUIDOS = [
   "relato": "Averroès passa des années au service des califes almohades : il fut cadi de Séville et de Cordoue et, à partir de 1182, médecin de la cour. En 1195, son sort changea. Un tribunal réuni à Cordoue le jugea pour plusieurs chefs d'accusation, condamna ses enseignements, fit brûler ses livres et l'exila dans la ville voisine de Lucena. Au bout d'un certain temps, le calife lui pardonna et l'appela à sa cour de Marrakech, où il mourut en décembre 1198.",
   "cita": {
    "t": "La vérité ne contredit pas la vérité, mais s'accorde avec elle et témoigne en sa faveur.",
-   "ref": "Averroès, Traité décisif (Fasl al-maqal), vers 1180"
+   "ref": "Averroès, Discours décisif (Fasl al-maqal), vers 1180"
   },
   "despues": "Beaucoup de ses œuvres se perdirent en arabe, mais elles arrivèrent en Europe traduites en hébreu et en latin. Dans les universités chrétiennes, on l'appela « le Commentateur », et ses lecteurs latins, les averroïstes, provoquèrent de grands débats à Paris au XIIIe siècle.",
   "trampa": "Les historiens ne s'accordent pas sur les raisons de sa disgrâce. Les chroniqueurs anciens parlent d'offenses au calife, comme le fait de l'appeler « roi des Berbères » dans un livre sur les animaux. Beaucoup de spécialistes actuels y voient surtout des raisons politiques : al-Mansûr, en guerre contre les royaumes chrétiens, avait besoin du soutien des juristes les plus traditionnels, qui se méfiaient d'Averroès. De plus, le châtiment fut de courte durée. C'est pourquoi il est douteux de présenter l'affaire comme « l'islam contre la philosophie » : Averroès défendait la philosophie avec des arguments tirés de la loi islamique elle-même.",
@@ -272,7 +272,7 @@ const PERSEGUIDOS = [
    },
    {
     "a": "v. 1180",
-    "t": "Il écrit le Traité décisif, sur la relation entre la philosophie et la loi religieuse."
+    "t": "Il écrit le Discours décisif, sur la relation entre la philosophie et la loi religieuse."
    },
    {
     "a": "1182",

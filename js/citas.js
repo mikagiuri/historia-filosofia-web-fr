@@ -195,9 +195,9 @@ const CITAS = [
   "uso": "Pour expliquer la méthode socratique et la philosophie comme mode de vie, ou dans une dissertation sur l'utilité de penser."
  },
  {
-  "c": "La vérité ne s'oppose pas à la vérité, mais s'accorde avec elle et lui rend témoignage.",
+  "c": "La vérité ne contredit pas la vérité, mais s'accorde avec elle et témoigne en sa faveur.",
   "a": "Averroès",
-  "o": "Traité décisif (v. 1179)",
+  "o": "Discours décisif (v. 1179)",
   "e": "médiévale",
   "id": "averroes",
   "img": "media/retratos/museo/averroes.jpg",

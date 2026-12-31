@@ -149,7 +149,7 @@ const EA_EJES = {
     "c": [
      "Tertullien, Augustin d'Hippone, Avicenne, Averroès, Thomas d'Aquin et Guillaume d'Ockham.",
      "Augustin : Dieu est la Vérité même, trouvée à l'intérieur ; Avicenne et Thomas : Dieu, être nécessaire en qui coïncident essence et existence ; cinq voies a posteriori.",
-     "De « je crois parce que c'est absurde » (Tertullien) et « crois pour comprendre » (Augustin) à la collaboration de Thomas et à la séparation d'Ockham ; Averroès : « double vérité », selon la lecture de ses disciples latins.",
+     "De « je crois parce que c'est absurde » (Tertullien) et « crois pour comprendre » (Augustin) à la collaboration de Thomas et à la séparation d'Ockham ; Averroès : la vérité ne contredit pas la vérité.",
      "Augustin : le mal est privation de bien et naît d'une volonté désordonnée ; Thomas : l'âme est la forme du corps (hylémorphisme) ; Avicenne : l'homme volant.",
      "Augustin : deux cités, aucun empire ne remplace le sens ultime de l'être humain ; Thomas : loi naturelle que la raison découvre ; Ockham : limites du pouvoir du pape.",
      "Les cinq voies partent de l'expérience : mouvement, causes, contingence, degrés et ordre ; rasoir d'Ockham ; Avicenne, « prince des médecins », et son Canon.",

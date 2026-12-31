@@ -2836,8 +2836,8 @@ const ESQUEMAS = {
     {
      "rel": "première vague",
      "t": "L'égalité des droits",
-     "a": "Les suffragettes",
-     "d": "XIXe et XXe siècles : vote, éducation et droits légaux pour les femmes.",
+     "a": "Gouges, Wollstonecraft et les suffragistes",
+     "d": "Des Lumières au XXe siècle : éducation, droits légaux et vote pour les femmes.",
      "c": [
       {
        "rel": "limite",

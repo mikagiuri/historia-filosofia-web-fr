@@ -1909,7 +1909,7 @@ const INFOGRAFIAS = {
     "type": "quote",
     "label": "Le siècle des totalitarismes",
     "big": "La banalité du mal",
-    "text": "En observant le procès d'Eichmann, Arendt voit que le mal extrême ne vient pas toujours de monstres, mais de celui qui <b>cesse de penser</b> et ne fait qu'« exécuter des ordres » : le mal comme <b>absence de réflexion</b>."
+    "text": "En observant le procès d'Eichmann, Arendt voit que le mal extrême ne vient pas toujours de monstres, mais de celui qui <b>cesse de penser</b> à ce qu'il fait : le mal comme <b>absence de réflexion</b>."
    },
    {
     "type": "split",

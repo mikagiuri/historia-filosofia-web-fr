@@ -408,7 +408,7 @@ const DICCIONARIO = [
   "bloque": "C",
   "unidad": "C5B",
   "tema": "Hannah Arendt",
-  "def": "Le mal ne naît pas toujours d'une intention malveillante ; il est parfois la conséquence du renoncement à penser. Eichmann en est l'exemple classique : amoureux de la bureaucratie, obéissance aveugle.",
+  "def": "Le mal ne naît pas toujours d'une intention malveillante ; il est parfois la conséquence du renoncement à penser. Eichmann en est l'exemple classique : un bureaucrate zélé qui ne s'arrêtait pas pour penser à ce qu'il faisait.",
   "biografia": [
    "arendt"
   ]
@@ -2982,7 +2982,7 @@ const DICCIONARIO = [
   "bloque": "C",
   "unidad": "C9",
   "tema": "Le féminisme",
-  "def": "La façon de nommer les grandes phases historiques du féminisme moderne : du suffragisme aux pluralités actuelles."
+  "def": "La façon de nommer les grandes phases historiques du féminisme moderne : des Lumières et du suffragisme (première vague) aux pluralités actuelles."
  },
  {
   "subject": "hf",

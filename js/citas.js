@@ -1326,7 +1326,9 @@ const CITAS = [
   "o": "De la république (54-51 av. J.-C.), livre VI, 26 (« Songe de Scipion »), trad. personnelle",
   "e": "antique",
   "sen": "Dans le Songe de Scipion, Cicéron soutient que le vrai moi est l'esprit ou l'âme, et non le corps mortel que l'on voit : le corps meurt, mais l'âme est ce que nous sommes vraiment.",
-  "uso": "Pour expliquer l'héritage platonicien à Rome et la relation entre l'âme et le corps, ou dans une dissertation sur l'identité personnelle."
+  "uso": "Pour expliquer l'héritage platonicien à Rome et la relation entre l'âme et le corps, ou dans une dissertation sur l'identité personnelle.",
+  "id": "ciceron",
+  "img": "media/retratos/biografias/ciceron.jpg"
  },
  {
   "c": "Ne va pas au-dehors ; reviens en toi-même : c'est dans l'homme intérieur qu'habite la vérité. Et si tu découvres que ta nature est changeante, va aussi au-delà de toi-même.",
@@ -1565,7 +1567,8 @@ const CITAS = [
   "e": "contemporaine",
   "img": "media/retratos/museo2/weil.jpg",
   "sen": "Pour Simone Weil, aider celui qui souffre commence par quelque chose de simple et de difficile : lui prêter vraiment attention, s'intéresser à son malheur concret au lieu de le voir comme un cas parmi d'autres.",
-  "uso": "Pour présenter l'éthique de l'attention de Simone Weil, ou dans une dissertation sur la compassion, le soin et l'amour du prochain."
+  "uso": "Pour présenter l'éthique de l'attention de Simone Weil, ou dans une dissertation sur la compassion, le soin et l'amour du prochain.",
+  "id": "weil"
  },
  {
   "c": "Si tous les hommes naissent libres, pourquoi toutes les femmes naissent-elles esclaves ?, comme elles le font sans doute si être soumises à la volonté inconstante, incertaine, inconnue et arbitraire des hommes est la condition parfaite de l'esclavage.",
@@ -1673,7 +1676,8 @@ const CITAS = [
   "id": "morelly",
   "sen": "Morelly propose une société sans propriété privée : chacun n'aurait droit qu'à ce qu'il utilise sur le moment, et le reste serait commun. Il y voit la loi naturelle que la société a corrompue.",
   "uso": "Pour présenter le communisme utopique du XVIIIe siècle et la critique de la propriété, comme antécédent du socialisme.",
-  "trampa": "Le Code de la nature a longtemps été attribué à Diderot, mais on sait aujourd'hui que son auteur est Morelly."
+  "trampa": "Le Code de la nature a longtemps été attribué à Diderot, mais on sait aujourd'hui que son auteur est Morelly.",
+  "img": "media/retratos/biografias/morelly.jpg"
  },
  {
   "c": "La Révolution française n'est que l'avant-courrière d'une autre révolution bien plus grande, bien plus solennelle, et qui sera la dernière.",

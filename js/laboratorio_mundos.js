@@ -107,6 +107,7 @@ const LABMP = {
   "notaSinA": "Dans un monde fini, il y a toujours un premier instant, une première cause et une dernière partie. C’est pourquoi le monde sans commencement, la régression sans fin et la division sans fin ne tiennent pas dans la table : Isabelle les construit avec les entiers relatifs et les entiers naturels (modelo_antitesis1, modelo_antitesis2, modelo_antitesis3).",
   "choqueIsa": "Isabelle démontre que ces prémisses entrent en conflit dans n’importe quel monde, y compris infini ({t}).",
   "mundoCosmos": "De l'être au cosmos",
+  "mundoTract": "L'espace logique",
   "ledeCosmos": "Parménide raisonne à partir de très peu de prémisses : ce qui est, est, et le non-être n'est pas. Il en tire que l'être ne naît pas, ne change pas et est un. Ici, la preuve est découpée en ses prémisses, et l'on voit laquelle fait tout le travail. Viennent ensuite ses héritiers, qui lâchent chacun une prémisse différente : les atomistes admettent le vide ; Mélissos, sans rien lâcher, fait un pas qui ne vaut pas ; et Platon, dans le Timée, scinde le problème en deux plans, ce qui est toujours et ce qui devient, et pose un artisan, le Démiurge.",
   "notaDefsCosmos": "Ici, il y a des choses et des instants. « Est » se lit comme « il y a » : <code>ExisteEn(x, t)</code>, x est à l'instant t. <code>Claro(x, t)</code> tient lieu de n'importe quelle qualité susceptible de changer, comme la couleur éclatante du fragment B8. Les relations du <em>Timée</em> ne parlent pas du temps, sauf celle de commencer.",
   "defsCosmos": "Définitions",
@@ -166,6 +167,7 @@ const LABMP = {
   "gQVias": "Que prouvent vraiment les cinq voies de Thomas ?",
   "gQAnt": "Le monde a-t-il un commencement ? Y a-t-il de la liberté ?",
   "gQCosmos": "Quelque chose peut-il changer ? Qui a fait le cosmos ?",
+  "gQTract": "Le monde, est-ce les choses ou les faits ?",
   "gSobre": "À propos de cette théorie : de quoi elle parle et ses définitions",
   "gReto": "Défi {k} sur {n}",
   "gAnterior": "Défi précédent",
@@ -2005,8 +2007,8 @@ const LABMP = {
     "d": "La dichotomie de Zénon : 1/2 + 1/4 + 1/8 + … = 1. Dans Isabelle, on écrit « (λn. (1/2) ^ Suc n) sums 1 » (« Suc n » est n + 1) et on la prouve avec deux théorèmes de sa bibliothèque sur les séries : une infinité de moitiés s'additionnent en une distance finie."
    }
   ],
-  "pdf": "Télécharger le cahier d'Isabelle (PDF, 79 pages)",
-  "tTeorias": "Les 15 théories, avec leurs 298 résultats",
+  "pdf": "Télécharger le cahier d'Isabelle (PDF, 83 pages)",
+  "tTeorias": "Les 16 théories, avec leurs 312 résultats",
   "nota": "Les preuves sont écrites dans le langage d'Isabelle, avec les commentaires en espagnol. Toutes ont été vérifiées avec Isabelle2025-2.",
   "teorias": [
    {
@@ -2083,6 +2085,11 @@ const LABMP = {
     "f": "Timeo_demiurgo",
     "t": "De l'être au cosmos : le Démiurge",
     "d": "Le Timée : l'artisan, le modèle et le temps."
+   },
+   {
+    "f": "Tractatus_espacio_logico",
+    "t": "L'espace logique : le début du Tractatus",
+    "d": "Wittgenstein, aphorismes 1 à 2.063 : faits, mondes possibles et indépendance."
    }
   ]
  },
@@ -3153,5 +3160,76 @@ const LABMP = {
     "notaNo": "Avec « Rien n’a deux créateurs » cochée, cela ne peut pas arriver : ce qui est créé a au plus un créateur. Retire-la et réessaie."
    }
   ]
+ },
+ "tractatus": {
+  "titulo": "L'espace logique : le début du Tractatus",
+  "nPasos": "5 étapes",
+  "lede": "Ludwig Wittgenstein ouvre le <em>Tractatus logico-philosophicus</em> (1921) par une thèse surprenante : le monde n'est pas l'ensemble des choses, mais celui des faits. Ici, tu construis des mondes avec des faits atomiques et tu vérifies ce qui découle des premières propositions du livre, de 1 à 2.063. Chaque résultat est démontré dans Isabelle.",
+  "nota": "Seulement le point de départ, la partie logique. Le reste du livre (l'image, les fonctions de vérité et ce qu'on ne peut pas dire) n'est pas abordé ici.",
+  "sachverhalt": "Wittgenstein appelle les faits atomiques <em>Sachverhalte</em> ; en français, on traduit par « états de choses » ou « faits atomiques ». Il n'en a jamais donné d'exemple : ceux d'ici sont des jouets, pour voir comment l'idée fonctionne.",
+  "hechos": [
+   "il pleut",
+   "il y a du vent",
+   "il fait nuit",
+   "la porte est ouverte"
+  ],
+  "nHechos": "Faits atomiques",
+  "seDa": "a lieu",
+  "noSeDa": "n'a pas lieu",
+  "noSe": "je ne sais pas",
+  "ninguno": "aucun fait",
+  "citas": {
+   "1": "Le monde est tout ce qui est le cas.",
+   "2": "Ce qui est le cas, le fait, est l’existence d’états de choses.",
+   "1.1": "Le monde est la totalité des faits, non des choses.",
+   "1.11": "Le monde est déterminé par les faits, et par ceci qu’ils sont tous les faits.",
+   "1.12": "Car la totalité des faits détermine ce qui est le cas, et aussi tout ce qui n’est pas le cas.",
+   "1.13": "Les faits dans l’espace logique sont le monde.",
+   "1.21": "Une chose peut être le cas ou ne pas être le cas, et tout le reste demeurer identique.",
+   "2.06": "L’existence et la non-existence d’états de choses sont la réalité.",
+   "2.061": "Les états de choses sont indépendants les uns des autres.",
+   "2.062": "De l’existence ou de la non-existence d’un état de choses, on ne peut conclure à l’existence ou à la non-existence d’un autre.",
+   "2.063": "La réalité totale est le monde."
+  },
+  "traduccion": "Citations : traduction propre de l’allemand (Logisch-philosophische Abhandlung, 1921).",
+  "p1T": "Le monde, ce sont les faits",
+  "p1Txt": "Allume et éteins les faits atomiques. Chaque combinaison est un monde différent. Ce qui intervient en eux (la pluie, le vent, la nuit, la porte) est le même dans tous les mondes ; ce qui change d'un monde à l'autre, ce sont les faits.",
+  "positivos": "Ont lieu (faits positifs) :",
+  "negativos": "N'ont pas lieu (faits négatifs) :",
+  "p1Nota": "Les deux listes ensemble sont la réalité (2.06), et la réalité totale est le monde (2.063) : en sachant ce qui a lieu, on sait aussi ce qui n’a pas lieu.",
+  "p2T": "L'espace logique",
+  "p2Txt": "Avec {n} faits atomiques, il y a {m} combinaisons : ce sont tous les mondes possibles. Le tien est marqué. Clique sur n’importe quel autre pour y aller.",
+  "p2Nota": "Wittgenstein fait le même calcul en 4.27 : avec n états de choses, il y a 2 puissance n possibilités qu’ils aient lieu ou non.",
+  "p3T": "Changer un fait et laisser le reste identique",
+  "p3Txt": "Depuis ton monde, change un seul fait. Les mondes auxquels on arrive ainsi sont ses voisins ; dans l’espace logique ci-dessus, ils ont une bordure en pointillés. En changeant les faits un à un, on arrive à n’importe quel monde : c’est ce que donne 1.21 quand le nombre de faits est fini.",
+  "bCambiar": "Changer « {h} »",
+  "p3Infinito": "Avec une infinité de faits atomiques, que Wittgenstein laisse ouverte en 4.2211, cela ne suffit plus : depuis un monde où peu de faits ont lieu, en changeant un à un, on n’arrive jamais à un monde où une infinité en ont lieu.",
+  "p4T": "« Et par ceci qu’ils sont tous les faits »",
+  "p4Txt": "Dis ce que tu sais de chaque fait. Tant qu’il en reste un dont tu ne sais rien, il y a plus d’un monde compatible avec ce que tu sais : les faits que tu connais ne suffisent pas à fixer le monde. Ce n’est que lorsque tu sais quelque chose de tous qu’il n’en reste qu’un.",
+  "compatibles": "Mondes compatibles avec ce que tu sais : {k} sur {m}.",
+  "unoSolo": "Il ne reste qu’un monde : tu l’as fixé.",
+  "p4Ver": "Dans l’espace logique de l’étape 2, les mondes compatibles sont mis en évidence.",
+  "p5T": "Le défi : que dit vraiment 2.062 ?",
+  "p5Txt": "Marque un ensemble de mondes, comme si eux seuls étaient possibles. On vérifie deux choses : s’il satisfait 2.062 pris deux à deux (chaque paire de faits apparaît dans ses quatre combinaisons) et s’il satisfait 1.21 (depuis n’importe quel monde marqué, en changeant un fait, on arrive à un autre monde marqué).",
+  "bPares": "Essayer avec les mondes pairs",
+  "bTodos": "Tout marquer",
+  "bVaciar": "Tout démarquer",
+  "paresNota": "Les mondes pairs sont ceux où a lieu un nombre pair de faits.",
+  "dosNota": "Avec seulement deux faits, 2.062 et 1.21 demandent la même chose. Essaie avec trois ou quatre.",
+  "r2062ok": "Satisfait 2.062 : chaque paire de faits apparaît dans ses quatre combinaisons.",
+  "r2062mal": "Ne satisfait pas 2.062 : entre « {a} » et « {b} », il manque une combinaison : le premier {p}, le second {q}.",
+  "r121ok": "Satisfait 1.21 : depuis n’importe quel monde marqué, en changeant un fait, on arrive à un autre monde marqué.",
+  "r121mal": "Ne satisfait pas 1.21 : depuis le monde {w}, en changeant « {a} », on sort des mondes marqués.",
+  "rTodo": "Ce sont tous les mondes possibles : l’espace logique entier.",
+  "rNoTodo": "Il manque {k} des {m} mondes possibles.",
+  "rVacio": "Marque au moins un monde.",
+  "hallazgo": "Voici la découverte : 2.062, pris deux à deux, est satisfait, mais 1.21 ne l’est pas, et il manque des mondes. Donc 2.062 dit moins que 1.21. Lequel des deux dit ce que Wittgenstein voulait dire par « indépendants » ?",
+  "otraLectura": "Lire 2.062 deux à deux n’est qu’une lecture. Il y en a une autre, plus forte : même de plusieurs faits pris ensemble, on ne peut pas conclure qu’un autre a lieu ou n’a pas lieu. Avec cette lecture, sur cette table, 2.062 et 1.21 demandent la même chose : tous les mondes possibles.",
+  "casiInmediato": "Ce résultat est presque immédiat : il découle de la façon dont nous avons défini « monde ».",
+  "selloOk": "Démontré dans Isabelle",
+  "selloSi": "Oui",
+  "selloNo": "Non",
+  "pensar": "Pour réfléchir : Wittgenstein n’a jamais donné d’exemple de fait atomique. En 1929, dans « Quelques remarques sur la forme logique », il a lui-même vu un problème avec les couleurs : une même tache ne peut pas être rouge et verte en même temps ; ces deux faits ne sont donc pas indépendants. « Il pleut » est-il un fait atomique, ou est-il fait d’autres faits ? Y a-t-il un fait qui ne dépende d’aucun autre ?",
+  "pie": "Théorie d’Isabelle : Tractatus_espacio_logico. Lecture fixée en formalisant : un monde est l’ensemble des faits atomiques qui ont lieu, et l’espace logique, celui de toutes leurs combinaisons."
  }
 };

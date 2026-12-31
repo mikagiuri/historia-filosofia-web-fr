@@ -14,7 +14,7 @@ const CINE = [
   "t": "Matrix",
   "year": 1999,
   "autor": "Sœurs Wachowski",
-  "q": "Le mythe de la caverne à l'heure contemporaine : se libérer des ombres.",
+  "q": "L'allégorie de la caverne à l'heure contemporaine : se libérer des ombres.",
   "esc": "Morpheus propose la pilule rouge et la pilule bleue ; ensuite, Cypher négocie son retour dans la Matrice, un steak dans l'assiette : « l'ignorance, c'est le bonheur ».",
   "pregs": [
    "Quels éléments de la caverne reconnais-tu : prisonniers, ombres, libération, retour ?",

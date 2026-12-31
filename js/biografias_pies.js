@@ -59,5 +59,12 @@ const BIOGRAFIAS_PIES = {
  "ryle": "La bibliothèque de Gilbert Ryle au Linacre College d'Oxford (il n'existe aucun portrait de lui sous licence libre) · D Wells · CC BY-SA 4.0",
  "dickie": "La Fontaine de Duchamp photographiée par Alfred Stieglitz (1917), l'exemple classique de la théorie institutionnelle de l'art (il n'existe aucun portrait de Dickie sous licence libre) · Marcel Duchamp / Alfred Stieglitz · Public domain",
  "vattimo": "Gianni Vattimo - Participant au Forum international pour l'émancipation et l'égalité (16106465993) · Ministère de la Culture de la Nation argentine · CC BY-SA 2.0",
- "ingham": "Tailles médiévales de dettes, image classique de la monnaie comme crédit, la thèse d'Ingham (il n'existe aucun portrait de lui sous licence libre) · Winchester City Council Museums · CC BY-SA 2.0"
+ "ingham": "Tailles médiévales de dettes, image classique de la monnaie comme crédit, la thèse d'Ingham (il n'existe aucun portrait de lui sous licence libre) · Winchester City Council Museums · CC BY-SA 2.0",
+ "policleto": "Statue de Polyclète (XIXe s., figure imaginée), Nouvel Ermitage, Saint-Pétersbourg · Александр Сигачёв · CC BY-SA 4.0",
+ "ciceron": "Marcus Tullius Cicéron · Buste romain (milieu du Ier siècle apr. J.-C.), musées du Capitole ; photo de Wilfredo Rodríguez · CC0 (Ier siècle apr. J.-C.)",
+ "buda": "Bouddha du Gandhara (Musée national de Tokyo) · Sculpture du Gandhara, Ier-IIe s. · Domaine public",
+ "marcuse": "Herbert Marcuse à Newton, Massachusetts, 1955 · Famille Marcuse (Harold Marcuse) · CC BY-SA 3.0",
+ "holbach": "Paul Heinrich Dietrich, baron d’Holbach · Alexander Roslin (1785) · Domaine public",
+ "rorty": "Richard Rorty (dessin au crayon, 2013) · Manuel Redondo Dueñas · CC BY-SA 3.0",
+ "carnap": "Rudolf Carnap en 1907 · PD-US"
 };

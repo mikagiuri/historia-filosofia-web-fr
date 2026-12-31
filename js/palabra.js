@@ -329,25 +329,25 @@ const PALABRA = {
   "partes": [
    {
     "id": "p1",
-    "n": "Exordio",
+    "n": "Exorde",
     "t": "« Merci de m'écouter : je sais que c'est la dernière heure et que vous voulez tous partir. Je serai brève, parce que ce que je vous apporte vous concerne tous ».",
     "o": 1
    },
    {
     "id": "p2",
-    "n": "Exposición",
+    "n": "Exposition",
     "t": "« La direction propose de supprimer les dix minutes de pause du matin pour sortir plus tôt ».",
     "o": 2
    },
    {
     "id": "p3",
-    "n": "Argumentación",
+    "n": "Argumentation",
     "t": "« Si nous supprimons la pause, nous arriverons fatigués aux derniers cours ; et les autres fois où on l'a essayé, les notes de l'après-midi ont baissé. Sortir dix minutes plus tôt n'en vaut pas la peine ».",
     "o": 3
    },
    {
     "id": "p4",
-    "n": "Epílogo",
+    "n": "Épilogue",
     "t": "« C'est pourquoi je vous demande de voter non. Je vous le dis en camarade : la pause est à nous et elle vaut la peine d'être défendue ».",
     "o": 4
    }

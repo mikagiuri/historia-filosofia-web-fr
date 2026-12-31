@@ -2,7 +2,7 @@
 const LABMP = {
  "t": {
   "enDesarrollo": "En développement",
-  "avisoDesarrollo": "<strong>Table en développement.</strong> Elle formalise la Partie I de l'<em>Éthique</em> de Spinoza telle qu'elle a été vérifiée dans l'assistant de preuve Isabelle/HOL. Elle peut changer et contenir des erreurs.",
+  "avisoDesarrollo": "<strong>Table en cours d'élaboration.</strong> Elle formalise la Partie I de l'<em>Éthique</em> de Spinoza telle qu'elle a été vérifiée dans l'assistant de preuve Isabelle/HOL. Elle peut changer et contenir des erreurs.",
   "lede": "D'abord, les définitions, en langage formel. Ensuite, choisis une proposition et les prémisses que tu admets. La table cherche un petit monde où toutes les prémisses sont vraies et où la proposition échoue ; si ce monde ne peut pas exister parce qu'Isabelle l'a déjà démontré avec ces prémisses, elle te donne la preuve.",
   "tDefiniciones": "D'abord, les définitions",
   "notaDefiniciones": "Comme dans l'<em>Éthique</em>, tout part de là. Les définitions 1, 4 et 6 servent aussi de prémisses (cases D1, D4 et D6) ; les autres fixent le sens des termes qui apparaissent dans les propositions.",

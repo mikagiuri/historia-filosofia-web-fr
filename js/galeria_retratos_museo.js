@@ -4,12 +4,12 @@
    de la teoría pasan ahora a la Galería, en el grupo «Retrato · museo», sin duplicar lo ya existente.
    Bloque por época, como galeria_retratos2.js. */
 const RETRATOS_BLOQUE = {
-  "Socrate": "A", "Platon": "A", "Aristote": "A", "Hipatia de Alejandría": "A", "Aspasia": "A", "Alcibíades": "A",
-  "Alejandro Magno": "A", "Diógenes": "A", "Épicure": "A", "Sénèque": "A", "Marco Aurelio": "A",
-  "La Escuela de Atenas": "A", "La muerte de Sócrates": "A", "La Academia de Platón": "A", "La alegoría de la caverna": "A", "El oráculo de Delfos": "A",
+  "Socrate": "A", "Platon": "A", "Aristote": "A", "Hypatie d'Alexandrie": "A", "Aspasie": "A", "Alcibiade": "A",
+  "Alexandre le Grand": "A", "Diogène": "A", "Épicure": "A", "Sénèque": "A", "Marc Aurèle": "A",
+  "L'École d'Athènes": "A", "La Mort de Socrate": "A", "L'Académie de Platon": "A", "L'allégorie de la caverne": "A", "L'oracle de Delphes": "A",
   "Augustin d'Hippone": "B", "Thomas d'Aquin": "B", "Averroès": "B", "Descartes": "B", "Spinoza": "B", "John Locke": "B",
   "David Hume": "B", "Rousseau": "B", "Kant": "B", "Hegel": "B", "Karl Marx": "B", "Nietzsche": "B", "Schopenhauer": "B",
-  "John Stuart Mill": "B", "Nicolás Copérnico": "B", "Galileo Galilei": "B", "Isaac Newton": "B", "Charles Darwin": "B",
+  "John Stuart Mill": "B", "Nicolas Copernic": "B", "Galilée": "B", "Isaac Newton": "B", "Charles Darwin": "B",
   "Mary Wollstonecraft": "B", "Olympe de Gouges": "B", "Marie Curie": "B", "Rosalind Franklin": "B",
   "Simone de Beauvoir": "C", "Hannah Arendt": "C", "Ortega y Gasset": "C", "María Zambrano": "C", "Wittgenstein": "C",
   "Ernst Cassirer": "C", "Karl Popper": "C", "Thomas Kuhn": "C", "Albert Einstein": "C", "William James": "C", "John Dewey": "C"
@@ -27,7 +27,7 @@ try {
         t: nom,
         pie: [r.title, (r.artist && r.artist !== "Desconocido" && r.artist !== "Unknown author") ? r.artist : "", r.license, "Wikimedia Commons"].filter(Boolean).join(" · "),
         bloque: RETRATOS_BLOQUE[nom] || "B",
-        unidad: "Retrato · museo (dominio público)",
+        unidad: "Portrait · musée (domaine public)",
         ia: false
       });
     });

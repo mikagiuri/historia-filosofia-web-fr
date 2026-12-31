@@ -1502,7 +1502,7 @@ const DICCIONARIO = [
   "subject": "hf",
   "imp": 5,
   "impg": 1,
-  "t": "Le mythe de la caverne",
+  "t": "L'allégorie de la caverne",
   "id": "g-el-mito-de-la-caverna",
   "et": "*Mythe*, du grec μῦθος (*mýthos*), « récit, narration ».",
   "area": "Épistémologie",

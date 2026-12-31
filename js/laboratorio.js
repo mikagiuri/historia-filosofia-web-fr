@@ -217,7 +217,7 @@ const LAB = {
   "xAnsPaso": "Pas {n}",
   "xAnsTodo": "Le raisonnement tout entier",
   "xAnsBien": "<strong>Bien vu.</strong> ",
-  "xAnsRevisa": "<strong>Revísalo.</strong> ",
+  "xAnsRevisa": "<strong>Revois-le.</strong> ",
   "xMenTit": "Pour réfléchir",
   "xMen": "Socrate ne donne aucune réponse à l'esclave : il ne fait que poser des questions. Est-ce vrai ? Relis les questions des pas 4 et 5 : laissent-elles vraiment le choix, ou contiennent-elles déjà la réponse ? C'est une vieille objection à l'anamnèse : le maître enseigne peut-être plus qu'il n'y paraît.",
   "menLado2": "côté 2 · aire 4",

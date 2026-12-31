@@ -196,7 +196,7 @@ const GUIA = {
      "view": "MATERIA"
     },
     {
-     "nombre": "Cartes",
+     "nombre": "Cartes mémo",
      "texto": "Clique sur la carte (ou appuie sur la barre d’espace) pour la retourner et marque « Je la connais » celles que tu maîtrises. Ta progression est enregistrée.",
      "view": "tarjetas"
     },
@@ -227,7 +227,7 @@ const GUIA = {
   {
    "type": "img",
    "src": "07_tarjetas.webp",
-   "cap": "Cartes : choisis le type, le filtre et le paquet ; en dessous, les boutons pour avancer, mélanger et marquer « Je la connais »."
+   "cap": "Cartes mémo : choisis le type, le filtre et le paquet ; en dessous, les boutons pour avancer, mélanger et marquer « Je la connais »."
   },
   {
    "type": "tip",

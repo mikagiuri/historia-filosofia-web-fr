@@ -4,7 +4,7 @@ const LOG_ITIN = {
  "intro": "Douze niveaux, du syllogisme d’Aristote à la démonstration de propositions de l’Éthique de Spinoza avec un assistant de preuve. On avance doucement : chaque niveau dit ce que tu sauras à la fin, ce qu’il faut faire et dans quel ordre, comment vérifier que tu peux passer au suivant et jusqu’où va ce que tu as appris. Les outils d’un niveau sont mis à l’épreuve au suivant : parfois ils valent encore, parfois ils montrent leur limite.",
  "tarjeta": "Douze niveaux dans l’ordre, du syllogisme à la démonstration avec Isabelle. Commence ici si tu ne sais pas par où commencer.",
  "abrir": "Voir l’itinéraire",
- "nivel": "Nivel {n}",
+ "nivel": "Niveau {n}",
  "meta": "À la fin, tu sauras :",
  "pasos": "Quoi faire, dans cet ordre",
  "control": "Point de contrôle :",

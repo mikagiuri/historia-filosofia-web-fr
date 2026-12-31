@@ -408,7 +408,7 @@ const RETRATOS = [
   "name": "L'allégorie de la caverne",
   "aliases": [
    "allégorie de la caverne",
-   "mythe de la caverne",
+   "allégorie de la caverne",
    "caverne"
   ],
   "file": "media/retratos/museo/caverna.jpg",

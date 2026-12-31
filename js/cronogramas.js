@@ -2231,7 +2231,7 @@ const CRONOGRAMAS = [
  {
   "id": "C5-KRO-01",
   "code": "C5-KRO-01",
-  "title": "Les auteurs de C5 : contemporanéité",
+  "title": "Les auteurs de la critique du capitalisme : contemporanéité",
   "type": "timeline",
   "start": 1810,
   "end": 2026,
@@ -2287,7 +2287,7 @@ const CRONOGRAMAS = [
  {
   "id": "C7-KRO-01",
   "code": "C7-KRO-01",
-  "title": "Chronogramme du langage et de la science (C7)",
+  "title": "Chronogramme du langage et de la science",
   "type": "timeline",
   "start": 1870,
   "end": 2000,
@@ -2407,7 +2407,7 @@ const CRONOGRAMAS = [
  {
   "id": "C9-KRO-01",
   "code": "C9-KRO-01",
-  "title": "Chronogramme du féminisme (C9)",
+  "title": "Chronogramme du féminisme",
   "type": "timeline",
   "start": 1740,
   "end": 2026,
@@ -2604,7 +2604,7 @@ const CRONOGRAMAS = [
  {
   "id": "C10-KRO-01",
   "code": "C10-KRO-01",
-  "title": "Chronogramme des défis du XXIe siècle (C10)",
+  "title": "Chronogramme des défis du XXIe siècle",
   "type": "timeline",
   "start": 1980,
   "end": 2026,

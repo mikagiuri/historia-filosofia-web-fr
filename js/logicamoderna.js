@@ -23,7 +23,7 @@ const LOGM_TXT = {
   verdadero: "vrai", falso: "faux", vacia: "Écris une formule.", sol: "Solution : {s}", ejercicio: "Phrase {n} sur {m}",
   validas: "Règles valides", falacias: "Sophismes formels (ils ne sont pas valides)", forma: "Forme", ejemplo: "Exemple", porQue: "Pourquoi ça ne marche pas",
   verTabla: "La vérifier dans la table de vérité", ejTit: "Règle ou piège ?", ejAyuda: "Lis chaque argument et choisis quelle forme il a. Il n’y a pas de note : ce qui compte, c’est de comprendre pourquoi.",
-  acierto: "Bien ! C’est {r}.", fallo: "No: es {r}.", formaArg: "Sa forme : {f}"
+  acierto: "Bien ! C’est {r}.", fallo: "Non : c’est {r}.", formaArg: "Sa forme : {f}"
 };
 const logmT = (k, v) => String(LOGM_TXT[k] || k).replace(/\{(\w+)\}/g, (_, x) => (v && v[x] != null ? v[x] : ""));
 
@@ -162,7 +162,7 @@ const LOGM_CQ_TXT = {
   cqTesti: "Le montre : {x}", cqContra: "Échoue pour : {x}", cqNadie: "il n’y en a aucun", cqSinS: "vraie parce qu’il n’y a aucun S",
   cqPresets: "Mondes d’exemple :", cqP1: "Tous les S sont P", cqP2: "Aucun S n’est P", cqP3: "Certains oui, d’autres non", cqP4: "Il n’y a aucun S",
   cqEjTit: "Quelle formule est-ce ?", cqEjAyuda: "Choisis la formule qui dit la même chose que la phrase. La majuscule est le prédicat et la minuscule, un individu précis.",
-  cqBien: "Correct !", cqMal: "No.", cqEjemplo: "Exemple résolu : le syllogisme de Socrate",
+  cqBien: "Correct !", cqMal: "Non.", cqEjemplo: "Exemple résolu : le syllogisme de Socrate",
   cqEjemploTxt: "Tous les humains sont mortels : ∀x (Hx → Mx). Socrate est humain : Hs. Donc Socrate est mortel : Ms. De la première prémisse découle Hs → Ms (ce qui vaut pour tout x vaut pour Socrate : « instanciation universelle »), et de Hs → Ms et Hs découle Ms par modus ponens."
 };
 const LOGM_CQ4 = [
@@ -242,7 +242,7 @@ const LOGM_EXTRA_TXT = {
   convTit: "Conversion : peut-on retourner une proposition ?",
   convIntro: "Convertir, c’est échanger le sujet et le prédicat. Parfois la vérité se conserve, parfois non : retourner une proposition quand on ne peut pas le faire, c’est le sophisme de la conversion illicite.",
   convProp: "Proposition", convConv: "Convertie", convVale: "Valide ?", convEj: "Exemple",
-  convSi: "Sí", convNo: "Non : conversion illicite", convAcc: "Seulement « Quelque P est S » (s’il existe des S)",
+  convSi: "Oui", convNo: "Non : conversion illicite", convAcc: "Seulement « Quelque P est S » (s’il existe des S)",
   genTit: "De quelques-uns à tous : la généralisation hâtive",
   gen: "De ∃x (Sx ∧ Px), « quelque S est P », on ne peut pas déduire ∀x (Sx → Px), « tout S est P ». La logique le montre avec un contre-exemple : dans le monde « Certains oui, d’autres non », la I est vraie et la A est fausse. Combien de cas il faut pour généraliser avec prudence, ce n’est plus une question de logique déductive, mais d’induction : aucun nombre de cas ne le garantit.",
   genVer: "Le voir dans le petit monde",

@@ -746,7 +746,7 @@ const REP_DIAL = {
   "degenera": "Ta cité dégénère",
   "seguir": "Continuer →",
   "dialogo": "Dialogue",
-  "elige": "Elige tu postura y su razón:",
+  "elige": "Choisis ta position et sa raison :",
   "porque": "Parce que",
   "resultado": "Ce qui se passe dans ta cité",
   "responde": "Ce que répond Platon",

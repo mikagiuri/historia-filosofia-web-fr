@@ -19,12 +19,12 @@ const SUBJECTS = {
     "hf-mito"
    ],
    [
-    "Cartes : présocratiques",
+    "Cartes mémo : présocratiques",
     "tarjetas",
     "presocraticos"
    ],
    [
-    "Cartes : sophistes",
+    "Cartes mémo : sophistes",
     "tarjetas",
     "sofistas"
    ],
@@ -3513,7 +3513,7 @@ const QUIZZES = {
     "fb": "L'humanisme développe la conscience historique : les classiques sont des auteurs concrets qu'il faut comprendre dans leur époque et leur véritable contexte."
    },
    {
-    "q": "Pourquoi B3 prépare-t-il la question de Descartes et de l'épistémologie moderne ?",
+    "q": "Pourquoi la révolution scientifique prépare-t-elle la question de Descartes et de l'épistémologie moderne ?",
     "o": [
      "Parce que la philosophie écarte l'observation.",
      "Parce que la méthode, le sujet et la certitude passent au premier plan.",
@@ -3521,7 +3521,7 @@ const QUIZZES = {
      "Parce que la science ne devient pas un problème philosophique."
     ],
     "a": 1,
-    "fb": "Le succès de la science nouvelle place au premier plan la méthode, le sujet et la certitude, qui seront la question centrale de Descartes et de B4."
+    "fb": "Le succès de la science nouvelle place au premier plan la méthode, le sujet et la certitude, qui seront la question centrale de Descartes, du rationalisme et de l'empirisme."
    },
    {
     "q": "Qu'est-ce que l'humanisme de la Renaissance ?",
@@ -3988,7 +3988,7 @@ const QUIZZES = {
   "block": "B",
   "items": [
    {
-    "q": "Quelle est la question centrale de B4 ?",
+    "q": "Quelle est la question centrale du rationalisme et de l'empirisme ?",
     "o": [
      "Expliquer chronologiquement toutes les œuvres de Hume.",
      "Reconstruire la biographie complète de Descartes.",
@@ -3996,7 +3996,7 @@ const QUIZZES = {
      "Clore le débat médiéval entre foi et raison."
     ],
     "a": 2,
-    "fb": "B4 ne répète pas les auteurs, mais place au centre le même problème moderne : comment une connaissance fiable peut-elle être atteinte."
+    "fb": "Rationalistes et empiristes partagent le même problème moderne : comment une connaissance fiable peut-elle être atteinte."
    },
    {
     "q": "Que souligne le rationalisme ?",
@@ -4032,7 +4032,7 @@ const QUIZZES = {
     "fb": "La critique de Hume est essentielle parce qu'elle montre que nous ne percevons pas directement la connexion nécessaire, mais la succession des événements."
    },
    {
-    "q": "Que fait Kant face au choc de B4 ?",
+    "q": "Que fait Kant face au choc entre rationalisme et empirisme ?",
     "o": [
      "Répéter seulement la méthode de Descartes.",
      "Rejeter rationalisme et empirisme sans rien retenir.",
@@ -4083,7 +4083,7 @@ const QUIZZES = {
   "block": "B",
   "items": [
    {
-    "q": "Quelle est la question centrale de B5 ?",
+    "q": "Quelle est la question centrale de la métaphysique moderne ?",
     "o": [
      "Mémoriser les dates de naissance des philosophes modernes.",
      "Comment organiser la réalité : comment s'articulent l'esprit, le corps, la nature et Dieu.",
@@ -4091,7 +4091,7 @@ const QUIZZES = {
      "Travailler seulement le problème humien de l'induction."
     ],
     "a": 1,
-    "fb": "B5 demande comment organiser la réalité — comment s'articulent esprit, corps, nature et Dieu — autour du concept de substance."
+    "fb": "La métaphysique moderne demande comment organiser la réalité — comment s'articulent esprit, corps, nature et Dieu — autour du concept de substance."
    },
    {
     "q": "Quel est le principal problème du dualisme ?",
@@ -4127,7 +4127,7 @@ const QUIZZES = {
     "fb": "La nature mécanique est importante parce que la science nouvelle (Galilée, Newton) explique les phénomènes par des lois, la mesure et le mouvement."
    },
    {
-    "q": "Pourquoi B5 n'est-il pas une liste de noms ?",
+    "q": "Pourquoi la métaphysique moderne n'est-elle pas une liste de noms ?",
     "o": [
      "Parce que l'unité raconte la biographie d'un seul auteur.",
      "Parce que les penseurs doivent être compris comme des réponses à un problème commun.",
@@ -4135,7 +4135,7 @@ const QUIZZES = {
      "Parce que la métaphysique ne prépare aucune question actuelle."
     ],
     "a": 1,
-    "fb": "Les auteurs de B5 doivent être compris comme différentes réponses à un problème commun : penser à la fois le sujet et la nature mécanique."
+    "fb": "Les auteurs de la métaphysique moderne doivent être compris comme différentes réponses à un problème commun : penser à la fois le sujet et la nature mécanique."
    },
    {
     "q": "Qu'est-ce que la substance dans ce contexte ?",
@@ -4167,7 +4167,7 @@ const QUIZZES = {
   "block": "B",
   "items": [
    {
-    "q": "Quelle est la question centrale de B6 ?",
+    "q": "Quelle est la question centrale des théories du contrat social ?",
     "o": [
      "Travailler le problème de la substance dans la métaphysique moderne.",
      "Reconstituer chronologiquement la vie privée des gouvernants.",
@@ -4175,7 +4175,7 @@ const QUIZZES = {
      "Expliquer la critique humienne de la causalité."
     ],
     "a": 2,
-    "fb": "B6 se concentre sur l'origine et la légitimité du pouvoir politique : pourquoi et quand il est légitime d'obéir à l'autorité."
+    "fb": "Les théories du contrat social se concentrent sur l'origine et la légitimité du pouvoir politique : pourquoi et quand il est légitime d'obéir à l'autorité."
    },
    {
     "q": "Qu'est-ce que le contrat social dans cette unité ?",
@@ -4273,15 +4273,15 @@ const QUIZZES = {
   "block": "B",
   "items": [
    {
-    "q": "Quel est l'axe central de B7 ?",
+    "q": "Quel est l'axe central de l'utilitarisme et du libéralisme ?",
     "o": [
      "Expliquer la biographie complète de Rawls.",
      "Penser ensemble le bien-être, la liberté et la justice.",
      "Démontrer que le capitalisme est naturel.",
-     "Répéter de nouveau le contrat social de B6."
+     "Répéter de nouveau le contrat social."
     ],
     "a": 1,
-    "fb": "L'axe de B7 est de penser ensemble le bien-être, la liberté et la justice comme trois faces d'un même problème."
+    "fb": "L'axe est de penser ensemble le bien-être, la liberté et la justice comme trois faces d'un même problème."
    },
    {
     "q": "Que souligne l'utilitarisme ?",
@@ -4368,7 +4368,7 @@ const QUIZZES = {
   "block": "C",
   "items": [
    {
-    "q": "Qu'exprime la devise kantienne « Sapere aude » en C1 ?",
+    "q": "Qu'exprime la devise kantienne « Sapere aude » ?",
     "o": [
      "Séparer complètement la science de la politique.",
      "Obéir aveuglément à l'autorité religieuse.",
@@ -5449,7 +5449,7 @@ const QUIZZES = {
   "block": "C",
   "items": [
    {
-    "q": "Pourquoi l'intelligence artificielle est-elle un problème philosophico-politique en C10 ?",
+    "q": "Pourquoi l'intelligence artificielle est-elle un problème philosophico-politique ?",
     "o": [
      "Parce qu'elle démontre que toute la technologie est neutre.",
      "Parce qu'elle ouvre les questions des données, du pouvoir, de la responsabilité et de la discrimination.",
@@ -5504,7 +5504,7 @@ const QUIZZES = {
     "fb": "Chomsky dénonce le fait que les médias et le pouvoir économique façonnent l'opinion publique en sélectionnant l'information et en imposant des cadres (section « Chomsky : langage, pouvoir et opinion publique »)."
    },
    {
-    "q": "Pourquoi l'IA est-elle un problème philosophique en C10 ?",
+    "q": "Pourquoi l'IA est-elle un problème philosophique ?",
     "o": [
      "Elle ouvre les questions des données, du pouvoir, de la responsabilité et de la discrimination.",
      "Parce que la technologie est neutre.",
@@ -6323,7 +6323,7 @@ const QUIZZES = {
     "fb": "L'épochè est la suspension du jugement face aux certitudes dogmatiques, attitude centrale du scepticisme pour atteindre la sérénité."
    },
    {
-    "q": "Pourquoi Alexandrie est-elle importante en A10 ?",
+    "q": "Pourquoi Alexandrie est-elle importante à l'époque hellénistique ?",
     "o": [
      "Parce que l'Académie de Platon y fut fondée.",
      "Parce qu'elle a organisé le savoir, la science et la culture cosmopolites.",

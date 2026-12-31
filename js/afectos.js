@@ -22,7 +22,7 @@ const AFE = {
   "leOdias": "tu le hais",
   "fluctua": "ton âme fluctue",
   "suceso": "Événement {n} sur {m}",
-  "elige": "¿Qué afecto nace? Elige la puerta.",
+  "elige": "Quel affect naît ? Choisis la porte.",
   "libre": "Partie libre",
   "objetivo": "Objectif : {m}",
   "libreMeta": "Dix événements au hasard. Objectif : terminer avec la puissance d'agir la plus haute possible.",

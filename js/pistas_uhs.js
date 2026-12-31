@@ -258,7 +258,7 @@ const PISTAS = [
   "tema": "Thème 6 · Platon",
   "unidad": "hf-platon",
   "materia": "Philosophie · Platon",
-  "titulo": "Que signifie le mythe de la caverne ?",
+  "titulo": "Que signifie l'allégorie de la caverne ?",
   "lede": "L'allégorie la plus célèbre de la philosophie. Ne demande que les indices dont tu as besoin.",
   "ciclos": [
    {

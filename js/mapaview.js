@@ -19,7 +19,7 @@ const MAPA_DESC = {
   clases: "Séances de Pensée critique, regroupées par thèmes.",
   materiales: "Fiches, activités et documents à télécharger.",
   cuentos: "Des histoires pour penser, avec leurs questions.",
-  tarjetas: "Cartes de révision : la question au recto, la réponse au verso.",
+  tarjetas: "Cartes mémo de révision : la question au recto, la réponse au verso.",
   retos: "Des questions contre la montre pour réviser en jouant.",
   parejas: "Jeu de mémoire : associe chaque concept à sa paire.",
   diccionario: "Les concepts de chaque thème, avec leur définition et leur origine.",
@@ -92,7 +92,7 @@ function mapaEpocas(){
 }
 function mapaTemas(){
   const It = window.Itinerario, T = mapaG("THEORY"); if (!It || !It.temasDe || !T) return "";
-  const lab = k => { const o = T[k], n = It.temaOf("teoria", k, o); return (o.sigla ? o.sigla + " · " : typeof n === "number" ? MAPA_TXT.tema.replace("{n}", n) + " · " : "") + mapaStrip(o.title); };
+  const lab = k => { const o = T[k], n = It.temaOf("teoria", k, o); return (o.sigla ? "" : typeof n === "number" ? MAPA_TXT.tema.replace("{n}", n) + " · " : "") + mapaStrip(o.title); };
   const lnk = k => '<button type="button" class="mapa-a" data-igo="teoria" data-iarg="' + mapaEsc(k) + '">' + mapaEsc(lab(k)) + '</button>';
   const exp = k => mapaStrip(T[k].title).replace(/^(Exploración|Esplorazioa|Exploration|Anexo|Eranskina|Annexe|Annex|Appendix|استكشاف)\s*[-–:]\s*/, "");
   return ["fil", "hf", "ipc"].map(s => {

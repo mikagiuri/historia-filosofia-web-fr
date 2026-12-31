@@ -150,7 +150,7 @@ const CITAS = [
   "id": "platon",
   "img": "media/retratos/museo/platon.jpg",
   "sen": "Platon compare le Bien au soleil : de même que le soleil rend les choses visibles et nous permet de les voir, l'Idée de Bien rend les Idées intelligibles et permet de les connaître.",
-  "uso": "Pour expliquer l'analogie du soleil, la ligne divisée et le mythe de la caverne, ou l'Idée de Bien chez Platon.",
+  "uso": "Pour expliquer l'analogie du soleil, la ligne divisée et l'allégorie de la caverne, ou l'Idée de Bien chez Platon.",
   "trampa": "Ce n'est pas une citation littérale : elle résume plusieurs passages de La République sur l'analogie du soleil, où l'Idée de Bien apparaît comme le « fils » ou le rejeton que le Bien engendre semblable à lui."
  },
  {

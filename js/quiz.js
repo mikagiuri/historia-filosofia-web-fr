@@ -26,7 +26,7 @@ function quizEsFil(){ return typeof SUBJECTS !== "undefined" && !!SUBJECTS.fil &
 /* Clasificador de temas: temas de cada materia (en orden) y tema de cada cuestionario.
    Al añadir un cuestionario a QUIZZES, añadir aquí su clave; si falta, sale en «Otros». */
 const QUIZ_TEMAS = {
-  fil: { T1: "Qu’est-ce que la philosophie ?", T2: "L’être humain", T3: "Connaissance et vérité", M: "La realidad (Metafísica)", T4: "Logique et argumentation", T5: "Éthique", T6: "La vie en société : la politique", T7: "Esthétique : qu’est-ce que l’art ?" },
+  fil: { T1: "Qu’est-ce que la philosophie ?", T2: "L’être humain", T3: "Connaissance et vérité", M: "La réalité (Métaphysique)", T4: "Logique et argumentation", T5: "Éthique", T6: "La vie en société : la politique", T7: "Esthétique : qu’est-ce que l’art ?" },
   hf: { T1: "Historicité et universalité", T2: "Les méthodes de la philosophie", T3: "Du mythe au logos", T4: "Les présocratiques", T5: "Sophistes, Socrate et Aspasie", T6: "Platon : les Idées et La République", T7: "Anthropologie classique", T8: "Éthique classique", T9: "Politique classique", T10: "L’hellénisme",
     T11: "Philosophie médiévale et universaux", T12: "Foi et raison", T13: "Renaissance et révolution scientifique", T14: "Rationalisme et empirisme", T15: "Dualisme et matérialisme", T16: "Société et pouvoir : le contrat social", T17: "Utilitarisme et libéralisme",
     T18: "Les Lumières", T19: "Kant : critique et métaphysique", T20: "Éthiques du bonheur et du devoir", T21: "Les philosophes du soupçon", T22: "Critique du capitalisme : de Marx à Rawls", T23: "Nietzsche et la postmodernité", T24: "Philosophie analytique", T25: "L’existentialisme", T26: "Le féminisme", T27: "Défis du XXIe siècle" },

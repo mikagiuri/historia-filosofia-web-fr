@@ -313,7 +313,7 @@ const LEIBNIZ = {
   ],
   "cita": "Pangloss enseignait la métaphysico-théologo-cosmolonigologie. Il prouvait admirablement qu'il n'y a point d'effet sans cause, et que, dans ce meilleur des mondes possibles…",
   "citaPie": "Voltaire, Candide, chap. 1. Dans le texte original figure « cosmolonigologie » : on y trouve caché le mot « nigaud ».",
-  "nombre": "Et Leibniz y est nommé : au chapitre 28, Pangloss, après avoir été pendu, disséqué et condamné aux galères, dit qu'il ne compte pas changer d'avis, parce que « Leibniz ne peut pas se tromper ».",
+  "nombre": "Et Leibniz y est nommé : au chapitre 28, Pangloss, après avoir été pendu, disséqué et condamné aux galères, dit qu'il ne compte pas changer d'avis, « Leibniz ne pouvant pas avoir tort ».",
   "matiz": "Attention : Voltaire ridiculise une version simplifiée. Leibniz ne disait pas que chaque malheur est un bien, mais que l'ensemble du monde est le meilleur possible. Et il y a un détail curieux : Émilie du Châtelet, la scientifique avec qui Voltaire vécut des années, était leibnizienne et défendit ses idées dans un livre de physique (1740).",
   "pangloss": "Et le nom ? « Pangloss » vient du grec <em>pan</em> (tout) et <em>glossa</em> (langue) : « tout langue », c'est-à-dire un bavard. Certains y voient une moquerie de l'alphabet universel de Leibniz, la langue qui devait servir pour toutes les langues. C'est une lecture tentante, mais rien ne prouve que Voltaire l'ait pensé ainsi. Que faudrait-il pour le démontrer ?",
   "final": "Le roman s'achève sur une phrase devenue célèbre : « Il faut cultiver notre jardin. » Moins de théories sur l'ensemble du monde et plus de travail concret pour l'améliorer."

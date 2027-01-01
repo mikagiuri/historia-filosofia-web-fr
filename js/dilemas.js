@@ -612,7 +612,7 @@ const DILEMAS = [
   "debate": {
    "epoca": "1949",
    "texto": "« On ne naît pas femme : on le devient. Aucun destin biologique, psychique ou économique ne définit la figure que revêt au sein de la société la femelle humaine ; c'est l'ensemble de la civilisation qui élabore ce produit intermédiaire. »",
-   "fuente": "Simone de Beauvoir, Le Deuxième Sexe, II, 1 (1949 ; texte de la PAU).",
+   "fuente": "Simone de Beauvoir, Le Deuxième Sexe, II, 1 (1949).",
    "unidad": "hf-beauvoir"
   },
   "preguntas": [

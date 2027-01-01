@@ -23,7 +23,7 @@ const PAU_GRUPOS = [
   { t: "Les cinq lectures", d: "Quels fragments sont tombés et d’où viennent les citations.", g: [
     ["guia-fragmentos", "Fragments"], ["guia-bibliografia", "Sources"]], mas: ["lecturas", "les textes complets avec leur guide"] },
   { t: "Entraîne-toi : examens blancs", d: "Examens complets au format 2026.", g: [
-    ["simulacros-intro", "Comment les utiliser"], ["simulacro1", "Examen blanc"], ["simulacro2", "Examen blanc"], ["simulacro3", "Examen blanc"], ["simulacro4", "Examen blanc"]] }
+    ["simulacros-intro", "Comment les utiliser"], ["simulacro1", "Examen blanc"], ["simulacro2", "Examen blanc"], ["simulacro3", "Examen blanc"], ["simulacro4", "Examen blanc"], ["simulacro5", "Examen blanc"]] }
 ];
 
 function pauEsc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]); }

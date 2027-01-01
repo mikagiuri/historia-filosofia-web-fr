@@ -584,7 +584,7 @@ const GUIA = {
    "rows": [
     {
      "nombre": "Ai-je besoin d’un compte ?",
-     "texto": "Non. Le site est ouvert et ne demande aucune donnée."
+     "texto": "Non. Le site est ouvert et ne te demande aucune donnée. Il compte seulement comment il est utilisé, de façon anonyme : dans « Sources et avis », tu trouveras ce qu’il compte et comment l’éteindre."
     },
     {
      "nombre": "Où est enregistrée ma progression ?",

@@ -80,32 +80,38 @@ const DECKS = {
    [
     "🌩️",
     "Qui explique le monde ?",
-    "Mythe : les dieux, avec leur volonté et leurs caprices. Logos : des causes naturelles (la physis, l'arkhé), sans recourir à la volonté divine."
+    "Mythe : les dieux, avec leur volonté et leurs caprices. Logos : des causes naturelles (la physis, l'arkhé), sans recourir à la volonté divine.",
+    "#tulx"
    ],
    [
     "📜",
     "Comment se transmet-il ?",
-    "Mythe : par tradition orale, grâce aux poètes (Homère, Hésiode). Logos : par écrit et dans le débat public."
+    "Mythe : par tradition orale, grâce aux poètes (Homère, Hésiode). Logos : par écrit et dans le débat public.",
+    "#wgc8"
    ],
    [
     "🔍",
     "Peut-on en discuter ?",
-    "Mythe : on l'accepte, on ne le discute pas et on ne le vérifie pas. Logos : on argumente, on critique et on met à l'épreuve."
+    "Mythe : on l'accepte, on ne le discute pas et on ne le vérifie pas. Logos : on argumente, on critique et on met à l'épreuve.",
+    "#95yv"
    ],
    [
     "🌱",
     "physis",
-    "La nature comprise comme une totalité ordonnée (un cosmos, non un chaos). C'est le premier nom philosophique de l'« être »."
+    "La nature comprise comme une totalité ordonnée (un cosmos, non un chaos). C'est le premier nom philosophique de l'« être ».",
+    "#9ndh"
    ],
    [
     "🔑",
     "arkhé",
-    "Le principe : origine dont procèdent les choses, substrat dans lequel elles consistent et cause qui explique leurs changements."
+    "Le principe : origine dont procèdent les choses, substrat dans lequel elles consistent et cause qui explique leurs changements.",
+    "#uelc"
    ],
    [
     "♻️",
     "Nécessité (ananké)",
-    "La nécessité impersonnelle remplace le destin personnel des dieux : les choses arrivent quand et comme elles doivent arriver."
+    "La nécessité impersonnelle remplace le destin personnel des dieux : les choses arrivent quand et comme elles doivent arriver.",
+    "#k53s"
    ]
   ]
  },
@@ -117,87 +123,104 @@ const DECKS = {
    [
     "💧",
     "Thalès de Milet",
-    "Arkhé : l'eau. Le premier philosophe occidental : il cherche un principe naturel, et non mythologique, dont tout procède."
+    "Arkhé : l'eau. Le premier philosophe occidental : il cherche un principe naturel, et non mythologique, dont tout procède.",
+    "#mrt3"
    ],
    [
     "♾️",
     "Anaximandre",
-    "Arkhé : l'apeiron, « l'indéfini ou l'illimité ». L'origine de tout doit être distincte des choses, qui sont limitées et concrètes."
+    "Arkhé : l'apeiron, « l'indéfini ou l'illimité ». L'origine de tout doit être distincte des choses, qui sont limitées et concrètes.",
+    "#durt"
    ],
    [
     "💨",
     "Anaximène",
-    "Arkhé : l'air. Par condensation il devient eau et terre ; par raréfaction, feu."
+    "Arkhé : l'air. Par condensation il devient eau et terre ; par raréfaction, feu.",
+    "#dbee"
    ],
    [
     "🔢",
     "Pythagore",
-    "Le nombre et la proportion régissent le cosmos (harmonie). L'âme est immortelle et transmigre : il influencera Platon."
+    "Le nombre et la proportion régissent le cosmos (harmonie). L'âme est immortelle et transmigre : il influencera Platon.",
+    "#yso3"
    ],
    [
     "🐎",
     "Xénophane",
-    "Il critique l'anthropomorphisme religieux : les humains imaginent les dieux à leur image et à leur ressemblance. Précurseur des Éléates."
+    "Il critique l'anthropomorphisme religieux : les humains imaginent les dieux à leur image et à leur ressemblance. Précurseur des Éléates.",
+    "#l70o"
    ],
    [
     "🔥",
     "Héraclite",
-    "« Tout coule » : la réalité est changement et lutte des contraires, régie par une loi ou logos qu'il identifie au feu."
+    "« Tout coule » : la réalité est changement et lutte des contraires, régie par une loi ou logos qu'il identifie au feu.",
+    "#4pg6"
    ],
    [
     "🔵",
     "Parménide",
-    "« L'être est, le non-être n'est pas » : l'être est un, éternel et immobile ; le changement est apparence. Seule la raison connaît l'être."
+    "« L'être est, le non-être n'est pas » : l'être est un, éternel et immobile ; le changement est apparence. Seule la raison connaît l'être.",
+    "#nvn9"
    ],
    [
     "🐢",
     "Zénon d'Élée",
-    "Disciple de Parménide : ses paradoxes (Achille et la tortue, la flèche) nient le mouvement par réduction à l'absurde."
+    "Disciple de Parménide : ses paradoxes (Achille et la tortue, la flèche) nient le mouvement par réduction à l'absurde.",
+    "#spj1"
    ],
    [
     "🧩",
     "Empédocle",
-    "Quatre racines (terre, eau, air et feu) unies et séparées par deux forces : l'Amour et la Haine."
+    "Quatre racines (terre, eau, air et feu) unies et séparées par deux forces : l'Amour et la Haine.",
+    "#uite"
    ],
    [
     "🧠",
     "Anaxagore",
-    "D'infinies semences (spermata) : « en tout il y a de tout ». Un Nous (esprit) met en mouvement le tourbillon qui ordonne le monde."
+    "D'infinies semences (spermata) : « en tout il y a de tout ». Un Nous (esprit) met en mouvement le tourbillon qui ordonne le monde.",
+    "#dcgi"
    ],
    [
     "⚛️",
     "Démocrite",
-    "Atomes indivisibles et vide. Tout est matière et mouvement, sans finalité : la première explication mécaniste."
+    "Atomes indivisibles et vide. Tout est matière et mouvement, sans finalité : la première explication mécaniste.",
+    "#bfd7"
    ],
    [
     "🔥",
     "Héraclite face à Parménide",
-    "Héraclite : la physis change sans cesse, tout coule. Parménide : l'être véritable ne peut pas changer ; le changement est apparence. Tous deux cherchent une unité que seule la raison atteint : le logos, ou l'être."
+    "Héraclite : la physis change sans cesse, tout coule. Parménide : l'être véritable ne peut pas changer ; le changement est apparence. Tous deux cherchent une unité que seule la raison atteint : le logos, ou l'être.",
+    "#ee9z"
    ],
    [
     "📏",
     "« Selon une mesure »",
-    "Le feu d'Héraclite s'allume et s'éteint avec mesure : le changement n'est pas chaotique, il obéit à une loi (le logos). C'est pourquoi son opposition à Parménide est moindre qu'il n'y paraît."
+    "Le feu d'Héraclite s'allume et s'éteint avec mesure : le changement n'est pas chaotique, il obéit à une loi (le logos). C'est pourquoi son opposition à Parménide est moindre qu'il n'y paraît.",
+    "#mdda"
    ],
    [
     "📖",
     "Fragment B 30",
-    "« Ce monde, le même pour tous, aucun des dieux ni des hommes ne l'a fait : il a toujours été, il est et sera feu toujours vivant. » Le cosmos est éternel, non créé, et il est un processus."
+    "« Ce monde, le même pour tous, aucun des dieux ni des hommes ne l'a fait : il a toujours été, il est et sera feu toujours vivant. » Le cosmos est éternel, non créé, et il est un processus.",
+    "#tqe3"
    ],
    [
     "🌊",
     "« Rien ne demeure, tout coule » (panta rei)",
-    "Le changement, la « lutte » ou « guerre » des contraires, est nécessaire : c'est de lui que naît le cosmos. Sous la lutte il y a une harmonie invisible qui unit les opposés."
+    "Le changement, la « lutte » ou « guerre » des contraires, est nécessaire : c'est de lui que naît le cosmos. Sous la lutte il y a une harmonie invisible qui unit les opposés.",
+    "#w0cn"
    ],
    [
     "🎭",
     "Le style d'Héraclite",
-    "Poétique et aphoristique : paradoxes, métaphores et analogies (« le chemin qui monte et qui descend est un et le même »). À cause de son obscurité, on l'a appelé l'Obscur."
+    "Poétique et aphoristique : paradoxes, métaphores et analogies (« le chemin qui monte et qui descend est un et le même »). À cause de son obscurité, on l'a appelé l'Obscur.",
+    "#jtqs"
    ],
    [
     "🔍",
     "« Je me suis cherché moi-même »",
-    "Pour Héraclite, le sage n'est pas celui qui sait beaucoup de choses (Pythagore, Hésiode), mais celui qui comprend le logos : la loi commune que la majorité, comme endormie, ne saisit pas."
+    "Pour Héraclite, le sage n'est pas celui qui sait beaucoup de choses (Pythagore, Hésiode), mais celui qui comprend le logos : la loi commune que la majorité, comme endormie, ne saisit pas.",
+    "#fzza"
    ]
   ]
  },
@@ -209,82 +232,98 @@ const DECKS = {
    [
     "🏛️",
     "Les Lumières grecques",
-    "Tournant anthropologique : la philosophie cesse de regarder le cosmos (physis) et se centre sur l'être humain et la polis (nomos)."
+    "Tournant anthropologique : la philosophie cesse de regarder le cosmos (physis) et se centre sur l'être humain et la polis (nomos).",
+    "#68y4"
    ],
    [
     "⚖️",
     "physis / nomos",
-    "physis : le naturel, qui ne varie pas. nomos : la loi, la coutume et les valeurs, établies par les êtres humains (convention)."
+    "physis : le naturel, qui ne varie pas. nomos : la loi, la coutume et les valeurs, établies par les êtres humains (convention).",
+    "#p5i0"
    ],
    [
     "💬",
     "Les sophistes",
-    "Maîtres itinérants de rhétorique et d'argumentation ; ils se font payer pour enseigner à réussir dans la vie publique."
+    "Maîtres itinérants de rhétorique et d'argumentation ; ils se font payer pour enseigner à réussir dans la vie publique.",
+    "#ofev"
    ],
    [
     "📏",
     "Protagoras",
-    "« L'être humain est la mesure de toutes choses » : relativisme. Il n'y a ni vérité ni justice uniques ; elles dépendent de l'être humain."
+    "« L'être humain est la mesure de toutes choses » : relativisme. Il n'y a ni vérité ni justice uniques ; elles dépendent de l'être humain.",
+    "#j9dp"
    ],
    [
     "🌀",
     "Gorgias",
-    "Scepticisme : rien n'existe ; s'il existait quelque chose, cela ne pourrait être connu ; si cela était connu, cela ne pourrait être communiqué. Le langage est persuasion."
+    "Scepticisme : rien n'existe ; s'il existait quelque chose, cela ne pourrait être connu ; si cela était connu, cela ne pourrait être communiqué. Le langage est persuasion.",
+    "#azmb"
    ],
    [
     "🗿",
     "Hippias",
-    "Il distingue les lois naturelles (immuables et universelles) des lois conventionnelles (variables, propres à chaque cité)."
+    "Il distingue les lois naturelles (immuables et universelles) des lois conventionnelles (variables, propres à chaque cité).",
+    "#6199"
    ],
    [
     "❓",
     "Socrate",
-    "Ennemi des sophistes : il ne se fait pas payer et use du dialogue. Il cherche des définitions universelles ; connaître le bien conduit à le faire (intellectualisme moral)."
+    "Ennemi des sophistes : il ne se fait pas payer et use du dialogue. Il cherche des définitions universelles ; connaître le bien conduit à le faire (intellectualisme moral).",
+    "#odc3"
    ],
    [
     "🔍",
     "Ironie et maïeutique",
-    "Méthode socratique : l'ironie fait voir sa propre ignorance (aporie) ; la maïeutique aide à « accoucher » de la vérité."
+    "Méthode socratique : l'ironie fait voir sa propre ignorance (aporie) ; la maïeutique aide à « accoucher » de la vérité.",
+    "#q56y"
    ],
    [
     "👩‍🏫",
     "Aspasie de Milet",
-    "Maîtresse de rhétorique et logographe ; elle enseignait aux hommes et aux femmes. Socrate l'appelle « ma maîtresse » dans le Ménexène de Platon."
+    "Maîtresse de rhétorique et logographe ; elle enseignait aux hommes et aux femmes. Socrate l'appelle « ma maîtresse » dans le Ménexène de Platon.",
+    "#rw48"
    ],
    [
     "💰",
     "Se faire payer pour enseigner",
-    "Sophistes : des professionnels, ils perçoivent de gros honoraires ; leur tâche est intéressée. Socrate : il ne se fait pas payer ; enseigner est une tâche sacrée qui s'accomplit au bénéfice des autres."
+    "Sophistes : des professionnels, ils perçoivent de gros honoraires ; leur tâche est intéressée. Socrate : il ne se fait pas payer ; enseigner est une tâche sacrée qui s'accomplit au bénéfice des autres.",
+    "#yn1s"
    ],
    [
     "🎓",
     "À qui ils enseignent",
-    "Sophistes : à qui peut payer. Socrate : à qui montre une bonne disposition intellectuelle et morale, et choisit librement."
+    "Sophistes : à qui peut payer. Socrate : à qui montre une bonne disposition intellectuelle et morale, et choisit librement.",
+    "#yawn"
    ],
    [
     "🗣️",
     "Ce qu'ils enseignent",
-    "Sophistes : des savoirs utiles pour réussir, surtout la rhétorique. Socrate : à penser et à bien agir ; il éduque le caractère, non le discours."
+    "Sophistes : des savoirs utiles pour réussir, surtout la rhétorique. Socrate : à penser et à bien agir ; il éduque le caractère, non le discours.",
+    "#38u7"
    ],
    [
     "🧳",
     "Comment ils vivent",
-    "Sophistes : itinérants, de cité en cité ; ils n'ont pas fondé d'écoles. Socrate : il n'a presque pas quitté Athènes, dialoguant sur la place ; ses disciples, eux, ont fondé des écoles."
+    "Sophistes : itinérants, de cité en cité ; ils n'ont pas fondé d'écoles. Socrate : il n'a presque pas quitté Athènes, dialoguant sur la place ; ses disciples, eux, ont fondé des écoles.",
+    "#1erd"
    ],
    [
     "🧠",
     "Intellectualisme moral",
-    "« Nul ne fait le mal sciemment » : la vertu est connaissance et l'erreur morale est ignorance. C'est pourquoi la vertu peut s'enseigner."
+    "« Nul ne fait le mal sciemment » : la vertu est connaissance et l'erreur morale est ignorance. C'est pourquoi la vertu peut s'enseigner.",
+    "#2aei"
    ],
    [
     "🤷",
     "Docte ignorance",
-    "« Je sais seulement que je ne sais rien. » Reconnaître sa propre ignorance est le premier pas du dialogue socratique."
+    "« Je sais seulement que je ne sais rien. » Reconnaître sa propre ignorance est le premier pas du dialogue socratique.",
+    "#a70t"
    ],
    [
     "📜",
     "Xénophon",
-    "Disciple de Socrate, auteur des Mémorables : de petits dialogues par lesquels il défend son maître contre les accusations d'impiété et de corruption de la jeunesse."
+    "Disciple de Socrate, auteur des Mémorables : de petits dialogues par lesquels il défend son maître contre les accusations d'impiété et de corruption de la jeunesse.",
+    "#xc29"
    ]
   ]
  },
@@ -297,52 +336,62 @@ const DECKS = {
    [
     "🏛️",
     "« Si les bœufs, les chevaux et les lions avaient des mains, ou pouvaient peindre avec leurs mains et créer des œuvres comme les hommes, les chevaux représenteraient les dieux semblables à des chevaux et les bœufs semblables à des bœufs, et ils feraient leurs corps tels que ceux qu'ils possèdent eux-mêmes. »",
-    "Xénophane — Du mythe au logos (DK B15)"
+    "Xénophane — Du mythe au logos (DK B15)",
+    "#xrbt"
    ],
    [
     "🏛️",
     "« Tous les hommes désirent naturellement savoir. »",
-    "Aristote — Universalité du savoir (Mét. 980a1)"
+    "Aristote — Universalité du savoir (Mét. 980a1)",
+    "#bomh"
    ],
    [
     "🏛️",
     "« Dans les mêmes fleuves nous entrons et nous n'entrons pas, nous sommes et nous ne sommes pas. »",
-    "Héraclite — Flux et changement (DK B12)"
+    "Héraclite — Flux et changement (DK B12)",
+    "#brwl"
    ],
    [
     "🏛️",
     "« Penser et être, c'est la même chose. »",
-    "Parménide — Penser et être (DK B3)"
+    "Parménide — Penser et être (DK B3)",
+    "#p8n5"
    ],
    [
     "🏛️",
     "« L'être humain est la mesure de toutes choses : de celles qui sont, qu'elles sont ; de celles qui ne sont pas, qu'elles ne sont pas. »",
-    "Protagoras — L'homme comme mesure (DK B1)"
+    "Protagoras — L'homme comme mesure (DK B1)",
+    "#3dxj"
    ],
    [
     "🏛️",
     "« Une vie sans examen ne mérite pas d'être vécue par l'être humain. »",
-    "Socrate — La vie examinée (Apologie 38a)"
+    "Socrate — La vie examinée (Apologie 38a)",
+    "#4o96"
    ],
    [
     "🏛️",
     "« Dans le domaine visible, prends pour souverain le soleil, et dans l'intelligible le rejeton du Bien, ce qui régit la vérité et l'entendement. »",
-    "Platon — Idée du Bien (La République 508e–509b)"
+    "Platon — Idée du Bien (La République 508e–509b)",
+    "#jafi"
    ],
    [
     "🏛️",
     "« L'être humain est par nature un animal politique. »",
-    "Aristote — Animal politique (Politique 1253a2)"
+    "Aristote — Animal politique (Politique 1253a2)",
+    "#sp52"
    ],
    [
     "🏛️",
     "« La mort n'est rien pour nous : tout plaisir ou toute douleur est sensation, et la mort est privation de sensation. »",
-    "Épicure — Mort et sérénité (Lettre à Ménécée)"
+    "Épicure — Mort et sérénité (Lettre à Ménécée)",
+    "#w8nr"
    ],
    [
     "🏛️",
     "« Parmi les choses qui existent, les unes dépendent de nous et les autres ne dépendent pas de nous. »",
-    "Épictète — En notre pouvoir (Manuel 1)"
+    "Épictète — En notre pouvoir (Manuel 1)",
+    "#avga"
    ]
   ]
  },
@@ -355,32 +404,38 @@ const DECKS = {
    [
     "💡",
     "« Qu'est-ce donc que le temps ? Si personne ne me le demande, je le sais ; si je veux l'expliquer à qui me le demande, je ne le sais pas. »",
-    "Saint Augustin — Le temps dans l'âme (Confessions XI, 26)"
+    "Saint Augustin — Le temps dans l'âme (Confessions XI, 26)",
+    "#t188"
    ],
    [
     "💡",
     "« Il est donc manifeste qu'il est nécessaire d'admettre une première cause, que tous appellent Dieu. »",
-    "Thomas d'Aquin — Les cinq voies (Somme théologique I, q.2, a.3)"
+    "Thomas d'Aquin — Les cinq voies (Somme théologique I, q.2, a.3)",
+    "#wlx2"
    ],
    [
     "💡",
     "« Il est inutile de faire avec plus ce qui peut se faire avec moins. »",
-    "Guillaume d'Ockham — Le rasoir d'Ockham (Summa Logicae I, 12)"
+    "Guillaume d'Ockham — Le rasoir d'Ockham (Summa Logicae I, 12)",
+    "#xa9d"
    ],
    [
     "💡",
     "« Et je vis comme un miroir de la lumière vivante, dans lequel une clarté resplendissante coulait sur toute créature. »",
-    "Hildegarde de Bingen — La vision de la lumière vivante (Scivias I)"
+    "Hildegarde de Bingen — La vision de la lumière vivante (Scivias I)",
+    "#7g3t"
    ],
    [
     "💡",
     "« La vérité ne contredit pas la vérité, mais s'accorde avec elle et témoigne en sa faveur. »",
-    "Averroès — Une seule vérité (Discours décisif, 12)"
+    "Averroès — Une seule vérité (Discours décisif, 12)",
+    "#t0jz"
    ],
    [
     "💡",
     "« La révélation doit être comprise selon la capacité humaine, en recourant à des métaphores et à des symboles pour exprimer l'ineffable. »",
-    "Maïmonide — La difficulté de l'interprétation (Guide des égarés I, 31)"
+    "Maïmonide — La difficulté de l'interprétation (Guide des égarés I, 31)",
+    "#fqvo"
    ]
   ]
  },
@@ -393,57 +448,68 @@ const DECKS = {
    [
     "💡",
     "« Nous ne t'avons donné, ô Adam, ni place déterminée, ni visage propre, ni don particulier, afin que la place, le visage et les dons que tu choisiras soient tiens selon ta volonté et ta décision. »",
-    "Pic de la Mirandole — La dignité de l'homme (Oratio)"
+    "Pic de la Mirandole — La dignité de l'homme (Oratio)",
+    "#lfld"
    ],
    [
     "💡",
     "« Le chrétien est libre seigneur de toutes choses et n'est soumis à personne. Le chrétien est serviteur de toutes choses et soumis à tous. »",
-    "Martin Luther — La liberté du chrétien (De libertate christiana)"
+    "Martin Luther — La liberté du chrétien (De libertate christiana)",
+    "#3frs"
    ],
    [
     "💡",
     "« La philosophie est écrite dans ce très grand livre qui est continuellement ouvert devant nos yeux (je veux dire l'univers), mais on ne peut le comprendre si l'on n'apprend d'abord la langue et si l'on ne connaît les caractères dans lesquels il est écrit. Il est écrit en langue mathématique. »",
-    "Galilée — Le livre de la nature (L'Essayeur)"
+    "Galilée — Le livre de la nature (L'Essayeur)",
+    "#82ua"
    ],
    [
     "💡",
     "« Tous les mouvements des corps dans des espaces libres s'accomplissent en lignes droites, sauf dans la mesure où ils sont déviés par des forces appliquées. »",
-    "Newton — Loi de la gravitation universelle (Principia Mathematica)"
+    "Newton — Loi de la gravitation universelle (Principia Mathematica)",
+    "#4kco"
    ],
    [
     "💡",
     "« Je pense, donc je suis. »",
-    "Descartes — Cogito ergo sum (Méditations II)"
+    "Descartes — Cogito ergo sum (Méditations II)",
+    "#0mxr"
    ],
    [
     "💡",
     "« Tous les raisonnements sur les questions de fait paraissent se fonder sur la relation de cause à effet. »",
-    "Hume — Critique de la causalité (Traité de la nature humaine)"
+    "Hume — Critique de la causalité (Traité de la nature humaine)",
+    "#euyq"
    ],
    [
     "💡",
     "« La guerre de tous contre tous. »",
-    "Hobbes — État de nature (Léviathan XIII)"
+    "Hobbes — État de nature (Léviathan XIII)",
+    "#c9xw"
    ],
    [
     "💡",
     "« L'état de nature a une loi de nature qui le gouverne et oblige tout le monde : la raison, qui est cette loi, enseigne à toute l'humanité, si elle daigne la consulter, que, tous étant égaux et indépendants, nul ne doit nuire à autrui dans sa vie, sa santé, sa liberté ou ses biens. »",
-    "Locke — Droits naturels (Second traité, chap. II)"
+    "Locke — Droits naturels (Second traité, chap. II)",
+    "#7abf"
    ],
    [
     "💡",
     "« Beaucoup se sont imaginé des républiques et des principautés qui n'ont jamais existé ni n'ont été réellement connues ; car il y a si loin de la façon dont on vit à celle dont on devrait vivre, que celui qui laisse ce qui se fait pour ce qui devrait se faire apprend plutôt sa ruine que sa préservation. »",
-    "Machiavel — Virtù et fortune (Le Prince XV)"
+    "Machiavel — Virtù et fortune (Le Prince XV)",
+    "#f0m8"
    ],
    [
     "💡",
     "« Tout le cadre de la nature parle d'un auteur intelligent ; et aucun chercheur rationnel ne peut, après une réflexion sérieuse, suspendre un seul instant sa croyance aux principes premiers du véritable théisme. »",
-    "Hume — Critique de la religion (Dialogues sur la religion naturelle X)"
+    "Hume — Critique de la religion (Dialogues sur la religion naturelle X)",
+    "#o33f"
    ],
    [
     "💡",
     "« L'esprit n'a pas de sexe. »",
-    "Poulain de la Barre — L'esprit n'a pas de sexe (De l'égalité des deux sexes)"
+    "Poulain de la Barre — L'esprit n'a pas de sexe (De l'égalité des deux sexes)",
+    "#zcks"
    ]
   ]
  },
@@ -456,57 +522,68 @@ const DECKS = {
    [
     "💡",
     "« Chacun de nous met en commun sa personne et toute sa puissance sous la suprême direction de la volonté générale. »",
-    "Rousseau — La volonté générale (Du contrat social I, 6)"
+    "Rousseau — La volonté générale (Du contrat social I, 6)",
+    "#aey8"
    ],
    [
     "💡",
     "« Pour qu'on ne puisse abuser du pouvoir, il faut que, par la disposition des choses, le pouvoir arrête le pouvoir. »",
-    "Montesquieu — Séparation des pouvoirs (De l'esprit des lois XI, 6)"
+    "Montesquieu — Séparation des pouvoirs (De l'esprit des lois XI, 6)",
+    "#3757"
    ],
    [
     "💡",
     "« Il dépend de nous de ne pas rendre la terre encore plus malheureuse qu'elle ne l'est déjà. »",
-    "Voltaire — La tolérance (Traité sur la tolérance I)"
+    "Voltaire — La tolérance (Traité sur la tolérance I)",
+    "#acvx"
    ],
    [
     "💡",
     "« Le but d'une encyclopédie est de rassembler les connaissances éparses sur la surface de la terre. »",
-    "Diderot — Le projet encyclopédique (Encyclopédie, Prospectus)"
+    "Diderot — Le projet encyclopédique (Encyclopédie, Prospectus)",
+    "#uwih"
    ],
    [
     "💡",
     "« En poursuivant son propre intérêt, l'individu travaille souvent à celui de la société d'une manière plus efficace que lorsqu'il a réellement l'intention d'y travailler. »",
-    "Adam Smith — La main invisible (La Richesse des nations IV, II)"
+    "Adam Smith — La main invisible (La Richesse des nations IV, II)",
+    "#otmc"
    ],
    [
     "💡",
     "« Je ne souhaite pas qu'elles [les femmes] aient du pouvoir sur les hommes, mais sur elles-mêmes. »",
-    "Wollstonecraft — Éducation et égalité (Défense des droits de la femme IV)"
+    "Wollstonecraft — Éducation et égalité (Défense des droits de la femme IV)",
+    "#a21n"
    ],
    [
     "💡",
     "« La femme naît libre et demeure égale à l'homme en droits. »",
-    "Olympe de Gouges — Droits de la femme (Déclaration, 1791)"
+    "Olympe de Gouges — Droits de la femme (Déclaration, 1791)",
+    "#xlp9"
    ],
    [
     "💡",
     "« Agis seulement d'après la maxime grâce à laquelle tu peux vouloir en même temps qu'elle devienne une loi universelle. »",
-    "Kant — Impératif catégorique (Fondements, BA 52)"
+    "Kant — Impératif catégorique (Fondements, BA 52)",
+    "#mjt0"
    ],
    [
     "💡",
     "« Tout est bien sortant des mains de l'Auteur des choses ; tout dégénère entre les mains de l'homme. »",
-    "Rousseau — Éducation naturelle (Émile I)"
+    "Rousseau — Éducation naturelle (Émile I)",
+    "#g7le"
    ],
    [
     "💡",
     "« Les Lumières, c'est la sortie de l'être humain hors de la minorité dont il est lui-même responsable. »",
-    " — Sapere aude Kant, Qu'est-ce que les Lumières ?"
+    " — Sapere aude Kant, Qu'est-ce que les Lumières ?",
+    "#ri17"
    ],
    [
     "🌍",
     "« Les Lumières, c'est la sortie de l'être humain hors de la minorité dont il est lui-même responsable. »",
-    " — Qu'est-ce que les Lumières ? Kant 1784"
+    " — Qu'est-ce que les Lumières ? Kant 1784",
+    "#jtmj"
    ]
   ]
  },
@@ -519,107 +596,128 @@ const DECKS = {
    [
     "🌍",
     "« Le vrai est le tout. »",
-    "Hegel — Esprit absolu (Phénoménologie de l'esprit, Préface)"
+    "Hegel — Esprit absolu (Phénoménologie de l'esprit, Préface)",
+    "#tg2j"
    ],
    [
     "🌍",
     "« La raison gouverne le monde. »",
-    "Hegel — La raison dans l'histoire (Philosophie de l'histoire, Introduction)"
+    "Hegel — La raison dans l'histoire (Philosophie de l'histoire, Introduction)",
+    "#4e2d"
    ],
    [
     "🌍",
     "« L'homme le plus opprimé peut opprimer un être : sa femme. Elle est la prolétaire du prolétaire lui-même. »",
-    "Flora Tristan — Émancipation ouvrière et féminine (L'Union ouvrière)"
+    "Flora Tristan — Émancipation ouvrière et féminine (L'Union ouvrière)",
+    "#y1sc"
    ],
    [
     "🌍",
     "« La richesse des sociétés où règne le mode de production capitaliste apparaît comme une “immense accumulation de marchandises”. »",
-    "Marx — La marchandise et la plus-value (Le Capital I)"
+    "Marx — La marchandise et la plus-value (Le Capital I)",
+    "#u5dm"
    ],
    [
     "🌍",
     "« Dieu est mort ! Dieu reste mort ! Et c'est nous qui l'avons tué ! »",
-    "Nietzsche — La mort de Dieu (Le Gai Savoir §125)"
+    "Nietzsche — La mort de Dieu (Le Gai Savoir §125)",
+    "#tbnl"
    ],
    [
     "🌍",
     "« L'inconscient est ce qui est véritablement réel dans la vie psychique. »",
-    "Freud — L'inconscient (L'Interprétation des rêves VII)"
+    "Freud — L'inconscient (L'Interprétation des rêves VII)",
+    "#o9q9"
    ],
    [
     "🌍",
     "« La foi est précisément ce paradoxe : que l'individu se place dans un rapport absolu avec l'absolu. »",
-    "Kierkegaard — Le saut de la foi (Crainte et tremblement)"
+    "Kierkegaard — Le saut de la foi (Crainte et tremblement)",
+    "#2ssr"
    ],
    [
     "🌍",
     "« L'existence précède l'essence. »",
-    "Sartre — L'existence précède l'essence (L'existentialisme est un humanisme)"
+    "Sartre — L'existence précède l'essence (L'existentialisme est un humanisme)",
+    "#o0xh"
    ],
    [
     "🌍",
     "« On ne naît pas femme : on le devient. »",
-    "Beauvoir — Le Deuxième Sexe (1949)"
+    "Beauvoir — Le Deuxième Sexe (1949)",
+    "#cqpp"
    ],
    [
     "🌍",
     "« Les Lumières sont totalitaires. »",
-    "Adorno & Horkheimer — Raison instrumentale (La Dialectique de la raison)"
+    "Adorno & Horkheimer — Raison instrumentale (La Dialectique de la raison)",
+    "#6go3"
    ],
    [
     "🌍",
     "« La triste vérité est que la plus grande part du mal est commise par des gens qui ne décident jamais d'être bons ou mauvais. »",
-    "Arendt — La banalité du mal (Eichmann à Jérusalem)"
+    "Arendt — La banalité du mal (Eichmann à Jérusalem)",
+    "#lfil"
    ],
    [
     "🌍",
     "« Le savoir n'est pas fait pour comprendre, il est fait pour trancher. »",
-    "Foucault — Savoir et pouvoir (Surveiller et punir)"
+    "Foucault — Savoir et pouvoir (Surveiller et punir)",
+    "#xawp"
    ],
    [
     "🌍",
     "« Simplifiant à l'extrême, je tiens pour “postmoderne” l'incrédulité à l'égard des métarécits. »",
-    "Lyotard — Incrédulité à l'égard des métarécits (La Condition postmoderne)"
+    "Lyotard — Incrédulité à l'égard des métarécits (La Condition postmoderne)",
+    "#c0bj"
    ],
    [
     "🌍",
     "« Il n'y a pas de hors-texte. »",
-    "Derrida — La différance (De la grammatologie)"
+    "Derrida — La différance (De la grammatologie)",
+    "#6rwc"
    ],
    [
     "🌍",
     "« Le genre est la stylisation répétée du corps, un ensemble d'actes répétés à l'intérieur d'un cadre régulateur très rigide qui, avec le temps, se consolident jusqu'à produire l'apparence d'une substance. »",
-    "Butler — Genre performatif (Gender Trouble)"
+    "Butler — Genre performatif (Gender Trouble)",
+    "#xdvv"
    ],
    [
     "🌍",
     "« Le féminisme est l'enfant non reconnu des Lumières. »",
-    "Amorós — L'égalité des Lumières (Hacia una crítica de la razón patriarcal)"
+    "Amorós — L'égalité des Lumières (Hacia una crítica de la razón patriarcal)",
+    "#3ww2"
    ],
    [
     "🌍",
     "« Le critère matériel universel de l'éthique est la production, la reproduction et le développement de la vie humaine en communauté. »",
-    "Dussel — Éthique de la libération (1998)"
+    "Dussel — Éthique de la libération (1998)",
+    "#yq0y"
    ],
    [
     "🌍",
     "« Le subalterne ne peut pas parler. »",
-    " — Le subalterne peut-il parler ? Spivak, 1988"
+    " — Le subalterne peut-il parler ? Spivak, 1988",
+    "#7ssb"
    ],
    [
     "🌍",
     "« La technique n'est pas un simple moyen. La technique est un mode de dévoilement. »",
-    "Heidegger — Le danger de la technique (La question de la technique)"
+    "Heidegger — Le danger de la technique (La question de la technique)",
+    "#r5g0"
    ],
    [
     "🌍",
     "« Agis de telle sorte que les effets de tes actions soient compatibles avec la permanence d'une vie humaine authentique sur Terre. »",
-    "Jonas — Principe responsabilité (1979)"
+    "Jonas — Principe responsabilité (1979)",
+    "#eptn"
    ],
    [
     "🌍",
     "« Le véritable sujet de la philosophie est l'homme concret, de chair et d'os, avec son angoisse devant la mort et son désir d'immortalité. »",
-    "Unamuno — Le désir d'immortalité (Du sentiment tragique de la vie)"
+    "Unamuno — Le désir d'immortalité (Du sentiment tragique de la vie)",
+    "#4f45"
    ]
   ]
  },
@@ -631,312 +729,374 @@ const DECKS = {
    [
     "🧠",
     "A priori",
-    "Connaissance indépendante de l'expérience : elle s'obtient par la seule raison (p. ex. « 2+3=5 »)."
+    "Connaissance indépendante de l'expérience : elle s'obtient par la seule raison (p. ex. « 2+3=5 »).",
+    "#cpcr"
    ],
    [
     "🧠",
     "A posteriori",
-    "Connaissance qui dépend de l'expérience : elle s'obtient après l'observation (p. ex. « l'eau bout à 100 °C »)."
+    "Connaissance qui dépend de l'expérience : elle s'obtient après l'observation (p. ex. « l'eau bout à 100 °C »).",
+    "#75ak"
    ],
    [
     "🧠",
     "Formes a priori",
-    "Les structures que le sujet met dans l'expérience : l'espace et le temps (sensibilité) et les catégories (entendement)."
+    "Les structures que le sujet met dans l'expérience : l'espace et le temps (sensibilité) et les catégories (entendement).",
+    "#bb9z"
    ],
    [
     "⚖️",
     "Jugement analytique",
-    "Le prédicat est déjà contenu dans le concept du sujet. Il n'élargit pas la connaissance, il la clarifie (p. ex. « tous les triangles ont trois côtés »)."
+    "Le prédicat est déjà contenu dans le concept du sujet. Il n'élargit pas la connaissance, il la clarifie (p. ex. « tous les triangles ont trois côtés »).",
+    "#neto"
    ],
    [
     "⚖️",
     "Jugement synthétique",
-    "Le prédicat ajoute une information nouvelle au concept du sujet. Il élargit la connaissance (p. ex. « tous les corps sont pesants »)."
+    "Le prédicat ajoute une information nouvelle au concept du sujet. Il élargit la connaissance (p. ex. « tous les corps sont pesants »).",
+    "#n8uw"
    ],
    [
     "⚖️",
     "Jugement synthétique a priori",
-    "Jugement qui élargit la connaissance et est indépendant de l'expérience. C'est la base de la science (p. ex. « 7+5=12 »)."
+    "Jugement qui élargit la connaissance et est indépendant de l'expérience. C'est la base de la science (p. ex. « 7+5=12 »).",
+    "#5wni"
    ],
    [
     "🧠",
     "Empirique",
-    "Ce qui provient de l'expérience."
+    "Ce qui provient de l'expérience.",
+    "#pnh3"
    ],
    [
     "🧠",
     "Rationalisme",
-    "Courant qui fait confiance à la raison comme source principale de la connaissance (Descartes)."
+    "Courant qui fait confiance à la raison comme source principale de la connaissance (Descartes).",
+    "#dz6o"
    ],
    [
     "🧠",
     "Empirisme",
-    "Courant qui fait confiance à l'expérience comme source de la connaissance (Hume)."
+    "Courant qui fait confiance à l'expérience comme source de la connaissance (Hume).",
+    "#m2be"
    ],
    [
     "🧠",
     "Expérience",
-    "La synthèse des intuitions (sensibilité) et des concepts (entendement)."
+    "La synthèse des intuitions (sensibilité) et des concepts (entendement).",
+    "#xg2s"
    ],
    [
     "🧠",
     "Conditions de l'expérience",
-    "Les formes a priori qui rendent l'expérience possible."
+    "Les formes a priori qui rendent l'expérience possible.",
+    "#lovo"
    ],
    [
     "🚫",
     "Limites de la connaissance",
-    "On ne peut connaître que le phénomène ; le noumène reste hors de notre portée."
+    "On ne peut connaître que le phénomène ; le noumène reste hors de notre portée.",
+    "#ctyu"
    ],
    [
     "🌌",
     "Sensibilité",
-    "Faculté de recevoir des intuitions (passive)."
+    "Faculté de recevoir des intuitions (passive).",
+    "#n3cg"
    ],
    [
     "🌌",
     "Intuition",
-    "Représentation immédiate de la sensibilité."
+    "Représentation immédiate de la sensibilité.",
+    "#qny5"
    ],
    [
     "🌌",
     "Espace",
-    "Forme a priori de la sensibilité (sens externe)."
+    "Forme a priori de la sensibilité (sens externe).",
+    "#w4b3"
    ],
    [
     "🌌",
     "Temps",
-    "Forme a priori de la sensibilité (sens interne)."
+    "Forme a priori de la sensibilité (sens interne).",
+    "#uy09"
    ],
    [
     "🔗",
     "Entendement",
-    "Faculté des concepts (catégories) ; active."
+    "Faculté des concepts (catégories) ; active.",
+    "#uk4y"
    ],
    [
     "🔗",
     "Catégorie",
-    "Concept pur de l'entendement (p. ex. causalité, substance)."
+    "Concept pur de l'entendement (p. ex. causalité, substance).",
+    "#3og4"
    ],
    [
     "🔗",
     "Table des catégories",
-    "Douze catégories en quatre groupes : quantité, qualité, relation et modalité."
+    "Douze catégories en quatre groupes : quantité, qualité, relation et modalité.",
+    "#rkka"
    ],
    [
     "🔗",
     "Causalité",
-    "Catégorie de relation : tout effet a une cause."
+    "Catégorie de relation : tout effet a une cause.",
+    "#92b4"
    ],
    [
     "🔗",
     "Nécessité",
-    "Catégorie de modalité."
+    "Catégorie de modalité.",
+    "#lhj5"
    ],
    [
     "🔗",
     "Schème",
-    "Médiation de l'imagination entre les catégories et les intuitions."
+    "Médiation de l'imagination entre les catégories et les intuitions.",
+    "#1fv4"
    ],
    [
     "🔗",
     "Imagination transcendantale",
-    "Faculté qui fait la médiation entre la sensibilité et l'entendement."
+    "Faculté qui fait la médiation entre la sensibilité et l'entendement.",
+    "#h0fe"
    ],
    [
     "🔗",
     "Fonction du concept",
-    "Unifier la multiplicité de l'intuition."
+    "Unifier la multiplicité de l'intuition.",
+    "#llgj"
    ],
    [
     "🔗",
     "Synthèse",
-    "Unification de la multiplicité."
+    "Unification de la multiplicité.",
+    "#5ngz"
    ],
    [
     "🔗",
     "Unité synthétique",
-    "L'unité que le sujet impose à la multiplicité."
+    "L'unité que le sujet impose à la multiplicité.",
+    "#p7no"
    ],
    [
     "🔗",
     "Aperception transcendantale",
-    "Le « je pense » qui accompagne et unifie toutes les représentations."
+    "Le « je pense » qui accompagne et unifie toutes les représentations.",
+    "#86ms"
    ],
    [
     "🔗",
     "Sujet transcendantal",
-    "Le « je pense » qui unifie l'expérience."
+    "Le « je pense » qui unifie l'expérience.",
+    "#gxeh"
    ],
    [
     "🔗",
     "Déduction transcendantale",
-    "Justification de la validité objective des catégories."
+    "Justification de la validité objective des catégories.",
+    "#wq4n"
    ],
    [
     "🔗",
     "Universalité",
-    "Validité universelle de la connaissance scientifique."
+    "Validité universelle de la connaissance scientifique.",
+    "#8g5e"
    ],
    [
     "💭",
     "Raison",
-    "Faculté qui cherche l'inconditionné (la totalité)."
+    "Faculté qui cherche l'inconditionné (la totalité).",
+    "#vfuv"
    ],
    [
     "💭",
     "Idée transcendantale",
-    "Concept de la raison qui cherche l'inconditionné."
+    "Concept de la raison qui cherche l'inconditionné.",
+    "#0956"
    ],
    [
     "💭",
     "Types d'idées",
-    "Âme, monde et Dieu."
+    "Âme, monde et Dieu.",
+    "#5bl7"
    ],
    [
     "💭",
     "Âme",
-    "Idée de la raison (psychologie rationnelle)."
+    "Idée de la raison (psychologie rationnelle).",
+    "#plia"
    ],
    [
     "💭",
     "Monde",
-    "Idée de la raison (cosmologie rationnelle)."
+    "Idée de la raison (cosmologie rationnelle).",
+    "#w9l2"
    ],
    [
     "💭",
     "Dieu",
-    "Idée de la raison (théologie rationnelle)."
+    "Idée de la raison (théologie rationnelle).",
+    "#lum8"
    ],
    [
     "💭",
     "Idéal transcendantal",
-    "L'idée de Dieu comme totalité de la réalité."
+    "L'idée de Dieu comme totalité de la réalité.",
+    "#6heq"
    ],
    [
     "💭",
     "Illusion transcendantale",
-    "La raison applique les catégories au-delà de l'expérience."
+    "La raison applique les catégories au-delà de l'expérience.",
+    "#3eqm"
    ],
    [
     "💭",
     "Antinomies",
-    "Contradictions de la raison au sujet de l'inconditionné (p. ex. si le monde est fini ou infini), qui produisent deux thèses contraires et démontrables."
+    "Contradictions de la raison au sujet de l'inconditionné (p. ex. si le monde est fini ou infini), qui produisent deux thèses contraires et démontrables.",
+    "#jebg"
    ],
    [
     "💭",
     "Paralogismes",
-    "Erreurs de la psychologie rationnelle qui traite l'âme comme une substance."
+    "Erreurs de la psychologie rationnelle qui traite l'âme comme une substance.",
+    "#s8c8"
    ],
    [
     "🧠",
     "Criticisme",
-    "La philosophie de Kant : analyser les limites et les conditions de la connaissance."
+    "La philosophie de Kant : analyser les limites et les conditions de la connaissance.",
+    "#r5v1"
    ],
    [
     "🧠",
     "Révolution copernicienne",
-    "Le sujet comme fondement de la connaissance (et non l'objet)."
+    "Le sujet comme fondement de la connaissance (et non l'objet).",
+    "#ho30"
    ],
    [
     "🧠",
     "Idéalisme transcendantal",
-    "La doctrine de Kant : nous connaissons des phénomènes, non les choses en soi."
+    "La doctrine de Kant : nous connaissons des phénomènes, non les choses en soi.",
+    "#po0a"
    ],
    [
     "🧠",
     "Transcendantal",
-    "Les conditions a priori de l'expérience."
+    "Les conditions a priori de l'expérience.",
+    "#l4cj"
    ],
    [
     "🚫",
     "Phénomène",
-    "L'objet tel qu'il apparaît au sujet dans l'expérience."
+    "L'objet tel qu'il apparaît au sujet dans l'expérience.",
+    "#pqt2"
    ],
    [
     "🚫",
     "Noumène",
-    "La chose en soi, hors de l'expérience ; on ne peut pas la connaître."
+    "La chose en soi, hors de l'expérience ; on ne peut pas la connaître.",
+    "#56o5"
    ],
    [
     "🚫",
     "Métaphysique rationaliste",
-    "La métaphysique dogmatique que Kant critique."
+    "La métaphysique dogmatique que Kant critique.",
+    "#gm9p"
    ],
    [
     "🚫",
     "Métaphysique comme science",
-    "Impossible selon Kant : elle n'a pas de base empirique."
+    "Impossible selon Kant : elle n'a pas de base empirique.",
+    "#xax3"
    ],
    [
     "🧠",
     "Nature",
-    "L'ensemble des phénomènes régis par des lois."
+    "L'ensemble des phénomènes régis par des lois.",
+    "#yx20"
    ],
    [
     "🧠",
     "Loi",
-    "Règle universelle qui régit les phénomènes."
+    "Règle universelle qui régit les phénomènes.",
+    "#p3d5"
    ],
    [
     "🧠",
     "Liberté",
-    "Postulat de la raison pratique (il appartient au noumène)."
+    "Postulat de la raison pratique (il appartient au noumène).",
+    "#or8w"
    ],
    [
     "🧠",
     "Déterminisme",
-    "La causalité du monde phénoménal."
+    "La causalité du monde phénoménal.",
+    "#2nef"
    ],
    [
     "🧠",
     "Morale",
-    "Le domaine de la raison pratique."
+    "Le domaine de la raison pratique.",
+    "#zuqo"
    ],
    [
     "🧠",
     "Lumières",
-    "La sortie de l'être humain hors de la minorité dont il est lui-même responsable."
+    "La sortie de l'être humain hors de la minorité dont il est lui-même responsable.",
+    "#v3uo"
    ],
    [
     "🧠",
     "Idées innées",
-    "Idées que la raison possède depuis la naissance (rationalisme) ; Kant les rejette."
+    "Idées que la raison possède depuis la naissance (rationalisme) ; Kant les rejette.",
+    "#y82x"
    ],
    [
     "🚫",
     "Comment Kant distingue-t-il le phénomène et le noumène ?",
-    "Le phénomène est la manière dont la chose nous apparaît ; le noumène est la « chose en soi », hors de notre expérience."
+    "Le phénomène est la manière dont la chose nous apparaît ; le noumène est la « chose en soi », hors de notre expérience.",
+    "#t743"
    ],
    [
     "🚫",
     "Quelle limite le noumène impose-t-il à la métaphysique traditionnelle ?",
-    "La métaphysique traditionnelle voulait connaître la réalité en soi ; Kant distingue la « chose en soi » pour marquer les limites de la connaissance."
+    "La métaphysique traditionnelle voulait connaître la réalité en soi ; Kant distingue la « chose en soi » pour marquer les limites de la connaissance.",
+    "#et01"
    ],
    [
     "🚫",
     "Quel rôle le noumène joue-t-il dans la philosophie de Kant ?",
-    "Marquer la limite de la connaissance : il rappelle que la connaissance se limite à l'expérience."
+    "Marquer la limite de la connaissance : il rappelle que la connaissance se limite à l'expérience.",
+    "#hp19"
    ],
    [
     "🚫",
     "Que peut-on objecter au noumène ?",
-    "Comment savoir que la limite posée par le noumène est réelle ? Comment savoir que la réalité « en soi » existe ?"
+    "Comment savoir que la limite posée par le noumène est réelle ? Comment savoir que la réalité « en soi » existe ?",
+    "#z34t"
    ],
    [
     "🚫",
     "Descartes cherche une connaissance certaine de la substance. Kant, en revanche…",
-    "Kant limite la connaissance à l'expérience (phénomène) ; il n'est pas possible de connaître les substances en soi (noumène)."
+    "Kant limite la connaissance à l'expérience (phénomène) ; il n'est pas possible de connaître les substances en soi (noumène).",
+    "#u5me"
    ],
    [
     "🚫",
     "Quelle conséquence le noumène a-t-il eue sur la métaphysique ?",
-    "Rejeter la métaphysique dogmatique : nous ne pouvons pas connaître la « réalité en soi », seulement les phénomènes."
+    "Rejeter la métaphysique dogmatique : nous ne pouvons pas connaître la « réalité en soi », seulement les phénomènes.",
+    "#xmur"
    ],
    [
     "🚫",
     "Quelle vision la théorie du noumène veut-elle éviter ?",
-    "Elle évite de prendre le phénomène pour un absolu."
+    "Elle évite de prendre le phénomène pour un absolu.",
+    "#hdg2"
    ]
   ]
  },
@@ -948,227 +1108,272 @@ const DECKS = {
    [
     "🧠",
     "Selon Kant, la matière de notre connaissance vient de _____, et la forme est mise par _____.",
-    "De l'expérience / le sujet."
+    "De l'expérience / le sujet.",
+    "#pw1g"
    ],
    [
     "🧠",
     "Selon Kant, la relation de cause à effet est-elle une caractéristique objective du monde ou une structure imposée par notre esprit ?",
-    "C'est une catégorie « a priori » que notre entendement utilise pour organiser l'expérience, non une caractéristique propre du monde nouménal."
+    "C'est une catégorie « a priori » que notre entendement utilise pour organiser l'expérience, non une caractéristique propre du monde nouménal.",
+    "#0e5z"
    ],
    [
     "🧠",
     "Selon Kant, l'Entendement ne _____ pas ses lois de la nature, mais les _____ à la nature.",
-    "Tire / prescrit."
+    "Tire / prescrit.",
+    "#lf3i"
    ],
    [
     "🧠",
     "Dans la philosophie de Kant, pourquoi ne peut-on pas démontrer l'existence de Dieu par la raison pure ?",
-    "Parce que Dieu est une idée de la Raison, au-delà de toute expérience possible, et qu'on ne peut donc pas lui appliquer les catégories de l'entendement pour produire de la connaissance."
+    "Parce que Dieu est une idée de la Raison, au-delà de toute expérience possible, et qu'on ne peut donc pas lui appliquer les catégories de l'entendement pour produire de la connaissance.",
+    "#ic63"
    ],
    [
     "🧠",
     "La question principale de la philosophie de Kant est de savoir comment les jugements _____ a priori sont possibles.",
-    "Synthétiques."
+    "Synthétiques.",
+    "#mhmj"
    ],
    [
     "🧠",
     "Comment s'appellent les concepts purs de la Raison ?",
-    "Idées transcendantales ou idéaux de la Raison."
+    "Idées transcendantales ou idéaux de la Raison.",
+    "#hlef"
    ],
    [
     "🧠",
     "Comment s'appellent les concepts purs « a priori » de l'Entendement ?",
-    "Catégories."
+    "Catégories.",
+    "#exqt"
    ],
    [
     "🧠",
     "Comment Kant décrirait-il la constitution de notre monde d'expérience objective ?",
-    "Comme une synthèse entre les données sensorielles reçues par la sensibilité (matière) et le schéma conceptuel imposé par l'entendement (catégories, forme)."
+    "Comme une synthèse entre les données sensorielles reçues par la sensibilité (matière) et le schéma conceptuel imposé par l'entendement (catégories, forme).",
+    "#xfiv"
    ],
    [
     "🧠",
     "Comment Kant justifie-t-il l'universalité et la nécessité de la science newtonienne ?",
-    "Les lois de la nature ne s'induisent pas de l'expérience, mais procèdent des structures « a priori » de l'entendement humain, et c'est pourquoi elles sont universelles et nécessaires dans le monde des phénomènes."
+    "Les lois de la nature ne s'induisent pas de l'expérience, mais procèdent des structures « a priori » de l'entendement humain, et c'est pourquoi elles sont universelles et nécessaires dans le monde des phénomènes.",
+    "#y85o"
    ],
    [
     "🧠",
     "Comment Kant résout-il le scepticisme de Hume sur la causalité ?",
-    "La causalité n'est pas une habitude dérivée de l'expérience, mais une catégorie « a priori » de l'entendement qui structure nécessairement toute expérience."
+    "La causalité n'est pas une habitude dérivée de l'expérience, mais une catégorie « a priori » de l'entendement qui structure nécessairement toute expérience.",
+    "#chjg"
    ],
    [
     "🧠",
     "Comment Kant a-t-il critiqué le « Cogito » de Descartes ?",
-    "Kant a soutenu que le « moi » n'est pas une substance pensante (un noumène), mais l'unité formelle de toutes les perceptions, l'« aperception transcendantale », qui est condition de la connaissance mais non objet de connaissance."
+    "Kant a soutenu que le « moi » n'est pas une substance pensante (un noumène), mais l'unité formelle de toutes les perceptions, l'« aperception transcendantale », qui est condition de la connaissance mais non objet de connaissance.",
+    "#xfhn"
    ],
    [
     "🧠",
     "Comment Kant classe-t-il les jugements selon deux critères ?",
-    "Selon leur origine (« a priori » et « a posteriori ») et selon la façon dont ils élargissent la connaissance (« analytiques » et « synthétiques »)."
+    "Selon leur origine (« a priori » et « a posteriori ») et selon la façon dont ils élargissent la connaissance (« analytiques » et « synthétiques »).",
+    "#pzi9"
    ],
    [
     "🧠",
     "Comment Kant synthétise-t-il le rationalisme et l'empirisme dans la théorie de la connaissance ?",
-    "Il affirme que la « matière » de la connaissance vient de l'expérience (empirisme), mais que la « forme » est mise par les structures « a priori » du sujet (raison)."
+    "Il affirme que la « matière » de la connaissance vient de l'expérience (empirisme), mais que la « forme » est mise par les structures « a priori » du sujet (raison).",
+    "#bb6z"
    ],
    [
     "🧠",
     "Dans quels domaines les jugements synthétiques a priori sont-ils possibles selon Kant ?",
-    "Dans les mathématiques et dans la physique pure (les fondements de la science de la nature)."
+    "Dans les mathématiques et dans la physique pure (les fondements de la science de la nature).",
+    "#4hm1"
    ],
    [
     "🧠",
     "Quelle est la fonction de la « raison » dans le système de Kant ?",
-    "Chercher la connaissance absolue et inconditionnée, en systématisant la connaissance de l'entendement et en la portant à une totalité."
+    "Chercher la connaissance absolue et inconditionnée, en systématisant la connaissance de l'entendement et en la portant à une totalité.",
+    "#noei"
    ],
    [
     "🧠",
     "Quelle est la principale différence entre Descartes et Kant au sujet des idées innées ?",
-    "Descartes croit que les idées innées donnent un contenu objectif (p. ex. Dieu) ; Kant, au contraire, dit que les formes « a priori » n'ont pas de contenu et ne servent qu'à structurer l'expérience possible."
+    "Descartes croit que les idées innées donnent un contenu objectif (p. ex. Dieu) ; Kant, au contraire, dit que les formes « a priori » n'ont pas de contenu et ne servent qu'à structurer l'expérience possible.",
+    "#yr8u"
    ],
    [
     "🧠",
     "Quel est, selon Kant, le domaine de validité du principe de causalité ?",
-    "Il se limite au seul monde des phénomènes."
+    "Il se limite au seul monde des phénomènes.",
+    "#2hjn"
    ],
    [
     "🧠",
     "Quelle est, selon Kant, la différence fondamentale entre l'entendement et la raison ?",
-    "L'entendement unit les données de l'expérience selon des règles pour produire de la connaissance ; la raison, elle, veut unir cette connaissance à des principes suprêmes inconditionnés, en cherchant une totalité."
+    "L'entendement unit les données de l'expérience selon des règles pour produire de la connaissance ; la raison, elle, veut unir cette connaissance à des principes suprêmes inconditionnés, en cherchant une totalité.",
+    "#x2dj"
    ],
    [
     "🧠",
     "De quel type est l'idéalisme de Kant, et en quoi diffère-t-il de l'idéalisme « dogmatique » de Berkeley ?",
-    "L'idéalisme de Kant est « transcendantal » : il accepte l'existence d'un monde extérieur (comme noumène), mais dit que les phénomènes que nous percevons dans l'espace et le temps sont des formes de notre esprit."
+    "L'idéalisme de Kant est « transcendantal » : il accepte l'existence d'un monde extérieur (comme noumène), mais dit que les phénomènes que nous percevons dans l'espace et le temps sont des formes de notre esprit.",
+    "#r5o8"
    ],
    [
     "🧠",
     "Quelle est la fonction des « Catégories » de Kant ?",
-    "Elles servent à structurer et à réguler l'expérience possible, en donnant forme à l'intuition sensible (p. ex. la catégorie de causalité)."
+    "Elles servent à structurer et à réguler l'expérience possible, en donnant forme à l'intuition sensible (p. ex. la catégorie de causalité).",
+    "#14xl"
    ],
    [
     "🧠",
     "Quelle est la principale œuvre épistémologique de Kant ?",
-    "La « Critique de la raison pure » (« Kritik der reinen Vernunft »)."
+    "La « Critique de la raison pure » (« Kritik der reinen Vernunft »).",
+    "#3mhz"
    ],
    [
     "🧠",
     "Quelle est la proposition de Kant pour les idées de la Raison, si elles ne donnent pas de connaissance objective ?",
-    "Elles ont un usage « régulateur » : elles guident la connaissance scientifique vers une totalité systématique, mais n'ont pas d'usage « constitutif » (elles ne créent pas d'objets)."
+    "Elles ont un usage « régulateur » : elles guident la connaissance scientifique vers une totalité systématique, mais n'ont pas d'usage « constitutif » (elles ne créent pas d'objets).",
+    "#hwso"
    ],
    [
     "🧠",
     "Quelle est la fonction de la « sensibilité » dans le système de Kant ?",
-    "Recevoir les objets au moyen d'intuitions, en donnant la « matière » de l'expérience."
+    "Recevoir les objets au moyen d'intuitions, en donnant la « matière » de l'expérience.",
+    "#51cl"
    ],
    [
     "🧠",
     "Quelle est la fonction de l'« entendement » dans le système de Kant ?",
-    "Penser et synthétiser par des concepts la multiplicité des intuitions données par la sensibilité, en produisant une connaissance objective."
+    "Penser et synthétiser par des concepts la multiplicité des intuitions données par la sensibilité, en produisant une connaissance objective.",
+    "#wt0q"
    ],
    [
     "🧠",
     "Quelles sont les trois principales idées transcendantales de la Raison ?",
-    "L'âme (unité absolue du moi), le monde (totalité absolue des phénomènes) et Dieu (condition absolue de tous les êtres)."
+    "L'âme (unité absolue du moi), le monde (totalité absolue des phénomènes) et Dieu (condition absolue de tous les êtres).",
+    "#iypc"
    ],
    [
     "🧠",
     "Quelles sont, selon Kant, les limites de la connaissance ?",
-    "La connaissance humaine est limitée au domaine de l'expérience possible."
+    "La connaissance humaine est limitée au domaine de l'expérience possible.",
+    "#hq3c"
    ],
    [
     "🧠",
     "Quelles sont, selon Kant, les trois principales facultés de l'esprit humain ?",
-    "La sensibilité, l'entendement et la raison."
+    "La sensibilité, l'entendement et la raison.",
+    "#zaui"
    ],
    [
     "🧠",
     "Quelles sont les formes « a priori » de la Sensibilité ?",
-    "L'espace et le temps."
+    "L'espace et le temps.",
+    "#6v05"
    ],
    [
     "🧠",
     "Qu'est-ce que l'« analytique transcendantale » dans la « Critique de la raison pure » de Kant ?",
-    "La section qui analyse les concepts « a priori » de l'entendement (les catégories) et leurs principes."
+    "La section qui analyse les concepts « a priori » de l'entendement (les catégories) et leurs principes.",
+    "#um7r"
    ],
    [
     "🧠",
     "Qu'est-ce que la « dialectique transcendantale » dans la « Critique de la raison pure » de Kant ?",
-    "La section qui critique l'usage incorrect de la raison et les illusions métaphysiques qu'il produit (paralogismes, antinomies, idéaux)."
+    "La section qui critique l'usage incorrect de la raison et les illusions métaphysiques qu'il produit (paralogismes, antinomies, idéaux).",
+    "#6gv0"
    ],
    [
     "🧠",
     "Qu'est-ce que l'« esthétique transcendantale » dans la « Critique de la raison pure » de Kant ?",
-    "La section qui analyse les principes « a priori » de la sensibilité, c'est-à-dire l'espace et le temps comme intuitions pures."
+    "La section qui analyse les principes « a priori » de la sensibilité, c'est-à-dire l'espace et le temps comme intuitions pures.",
+    "#otdr"
    ],
    [
     "🧠",
     "Qu'est-ce que la « révolution copernicienne » de Kant en épistémologie ?",
-    "Le renversement de l'idée selon laquelle notre connaissance se règle sur les objets : ce sont les objets qui se règlent sur les structures de notre connaissance."
+    "Le renversement de l'idée selon laquelle notre connaissance se règle sur les objets : ce sont les objets qui se règlent sur les structures de notre connaissance.",
+    "#pv58"
    ],
    [
     "🧠",
     "Qu'est-ce que le « criticisme » dans la philosophie de Kant ?",
-    "La méthode philosophique qui examine les facultés, la portée et les limites de la raison, pour échapper au dogmatisme et au scepticisme."
+    "La méthode philosophique qui examine les facultés, la portée et les limites de la raison, pour échapper au dogmatisme et au scepticisme.",
+    "#75ug"
    ],
    [
     "🧠",
     "Qu'est-ce que le « noumène » ou « chose en soi » dans la philosophie de Kant ?",
-    "La réalité qui se trouve au-delà des limites de notre connaissance, que nous ne pouvons pas expérimenter mais que nous pouvons penser."
+    "La réalité qui se trouve au-delà des limites de notre connaissance, que nous ne pouvons pas expérimenter mais que nous pouvons penser.",
+    "#mspg"
    ],
    [
     "🧠",
     "Que montre, selon Kant, l'existence des antinomies ?",
-    "Elle montre les contradictions qui surgissent lorsque la raison dépasse ses limites naturelles, et met en évidence l'échec de la métaphysique dogmatique."
+    "Elle montre les contradictions qui surgissent lorsque la raison dépasse ses limites naturelles, et met en évidence l'échec de la métaphysique dogmatique.",
+    "#01r6"
    ],
    [
     "🧠",
     "Que signifie la connaissance « a posteriori » ?",
-    "La connaissance dérivée de l'expérience sensible."
+    "La connaissance dérivée de l'expérience sensible.",
+    "#jzu2"
    ],
    [
     "🧠",
     "Que signifie la connaissance « a priori » ?",
-    "La connaissance indépendante de l'expérience, obtenue par la raison pure."
+    "La connaissance indépendante de l'expérience, obtenue par la raison pure.",
+    "#ih75"
    ],
    [
     "🧠",
     "Que veut dire Kant par « raison pratique » ?",
-    "C'est la raison qui détermine comment nous devons agir, par opposition à la « raison théorique » ou « pure » employée dans la théorie de la connaissance. Elle est le fondement de la morale."
+    "C'est la raison qui détermine comment nous devons agir, par opposition à la « raison théorique » ou « pure » employée dans la théorie de la connaissance. Elle est le fondement de la morale.",
+    "#q1vx"
    ],
    [
     "🧠",
     "Que veut dire Kant par « les pensées sans contenu sont vides, les intuitions sans concepts sont aveugles » ?",
-    "Que pour que la connaissance soit possible, l'apport de l'empirisme (intuitions sensibles) comme celui du rationalisme (concepts de l'entendement) sont indispensables."
+    "Que pour que la connaissance soit possible, l'apport de l'empirisme (intuitions sensibles) comme celui du rationalisme (concepts de l'entendement) sont indispensables.",
+    "#4ho0"
    ],
    [
     "🧠",
     "Pourquoi le criticisme de Kant est-il important du point de vue de la science actuelle ?",
-    "Parce qu'il souligne que la connaissance a des limites et qu'elle est conditionnée par les structures du sujet humain, en situant l'objectivité de la science à l'intérieur des conditions du sujet."
+    "Parce qu'il souligne que la connaissance a des limites et qu'elle est conditionnée par les structures du sujet humain, en situant l'objectivité de la science à l'intérieur des conditions du sujet.",
+    "#ybry"
    ],
    [
     "🧠",
     "Pourquoi la métaphysique traditionnelle est-elle impossible comme science selon Kant ?",
-    "Parce que ses objets (Dieu, l'âme) sont au-delà de l'expérience et ne peuvent donc pas être connus au moyen des structures de la sensibilité et de l'entendement."
+    "Parce que ses objets (Dieu, l'âme) sont au-delà de l'expérience et ne peuvent donc pas être connus au moyen des structures de la sensibilité et de l'entendement.",
+    "#021x"
    ],
    [
     "🧠",
     "Pourquoi Kant dit-il que nous ne pouvons pas connaître le noumène ?",
-    "Parce que toute notre connaissance est conditionnée par les structures de la sensibilité (espace et temps) et de l'entendement (catégories), et que celles-ci ne peuvent s'appliquer qu'à l'expérience possible."
+    "Parce que toute notre connaissance est conditionnée par les structures de la sensibilité (espace et temps) et de l'entendement (catégories), et que celles-ci ne peuvent s'appliquer qu'à l'expérience possible.",
+    "#9gq1"
    ],
    [
     "🧠",
     "Pourquoi l'Espace et le Temps sont-ils des intuitions pures « a priori » et non des concepts dérivés de l'expérience, selon Kant ?",
-    "Parce que ce sont des conditions préalables qui rendent possible toute expérience."
+    "Parce que ce sont des conditions préalables qui rendent possible toute expérience.",
+    "#tdsm"
    ],
    [
     "🧠",
     "Pourquoi, selon Kant, les jugements mathématiques sont-ils synthétiques a priori ?",
-    "Parce qu'ils élargissent la connaissance (ils sont synthétiques : « 7+5=12 », le « 12 » n'est contenu ni dans le concept de « 7 » ni dans celui de « 5 ») et n'ont pas besoin de l'expérience (ils sont a priori)."
+    "Parce qu'ils élargissent la connaissance (ils sont synthétiques : « 7+5=12 », le « 12 » n'est contenu ni dans le concept de « 7 » ni dans celui de « 5 ») et n'ont pas besoin de l'expérience (ils sont a priori).",
+    "#u08s"
    ],
    [
     "🧠",
     "Pourquoi la Raison produit-elle des « illusions transcendantales » ?",
-    "Parce qu'elle tente d'appliquer ses idées (Dieu, l'âme) au-delà des limites de l'expérience possible, en utilisant illégitimement les catégories de l'entendement."
+    "Parce qu'elle tente d'appliquer ses idées (Dieu, l'âme) au-delà des limites de l'expérience possible, en utilisant illégitimement les catégories de l'entendement.",
+    "#cktv"
    ]
   ]
  },
@@ -1180,142 +1385,170 @@ const DECKS = {
    [
     "⚖️",
     "Le rationalisme place sa confiance dans la méthode _____ pour obtenir de la connaissance.",
-    "Déductive."
+    "Déductive.",
+    "#h4hn"
    ],
    [
     "⚖️",
     "Selon Descartes, quelle est la forme de connaissance la plus fiable ?",
-    "Les idées innées, qui ne dérivent pas de l'expérience, mais que nous avons du simple fait d'exister."
+    "Les idées innées, qui ne dérivent pas de l'expérience, mais que nous avons du simple fait d'exister.",
+    "#uxgz"
    ],
    [
     "⚖️",
     "L'empirisme, quant à lui, fonde la connaissance sur la méthode _____.",
-    "Inductive."
+    "Inductive.",
+    "#6bla"
    ],
    [
     "⚖️",
     "Selon John Locke, comment est l'esprit humain à la naissance ?",
-    "Comme une « tabula rasa », une ardoise vierge, que l'expérience remplit peu à peu."
+    "Comme une « tabula rasa », une ardoise vierge, que l'expérience remplit peu à peu.",
+    "#6eiy"
    ],
    [
     "⚖️",
     "Comment Berkeley a-t-il conduit l'empirisme à sa conclusion logique, l'idéalisme subjectif ?",
-    "En soutenant que les qualités premières elles aussi (forme, taille) dépendent de la perception, et donc que « être, c'est être perçu » (« Esse est percipi »). Il n'y a pas de matière, seulement des perceptions."
+    "En soutenant que les qualités premières elles aussi (forme, taille) dépendent de la perception, et donc que « être, c'est être perçu » (« Esse est percipi »). Il n'y a pas de matière, seulement des perceptions.",
+    "#v0js"
    ],
    [
     "⚖️",
     "Comment Hume critique-t-il la notion de causalité ?",
-    "Il dit que la connexion nécessaire entre cause et effet n'est qu'une habitude psychologique : nous observons la succession constante de deux événements, mais non leur connexion logique."
+    "Il dit que la connexion nécessaire entre cause et effet n'est qu'une habitude psychologique : nous observons la succession constante de deux événements, mais non leur connexion logique.",
+    "#i63w"
    ],
    [
     "⚖️",
     "La théorie du monde des Idées de Platon peut être considérée comme précurseur du rationalisme. Pourquoi ?",
-    "Parce que la véritable réalité et la connaissance ne proviennent pas du monde sensible, mais d'une réalité intelligible que seule la raison peut saisir."
+    "Parce que la véritable réalité et la connaissance ne proviennent pas du monde sensible, mais d'une réalité intelligible que seule la raison peut saisir.",
+    "#hwub"
    ],
    [
     "⚖️",
     "Quelle dispute entre deux courants philosophiques est l'axe principal de la philosophie moderne avant Kant ?",
-    "Le dogmatisme (représenté par le rationalisme) et le scepticisme (représenté par l'empirisme, surtout par Hume)."
+    "Le dogmatisme (représenté par le rationalisme) et le scepticisme (représenté par l'empirisme, surtout par Hume).",
+    "#2id5"
    ],
    [
     "⚖️",
     "Quelle est la différence géographique entre le rationalisme et l'empirisme dans la philosophie moderne ?",
-    "Le rationalisme fut surtout un mouvement continental (France, Allemagne, Pays-Bas), et l'empirisme, britannique (Angleterre, Écosse, Irlande)."
+    "Le rationalisme fut surtout un mouvement continental (France, Allemagne, Pays-Bas), et l'empirisme, britannique (Angleterre, Écosse, Irlande).",
+    "#8wq6"
    ],
    [
     "⚖️",
     "Quel est le fondement de l'argument de Descartes « Cogito, ergo sum » (« Je pense, donc je suis ») ?",
-    "Tant que je doute, l'existence d'un sujet pensant qui doute est indéniable, et c'est la première vérité certaine de la connaissance."
+    "Tant que je doute, l'existence d'un sujet pensant qui doute est indéniable, et c'est la première vérité certaine de la connaissance.",
+    "#5pvi"
    ],
    [
     "⚖️",
     "Quelle est la position de l'empirisme dans la théorie de la connaissance face aux idées innées ?",
-    "Il nie complètement l'existence des idées innées."
+    "Il nie complètement l'existence des idées innées.",
+    "#5e5f"
    ],
    [
     "⚖️",
     "Quel grand philosophe a tenté de résoudre la polémique entre le rationalisme et l'empirisme au XVIIIe siècle ?",
-    "Emmanuel Kant."
+    "Emmanuel Kant.",
+    "#v37b"
    ],
    [
     "⚖️",
     "Quels sont les trois principaux philosophes de l'empirisme britannique ?",
-    "John Locke, George Berkeley et David Hume."
+    "John Locke, George Berkeley et David Hume.",
+    "#57uv"
    ],
    [
     "⚖️",
     "Quels sont les trois principaux philosophes du rationalisme continental ?",
-    "René Descartes, Baruch Spinoza et Gottfried Wilhelm Leibniz."
+    "René Descartes, Baruch Spinoza et Gottfried Wilhelm Leibniz.",
+    "#0hnd"
    ],
    [
     "⚖️",
     "Que sont les « idées innées » pour les rationalistes ?",
-    "Des idées qui ne proviennent pas de l'expérience, que l'être humain possède par nature, comme l'idée de perfection."
+    "Des idées qui ne proviennent pas de l'expérience, que l'être humain possède par nature, comme l'idée de perfection.",
+    "#4i0t"
    ],
    [
     "⚖️",
     "Que sont les « qualités premières » et « secondes » de Locke ?",
-    "Les qualités premières appartiennent aux objets (solidité, forme) ; les secondes, en revanche, relèvent de notre perception (couleur, saveur) et ne sont donc pas dans les objets."
+    "Les qualités premières appartiennent aux objets (solidité, forme) ; les secondes, en revanche, relèvent de notre perception (couleur, saveur) et ne sont donc pas dans les objets.",
+    "#nb4b"
    ],
    [
     "⚖️",
     "Qu'est-ce qui définit le rationalisme dans la philosophie moderne ?",
-    "Le courant philosophique qui affirme que la source principale de la connaissance est la raison et qu'il existe des idées innées."
+    "Le courant philosophique qui affirme que la source principale de la connaissance est la raison et qu'il existe des idées innées.",
+    "#kdlv"
    ],
    [
     "⚖️",
     "Qu'est-ce qui définit l'empirisme dans la philosophie moderne ?",
-    "Le courant philosophique qui affirme que la seule source de la connaissance est l'expérience sensible et que l'esprit humain est une « tabula rasa » à la naissance."
+    "Le courant philosophique qui affirme que la seule source de la connaissance est l'expérience sensible et que l'esprit humain est une « tabula rasa » à la naissance.",
+    "#vzbt"
    ],
    [
     "🧠",
     "Malin génie",
-    "Hypothèse de Descartes : peut-être un être puissant me trompe-t-il en tout."
+    "Hypothèse de Descartes : peut-être un être puissant me trompe-t-il en tout.",
+    "#v424"
    ],
    [
     "🧠",
     "Solipsisme",
-    "L'isolement du « moi » : je n'ai de certitude que de ma propre pensée."
+    "L'isolement du « moi » : je n'ai de certitude que de ma propre pensée.",
+    "#9y35"
    ],
    [
     "🧠",
     "Innéisme",
-    "Doctrine des idées innées (rationalisme)."
+    "Doctrine des idées innées (rationalisme).",
+    "#63w5"
    ],
    [
     "🧠",
     "Argument ontologique",
-    "Preuve de Dieu à partir de sa propre définition (Anselme, Descartes)."
+    "Preuve de Dieu à partir de sa propre définition (Anselme, Descartes).",
+    "#00h2"
    ],
    [
     "🧠",
     "Deus sive Natura",
-    "« Dieu, c'est-à-dire la Nature » : l'unique substance de Spinoza."
+    "« Dieu, c'est-à-dire la Nature » : l'unique substance de Spinoza.",
+    "#bqwi"
    ],
    [
     "🧠",
     "Faisceau de perceptions",
-    "Le « moi » comme simple flux de perceptions, sans substance (Hume)."
+    "Le « moi » comme simple flux de perceptions, sans substance (Hume).",
+    "#qb8x"
    ],
    [
     "🧠",
     "Phénoménisme",
-    "Nous ne connaissons que des phénomènes, non la réalité en soi (Hume)."
+    "Nous ne connaissons que des phénomènes, non la réalité en soi (Hume).",
+    "#u215"
    ],
    [
     "🧠",
     "Émotivisme",
-    "Les jugements moraux expriment des sentiments, non des faits (Hume)."
+    "Les jugements moraux expriment des sentiments, non des faits (Hume).",
+    "#54pf"
    ],
    [
     "🧠",
     "Morale par provision",
-    "Les règles de Descartes pendant qu'il doute : obéir aux lois et aux coutumes, être ferme, changer ses désirs plutôt que l'ordre du monde et consacrer sa vie à cultiver sa raison."
+    "Les règles de Descartes pendant qu'il doute : obéir aux lois et aux coutumes, être ferme, changer ses désirs plutôt que l'ordre du monde et consacrer sa vie à cultiver sa raison.",
+    "#t0pe"
    ],
    [
     "🧠",
     "Critique de la métaphysique (Hume)",
-    "Un livre qui ne raisonne ni sur les nombres ni sur des faits d'expérience ne contient que sophismes : « Jetez-le aux flammes ! »."
+    "Un livre qui ne raisonne ni sur les nombres ni sur des faits d'expérience ne contient que sophismes : « Jetez-le aux flammes ! ».",
+    "#93uy"
    ]
   ]
  },
@@ -1327,22 +1560,26 @@ const DECKS = {
    [
     "📜",
     "Historicité",
-    "La pensée est toujours située dans une époque, une société et une culture concrètes."
+    "La pensée est toujours située dans une époque, une société et une culture concrètes.",
+    "#0sfo"
    ],
    [
     "🌍",
     "Universalité",
-    "Condition des questions qui réapparaissent à des époques et dans des cultures différentes, liées aux inquiétudes fondamentales de la vie humaine."
+    "Condition des questions qui réapparaissent à des époques et dans des cultures différentes, liées aux inquiétudes fondamentales de la vie humaine.",
+    "#8g5e"
    ],
    [
     "📚",
     "Canon",
-    "Ensemble d'auteurs et d'œuvres considérés comme des « classiques » ; leur sélection n'est pas neutre."
+    "Ensemble d'auteurs et d'œuvres considérés comme des « classiques » ; leur sélection n'est pas neutre.",
+    "#hb80"
    ],
    [
     "🔁",
     "Transmission",
-    "Processus par lequel les textes et les idées sont copiés, commentés et conservés à travers des écoles et des institutions."
+    "Processus par lequel les textes et les idées sont copiés, commentés et conservés à travers des écoles et des institutions.",
+    "#yq32"
    ]
   ]
  },
@@ -1354,27 +1591,32 @@ const DECKS = {
    [
     "🧩",
     "Argument",
-    "Raisonnement qui défend une conclusion à partir de prémisses."
+    "Raisonnement qui défend une conclusion à partir de prémisses.",
+    "#aabf"
    ],
    [
     "⚠️",
     "Sophisme",
-    "Raisonnement qui paraît solide mais ne justifie pas correctement sa conclusion."
+    "Raisonnement qui paraît solide mais ne justifie pas correctement sa conclusion.",
+    "#fmp6"
    ],
    [
     "🤝",
     "Principe de charité",
-    "Règle d'interprétation : reconstruire la version la plus solide d'un texte ou d'un interlocuteur avant de le critiquer."
+    "Règle d'interprétation : reconstruire la version la plus solide d'un texte ou d'un interlocuteur avant de le critiquer.",
+    "#5dq5"
    ],
    [
     "🧭",
     "Méthode philosophique",
-    "Procédure qui organise les questions, les concepts et les arguments pour travailler un problème."
+    "Procédure qui organise les questions, les concepts et les arguments pour travailler un problème.",
+    "#vzyk"
    ],
    [
     "✍️",
     "Genre philosophique",
-    "Forme écrite ou discursive d'organiser la pensée (poème, dialogue, traité, essai…)."
+    "Forme écrite ou discursive d'organiser la pensée (poème, dialogue, traité, essai…).",
+    "#t9qo"
    ]
   ]
  },
@@ -1386,92 +1628,110 @@ const DECKS = {
    [
     "💡",
     "Idée (Forme)",
-    "Modèle éternel, immuable et universel des choses."
+    "Modèle éternel, immuable et universel des choses.",
+    "#tcle"
    ],
    [
     "🌫️",
     "Monde sensible",
-    "Celui des choses concrètes, changeantes et multiples."
+    "Celui des choses concrètes, changeantes et multiples.",
+    "#ei3h"
    ],
    [
     "✨",
     "Monde intelligible",
-    "Celui des Idées, éternelles et immuables."
+    "Celui des Idées, éternelles et immuables.",
+    "#98im"
    ],
    [
     "👁️",
     "Doxa",
-    "Opinion : connaissance du sensible."
+    "Opinion : connaissance du sensible.",
+    "#h25b"
    ],
    [
     "🔬",
     "Épistémê",
-    "Science : connaissance de l'intelligible."
+    "Science : connaissance de l'intelligible.",
+    "#pfrh"
    ],
    [
     "🪜",
     "Dialectique",
-    "La méthode qui monte des Idées jusqu'à l'Idée du Bien."
+    "La méthode qui monte des Idées jusqu'à l'Idée du Bien.",
+    "#b3d4"
    ],
    [
     "🧠",
     "Réminiscence (anamnèse)",
-    "Connaître, c'est se souvenir de ce que l'âme a déjà contemplé avant de s'incarner."
+    "Connaître, c'est se souvenir de ce que l'âme a déjà contemplé avant de s'incarner.",
+    "#1eh9"
    ],
    [
     "🎓",
     "Paideia",
-    "L'éducation comme ascension de l'âme."
+    "L'éducation comme ascension de l'âme.",
+    "#3e44"
    ],
    [
     "🌗",
     "Dualisme ontologique",
-    "La distinction entre le monde sensible et le monde intelligible."
+    "La distinction entre le monde sensible et le monde intelligible.",
+    "#2dgq"
    ],
    [
     "👤",
     "Dualisme anthropologique",
-    "L'être humain comme âme immortelle unie à un corps mortel."
+    "L'être humain comme âme immortelle unie à un corps mortel.",
+    "#s57v"
    ],
    [
     "👑",
     "Roi-philosophe",
-    "Seuls doivent gouverner ceux qui connaissent l'Idée du Bien."
+    "Seuls doivent gouverner ceux qui connaissent l'Idée du Bien.",
+    "#hcd4"
    ],
    [
     "🛠️",
     "Démiurge",
-    "L'artisan divin du Timée : bon et sans envie, il ordonne la matière chaotique en imitant les Idées. Il ne crée pas à partir de rien."
+    "L'artisan divin du Timée : bon et sans envie, il ordonne la matière chaotique en imitant les Idées. Il ne crée pas à partir de rien.",
+    "#0wu9"
    ],
    [
     "🌀",
     "Du chaos au cosmos",
-    "L'univers résulte de trois éléments : le démiurge, les Idées (modèle) et la matière éternelle. Il est imparfait parce que la matière résiste à être façonnée."
+    "L'univers résulte de trois éléments : le démiurge, les Idées (modèle) et la matière éternelle. Il est imparfait parce que la matière résiste à être façonnée.",
+    "#qrr3"
    ],
    [
     "💫",
     "Âme du monde",
-    "Ce qui se meut est mû par une âme ; comme l'univers se meut, il a une âme. Le démiurge la crée en premier : cause du mouvement régulier et circulaire des astres."
+    "Ce qui se meut est mû par une âme ; comme l'univers se meut, il a une âme. Le démiurge la crée en premier : cause du mouvement régulier et circulaire des astres.",
+    "#vgym"
    ],
    [
     "🎯",
     "Vision téléologique",
-    "Comprendre une chose, c'est comprendre sa finalité : le monde est comme il est parce que c'est mieux ainsi. L'Idée de Bien est la cause finale de tout."
+    "Comprendre une chose, c'est comprendre sa finalité : le monde est comme il est parce que c'est mieux ainsi. L'Idée de Bien est la cause finale de tout.",
+    "#orip"
    ],
    [
     "📐",
     "Un monde mathématique",
-    "L'univers est sphérique et les astres tournent en cercle, les figures les plus parfaites ; les quatre éléments sont faits de polyèdres réguliers. Influence pythagoricienne."
+    "L'univers est sphérique et les astres tournent en cercle, les figures les plus parfaites ; les quatre éléments sont faits de polyèdres réguliers. Influence pythagoricienne.",
+    "#1xjb"
    ],
    [
     "📖",
     "Cosmogonie : un récit vraisemblable",
-    "Du monde sensible, on ne peut tenir qu'un « mythe probable » ; la connaissance certaine n'est que celle des Idées."
+    "Du monde sensible, on ne peut tenir qu'un « mythe probable » ; la connaissance certaine n'est que celle des Idées.",
+    "#3ity"
    ],
    [
     "🔗",
     "Aristote face à Platon",
-    "Tous deux : la science connaît des formes universelles. Platon : les Formes existent séparées, dans le monde intelligible. Aristote : les formes sont immanentes, elles sont dans les choses, avec la matière."
+    "Tous deux : la science connaît des formes universelles. Platon : les Formes existent séparées, dans le monde intelligible. Aristote : les formes sont immanentes, elles sont dans les choses, avec la matière.",
+    "#5h0p"
    ]
   ]
  },
@@ -1483,92 +1743,110 @@ const DECKS = {
    [
     "🧍",
     "Substance",
-    "Ce qui existe par soi-même : un individu concret, composé de matière et de forme."
+    "Ce qui existe par soi-même : un individu concret, composé de matière et de forme.",
+    "#wlvk"
    ],
    [
     "🧱",
     "Hylémorphisme",
-    "Doctrine aristotélicienne : toute substance est matière + forme."
+    "Doctrine aristotélicienne : toute substance est matière + forme.",
+    "#rljd"
    ],
    [
     "🪨",
     "Matière",
-    "Ce dont une chose est faite : le bronze d'une statue."
+    "Ce dont une chose est faite : le bronze d'une statue.",
+    "#n2zw"
    ],
    [
     "🗿",
     "Forme",
-    "Ce qui fait qu'une chose est ce qu'elle est : la figure de la statue, qui n'existe pas sans le bronze."
+    "Ce qui fait qu'une chose est ce qu'elle est : la figure de la statue, qui n'existe pas sans le bronze.",
+    "#m642"
    ],
    [
     "🌱",
     "Acte et puissance",
-    "La puissance est la possibilité d'être ; l'acte, sa réalisation. Le changement est le passage de l'une à l'autre."
+    "La puissance est la possibilité d'être ; l'acte, sa réalisation. Le changement est le passage de l'une à l'autre.",
+    "#vgf6"
    ],
    [
     "4️⃣",
     "Les quatre causes",
-    "Matérielle (de quoi c'est fait), formelle (sa structure), efficiente (ce qui le produit) et finale (en vue de quoi)."
+    "Matérielle (de quoi c'est fait), formelle (sa structure), efficiente (ce qui le produit) et finale (en vue de quoi).",
+    "#d0bd"
    ],
    [
     "⚙️",
     "Moteur immobile",
-    "Premier principe du mouvement : acte pur qui, sans se mouvoir, attire tout le reste comme cause finale."
+    "Premier principe du mouvement : acte pur qui, sans se mouvoir, attire tout le reste comme cause finale.",
+    "#e5fw"
    ],
    [
     "🫀",
     "Âme (psyché)",
-    "Forme du corps vivant : ce qui le fait être ce qu'il est. Elle ne peut exister sans le corps."
+    "Forme du corps vivant : ce qui le fait être ce qu'il est. Elle ne peut exister sans le corps.",
+    "#wo7q"
    ],
    [
     "🔍",
     "Abstraction",
-    "Connaître, c'est abstraire l'universel à partir de ce que saisissent les sens, non se souvenir."
+    "Connaître, c'est abstraire l'universel à partir de ce que saisissent les sens, non se souvenir.",
+    "#3jso"
    ],
    [
     "🎯",
     "Eudaimonia",
-    "Fin ultime qu'on recherche pour elle-même : la vie pleine, accomplie selon la vertu."
+    "Fin ultime qu'on recherche pour elle-même : la vie pleine, accomplie selon la vertu.",
+    "#bql5"
    ],
    [
     "🔁",
     "Vertus éthiques",
-    "Habitudes qui orientent les passions et les actions vers le bien ; elles s'acquièrent par la répétition."
+    "Habitudes qui orientent les passions et les actions vers le bien ; elles s'acquièrent par la répétition.",
+    "#bmj4"
    ],
    [
     "🧠",
     "Vertus dianoétiques",
-    "Perfections de l'entendement, comme la sagesse et la prudence ; elles s'acquièrent par l'enseignement."
+    "Perfections de l'entendement, comme la sagesse et la prudence ; elles s'acquièrent par l'enseignement.",
+    "#z92v"
    ],
    [
     "⚖️",
     "Juste milieu",
-    "La vertu éthique se situe entre deux vices : le courage, entre la lâcheté (défaut) et la témérité (excès)."
+    "La vertu éthique se situe entre deux vices : le courage, entre la lâcheté (défaut) et la témérité (excès).",
+    "#oqhr"
    ],
    [
     "🤔",
     "Prudence",
-    "Vertu qui délibère sur ce qui convient dans chaque cas et fixe le juste milieu."
+    "Vertu qui délibère sur ce qui convient dans chaque cas et fixe le juste milieu.",
+    "#1d5s"
    ],
    [
     "🐝",
     "Zoon politikon",
-    "« Animal politique » : l'être humain ne vit pleinement qu'en communauté ; hors d'elle, il serait une bête ou un dieu."
+    "« Animal politique » : l'être humain ne vit pleinement qu'en communauté ; hors d'elle, il serait une bête ou un dieu.",
+    "#mgtc"
    ],
    [
     "🏛️",
     "Bien commun",
-    "Critère des régimes : sont justes ceux qui gouvernent pour le bien commun et dégénérés ceux qui cherchent l'intérêt propre."
+    "Critère des régimes : sont justes ceux qui gouvernent pour le bien commun et dégénérés ceux qui cherchent l'intérêt propre.",
+    "#5012"
    ],
    [
     "🧭",
     "Le meilleur régime",
-    "Celui qui s'adapte à chaque peuple en évitant les extrêmes ; la classe moyenne est la base de la stabilité."
+    "Celui qui s'adapte à chaque peuple en évitant les extrêmes ; la classe moyenne est la base de la stabilité.",
+    "#0pwq"
    ],
    [
     "👀",
     "Face à Platon",
-    "Il rejette le dualisme de son maître : il part de l'observation du réel, non d'un monde d'Idées séparé."
+    "Il rejette le dualisme de son maître : il part de l'observation du réel, non d'un monde d'Idées séparé.",
+    "#mcgq"
    ]
   ]
  },
@@ -1580,57 +1858,68 @@ const DECKS = {
    [
     "🧠",
     "Psyché",
-    "Âme ; principe de vie et de connaissance."
+    "Âme ; principe de vie et de connaissance.",
+    "#s434"
    ],
    [
     "🔄",
     "Tournant anthropologique",
-    "Basculement de la philosophie du cosmos vers l'être humain."
+    "Basculement de la philosophie du cosmos vers l'être humain.",
+    "#otuq"
    ],
    [
     "🤰",
     "Maïeutique",
-    "Méthode socratique pour « accoucher » de la vérité au moyen de questions."
+    "Méthode socratique pour « accoucher » de la vérité au moyen de questions.",
+    "#gkkn"
    ],
    [
     "💡",
     "Intellectualisme moral",
-    "Doctrine selon laquelle la vertu est connaissance."
+    "Doctrine selon laquelle la vertu est connaissance.",
+    "#2aei"
    ],
    [
     "👥",
     "Dualisme",
-    "Conception qui sépare l'âme et le corps."
+    "Conception qui sépare l'âme et le corps.",
+    "#0plr"
    ],
    [
     "🧱",
     "Hylémorphisme",
-    "Doctrine aristotélicienne : toute substance est matière + forme."
+    "Doctrine aristotélicienne : toute substance est matière + forme.",
+    "#rljd"
    ],
    [
     "🔁",
     "Réminiscence",
-    "Connaître, c'est se souvenir de ce que l'âme savait déjà."
+    "Connaître, c'est se souvenir de ce que l'âme savait déjà.",
+    "#2vph"
    ],
    [
     "♻️",
     "Métempsycose",
-    "Transmigration de l'âme d'un corps à un autre."
+    "Transmigration de l'âme d'un corps à un autre.",
+    "#n39o"
    ],
    [
     "🌱",
     "Acte et puissance",
-    "La puissance est la possibilité d'être ; l'acte, sa réalisation. Le changement est le passage de l'une à l'autre."
+    "La puissance est la possibilité d'être ; l'acte, sa réalisation. Le changement est le passage de l'une à l'autre.",
+    "#vgf6"
    ],
    [
     "4️⃣",
     "Les quatre causes",
-    "Matérielle (de quoi c'est fait), formelle (sa structure), efficiente (ce qui le produit) et finale (en vue de quoi)."
+    "Matérielle (de quoi c'est fait), formelle (sa structure), efficiente (ce qui le produit) et finale (en vue de quoi).",
+    "#d0bd"
    ],
    [
     "⚙️",
     "Moteur immobile",
-    "Premier principe du mouvement : acte pur qui, sans se mouvoir, attire tout le reste comme cause finale."
+    "Premier principe du mouvement : acte pur qui, sans se mouvoir, attire tout le reste comme cause finale.",
+    "#e5fw"
    ]
   ]
  },
@@ -1642,42 +1931,50 @@ const DECKS = {
    [
     "⚖️",
     "Éthique",
-    "Réflexion rationnelle sur le bien et la vie bonne."
+    "Réflexion rationnelle sur le bien et la vie bonne.",
+    "#g2sr"
    ],
    [
     "🏆",
     "Arétè",
-    "Vertu ; excellence dans l'accomplissement de sa fonction propre."
+    "Vertu ; excellence dans l'accomplissement de sa fonction propre.",
+    "#hq5y"
    ],
    [
     "💡",
     "Intellectualisme moral",
-    "La vertu est connaissance ; le mal est ignorance."
+    "La vertu est connaissance ; le mal est ignorance.",
+    "#2aei"
    ],
    [
     "😊",
     "Eudaimonia",
-    "Bonheur plein, fin ultime de l'être humain."
+    "Bonheur plein, fin ultime de l'être humain.",
+    "#bql5"
    ],
    [
     "🧠",
     "Vertus dianoétiques",
-    "Perfections de l'entendement (sagesse, prudence)."
+    "Perfections de l'entendement (sagesse, prudence).",
+    "#z92v"
    ],
    [
     "🔁",
     "Vertus éthiques",
-    "Habitudes morales acquises par la répétition."
+    "Habitudes morales acquises par la répétition.",
+    "#bmj4"
    ],
    [
     "⚖️",
     "Juste milieu",
-    "Point intermédiaire entre deux vices (excès et défaut)."
+    "Point intermédiaire entre deux vices (excès et défaut).",
+    "#oqhr"
    ],
    [
     "🤔",
     "Prudence",
-    "Vertu qui délibère sur ce qui convient dans chaque cas."
+    "Vertu qui délibère sur ce qui convient dans chaque cas.",
+    "#1d5s"
    ]
   ]
  },
@@ -1689,57 +1986,68 @@ const DECKS = {
    [
     "🏛️",
     "Polis",
-    "Cité-État grecque ; communauté politique."
+    "Cité-État grecque ; communauté politique.",
+    "#37yk"
    ],
    [
     "🌈",
     "Utopie",
-    "Cité idéale qui n'existe nulle part."
+    "Cité idéale qui n'existe nulle part.",
+    "#ajk9"
    ],
    [
     "👑",
     "Roi-philosophe",
-    "Gouvernant qui connaît l'Idée du Bien."
+    "Gouvernant qui connaît l'Idée du Bien.",
+    "#hcd4"
    ],
    [
     "🐝",
     "Zoon politikon",
-    "« Animal politique » : l'être humain est social par nature."
+    "« Animal politique » : l'être humain est social par nature.",
+    "#mgtc"
    ],
    [
     "👤",
     "Monarchie",
-    "Gouvernement juste d'un seul."
+    "Gouvernement juste d'un seul.",
+    "#ais2"
    ],
    [
     "🏅",
     "Aristocratie",
-    "Gouvernement juste des meilleurs."
+    "Gouvernement juste des meilleurs.",
+    "#3n28"
    ],
    [
     "👥",
     "La République",
-    "Gouvernement juste du grand nombre."
+    "Gouvernement juste du grand nombre.",
+    "#vqab"
    ],
    [
     "⛓️",
     "Tyrannie",
-    "Dégénérescence de la monarchie : gouvernement dans l'intérêt propre."
+    "Dégénérescence de la monarchie : gouvernement dans l'intérêt propre.",
+    "#jtu9"
    ],
    [
     "🎭",
     "Démagogie",
-    "Flatter le peuple pour son propre pouvoir. C'est le nom que les manuels donnent souvent à la dégénérescence de la république, qu'Aristote appelle « démocratie »."
+    "Flatter le peuple pour son propre pouvoir. C'est le nom que les manuels donnent souvent à la dégénérescence de la république, qu'Aristote appelle « démocratie ».",
+    "#u9ex"
    ],
    [
     "🗳️",
     "Ostracisme",
-    "Exil politique décidé par vote populaire."
+    "Exil politique décidé par vote populaire.",
+    "#idw9"
    ],
    [
     "⚖️",
     "Classe moyenne",
-    "La base de la stabilité politique (Aristote)."
+    "La base de la stabilité politique (Aristote).",
+    "#88kt"
    ]
   ]
  },
@@ -1751,57 +2059,68 @@ const DECKS = {
    [
     "🏛️",
     "Hellénisme",
-    "Époque postérieure à Alexandre : de la polis à l'empire."
+    "Époque postérieure à Alexandre : de la polis à l'empire.",
+    "#334t"
    ],
    [
     "🪨",
     "Autarcie",
-    "Autosuffisance ; ne dépendre de rien d'extérieur."
+    "Autosuffisance ; ne dépendre de rien d'extérieur.",
+    "#k7ge"
    ],
    [
     "🔥",
     "Logos",
-    "Raison divine qui ordonne l'univers (stoïcisme)."
+    "Raison divine qui ordonne l'univers (stoïcisme).",
+    "#ogvf"
    ],
    [
     "😐",
     "Apathie",
-    "Absence de passions qui troublent l'âme."
+    "Absence de passions qui troublent l'âme.",
+    "#k7mn"
    ],
    [
     "😌",
     "Ataraxie",
-    "Paix intérieure, imperturbabilité de l'âme."
+    "Paix intérieure, imperturbabilité de l'âme.",
+    "#q3ao"
    ],
    [
     "🩹",
     "Aponie",
-    "Absence de douleur dans le corps (épicurisme)."
+    "Absence de douleur dans le corps (épicurisme).",
+    "#ylab"
    ],
    [
     "💊",
     "Tétrapharmakos",
-    "Quadruple remède d'Épicure contre les peurs."
+    "Quadruple remède d'Épicure contre les peurs.",
+    "#ysho"
    ],
    [
     "⏸️",
     "Épochè",
-    "Suspension du jugement (scepticisme)."
+    "Suspension du jugement (scepticisme).",
+    "#5qro"
    ],
    [
     "🌍",
     "Cosmopolitisme",
-    "Citoyenneté universelle : nous sommes tous citoyens du monde."
+    "Citoyenneté universelle : nous sommes tous citoyens du monde.",
+    "#0ibe"
    ],
    [
     "🙈",
     "Lathe biosas",
-    "« Vis caché » : l'idéal épicurien de s'écarter de la vie publique."
+    "« Vis caché » : l'idéal épicurien de s'écarter de la vie publique.",
+    "#j1s4"
    ],
    [
     "🗣️",
     "Koinè",
-    "La langue grecque commune de l'hellénisme."
+    "La langue grecque commune de l'hellénisme.",
+    "#0kon"
    ]
   ]
  },
@@ -1813,52 +2132,62 @@ const DECKS = {
    [
     "⛪",
     "Patristique",
-    "Philosophie des Pères de l'Église (IIe-VIIIe siècles)."
+    "Philosophie des Pères de l'Église (IIe-VIIIe siècles).",
+    "#64hn"
    ],
    [
     "🏫",
     "Scolastique",
-    "Philosophie des universités médiévales (IXe-XIVe siècles)."
+    "Philosophie des universités médiévales (IXe-XIVe siècles).",
+    "#s5bm"
    ],
    [
     "🏷️",
     "Universaux",
-    "Concepts généraux (humanité, blancheur…)."
+    "Concepts généraux (humanité, blancheur…).",
+    "#tb2i"
    ],
    [
     "🔤",
     "Nominalisme",
-    "Les universaux ne sont que des noms ; ce sont les individus qui existent."
+    "Les universaux ne sont que des noms ; ce sont les individus qui existent.",
+    "#u5zn"
    ],
    [
     "🧍",
     "Microcosme",
-    "L'être humain comme « petit monde » qui reflète le cosmos."
+    "L'être humain comme « petit monde » qui reflète le cosmos.",
+    "#l30f"
    ],
    [
     "🌌",
     "Macrocosme",
-    "L'univers comme totalité ordonnée et créée par Dieu."
+    "L'univers comme totalité ordonnée et créée par Dieu.",
+    "#c05j"
    ],
    [
     "🕯️",
     "Néoplatonisme",
-    "Réinterprétation de Platon qui unit philosophie et expérience religieuse (Plotin)."
+    "Réinterprétation de Platon qui unit philosophie et expérience religieuse (Plotin).",
+    "#sbvl"
    ],
    [
     "🔄",
     "Conversion",
-    "Retournement de l'âme vers Dieu, vers l'intérieur (Augustin)."
+    "Retournement de l'âme vers Dieu, vers l'intérieur (Augustin).",
+    "#95ih"
    ],
    [
     "🏠",
     "Intériorité",
-    "La vérité habite à l'intérieur de l'être humain."
+    "La vérité habite à l'intérieur de l'être humain.",
+    "#d3y5"
    ],
    [
     "❤️",
     "Aime et fais ce que tu veux",
-    "Si l'amour guide la volonté, ce que l'on fait est bon (Augustin)."
+    "Si l'amour guide la volonté, ce que l'on fait est bon (Augustin).",
+    "#93og"
    ]
   ]
  },
@@ -1870,47 +2199,56 @@ const DECKS = {
    [
     "🌱",
     "Création",
-    "Dieu fait le monde à partir du néant, librement."
+    "Dieu fait le monde à partir du néant, librement.",
+    "#qgir"
    ],
    [
     "💧",
     "Émanation",
-    "Le monde surgit par un débordement nécessaire de l'Un."
+    "Le monde surgit par un débordement nécessaire de l'Un.",
+    "#kara"
    ],
    [
     "💡",
     "Illumination",
-    "Dieu illumine l'âme pour qu'elle connaisse la vérité (Augustin)."
+    "Dieu illumine l'âme pour qu'elle connaisse la vérité (Augustin).",
+    "#0u11"
    ],
    [
     "🛤️",
     "Cinq voies",
-    "Preuves a posteriori de l'existence de Dieu (Thomas)."
+    "Preuves a posteriori de l'existence de Dieu (Thomas).",
+    "#5ttg"
    ],
    [
     "🪒",
     "Rasoir d'Ockham",
-    "Ne pas multiplier les êtres sans nécessité."
+    "Ne pas multiplier les êtres sans nécessité.",
+    "#ci2i"
    ],
    [
     "🙏",
     "Vérité surnaturelle",
-    "Connue uniquement par révélation divine."
+    "Connue uniquement par révélation divine.",
+    "#sver"
    ],
    [
     "🧠",
     "Vérité naturelle",
-    "Accessible à la raison, à la portée de tous."
+    "Accessible à la raison, à la portée de tous.",
+    "#vlc6"
    ],
    [
     "📜",
     "Loi naturelle",
-    "La loi morale que la raison découvre dans la nature humaine (Thomas)."
+    "La loi morale que la raison découvre dans la nature humaine (Thomas).",
+    "#g8zc"
    ],
    [
     "🎓",
     "Trivium et quadrivium",
-    "Les sept arts libéraux : grammaire, rhétorique et dialectique ; arithmétique, géométrie, musique et astronomie."
+    "Les sept arts libéraux : grammaire, rhétorique et dialectique ; arithmétique, géométrie, musique et astronomie.",
+    "#mcvr"
    ]
   ]
  },
@@ -1922,42 +2260,50 @@ const DECKS = {
    [
     "🧍",
     "Humanisme",
-    "Valorisation de la dignité et du potentiel de l'individu."
+    "Valorisation de la dignité et du potentiel de l'individu.",
+    "#f4w2"
    ],
    [
     "🎯",
     "Anthropocentrisme",
-    "L'être humain comme centre de la réflexion."
+    "L'être humain comme centre de la réflexion.",
+    "#x1cg"
    ],
    [
     "☀️",
     "Héliocentrisme",
-    "Le Soleil est le centre ; la Terre tourne autour de lui."
+    "Le Soleil est le centre ; la Terre tourne autour de lui.",
+    "#caje"
    ],
    [
     "⚙️",
     "Mécanisme",
-    "La nature comme machine régie par des lois physiques."
+    "La nature comme machine régie par des lois physiques.",
+    "#ygen"
    ],
    [
     "🔬",
     "Positivisme",
-    "Seul est connaissance ce qui est vérifiable empiriquement."
+    "Seul est connaissance ce qui est vérifiable empiriquement.",
+    "#lmqj"
    ],
    [
     "🏛️",
     "Sécularisation",
-    "Processus par lequel la culture s'émancipe de la religion."
+    "Processus par lequel la culture s'émancipe de la religion.",
+    "#hxor"
    ],
    [
     "👑",
     "Dignitas hominis",
-    "La dignité de l'être humain, centre de l'humanisme de la Renaissance."
+    "La dignité de l'être humain, centre de l'humanisme de la Renaissance.",
+    "#37zh"
    ],
    [
     "🦁",
     "Virtù",
-    "L'habileté et la détermination du gouvernant (Machiavel)."
+    "L'habileté et la détermination du gouvernant (Machiavel).",
+    "#0nwt"
    ]
   ]
  },
@@ -1969,47 +2315,56 @@ const DECKS = {
    [
     "🧱",
     "Substance",
-    "Ce qui existe par soi-même, sans avoir besoin d'autre chose."
+    "Ce qui existe par soi-même, sans avoir besoin d'autre chose.",
+    "#wlvk"
    ],
    [
     "🧠",
     "Res cogitans",
-    "Substance pensante (l'âme) chez Descartes."
+    "Substance pensante (l'âme) chez Descartes.",
+    "#7lmh"
    ],
    [
     "📦",
     "Res extensa",
-    "Substance matérielle (le corps) chez Descartes."
+    "Substance matérielle (le corps) chez Descartes.",
+    "#mezd"
    ],
    [
     "👥",
     "Dualisme",
-    "Deux substances : l'âme et le corps."
+    "Deux substances : l'âme et le corps.",
+    "#0plr"
    ],
    [
     "🧱",
     "Matérialisme",
-    "Seule existe la matière."
+    "Seule existe la matière.",
+    "#ues0"
    ],
    [
     "⛓️",
     "Déterminisme",
-    "Tout acte est nécessairement causé par ce qui précède."
+    "Tout acte est nécessairement causé par ce qui précède.",
+    "#2nef"
    ],
    [
     "🤖",
     "Homme-machine",
-    "L'être humain comme automate complexe (La Mettrie)."
+    "L'être humain comme automate complexe (La Mettrie).",
+    "#fxyl"
    ],
    [
     "🔮",
     "Monades",
-    "Les substances simples et indivisibles de Leibniz."
+    "Les substances simples et indivisibles de Leibniz.",
+    "#vsf4"
    ],
    [
     "🤝",
     "Occasionnalisme",
-    "Dieu intervient à chaque occasion pour coordonner l'âme et le corps (Malebranche)."
+    "Dieu intervient à chaque occasion pour coordonner l'âme et le corps (Malebranche).",
+    "#5gv6"
    ]
   ]
  },
@@ -2021,37 +2376,44 @@ const DECKS = {
    [
     "📜",
     "Contrat social",
-    "Accord par lequel les individus créent l'État."
+    "Accord par lequel les individus créent l'État.",
+    "#50hs"
    ],
    [
     "🌲",
     "État de nature",
-    "Situation hypothétique antérieure à l'État."
+    "Situation hypothétique antérieure à l'État.",
+    "#u9kr"
    ],
    [
     "🐋",
     "Léviathan",
-    "Le souverain absolu de Hobbes."
+    "Le souverain absolu de Hobbes.",
+    "#e4hx"
    ],
    [
     "🛡️",
     "Droits naturels",
-    "Vie, liberté et propriété (Locke)."
+    "Vie, liberté et propriété (Locke).",
+    "#jmhb"
    ],
    [
     "👥",
     "Volonté générale",
-    "L'intérêt commun, non la somme des intérêts (Rousseau)."
+    "L'intérêt commun, non la somme des intérêts (Rousseau).",
+    "#b70u"
    ],
    [
     "⚖️",
     "État de droit",
-    "Tous, y compris les gouvernants, soumis à la loi."
+    "Tous, y compris les gouvernants, soumis à la loi.",
+    "#a4w0"
    ],
    [
     "🚔",
     "Coercition",
-    "Usage de la force de l'État pour faire respecter les lois."
+    "Usage de la force de l'État pour faire respecter les lois.",
+    "#8h95"
    ]
   ]
  },
@@ -2063,37 +2425,44 @@ const DECKS = {
    [
     "🕊️",
     "Libéralisme",
-    "Primauté de l'individu et de ses droits ; État neutre."
+    "Primauté de l'individu et de ses droits ; État neutre.",
+    "#9ihq"
    ],
    [
     "⚖️",
     "Utilitarisme",
-    "La morale se mesure à l'utilité et au bonheur produit."
+    "La morale se mesure à l'utilité et au bonheur produit.",
+    "#1xtb"
    ],
    [
     "😊",
     "Principe du plus grand bonheur",
-    "Le plus grand bonheur pour le plus grand nombre (Mill)."
+    "Le plus grand bonheur pour le plus grand nombre (Mill).",
+    "#g5e1"
    ],
    [
     "🤲",
     "Main invisible",
-    "Le marché harmonise les égoïsmes (Smith)."
+    "Le marché harmonise les égoïsmes (Smith).",
+    "#t283"
    ],
    [
     "🏠",
     "Propriété privée",
-    "Droit naturel et base du capitalisme."
+    "Droit naturel et base du capitalisme.",
+    "#v2i8"
    ],
    [
     "🐺",
     "Darwinisme social",
-    "Justification de la suprématie des uns sur les autres."
+    "Justification de la suprématie des uns sur les autres.",
+    "#midx"
    ],
    [
     "🤝",
     "Coopération",
-    "Clé du succès évolutif selon Wilson et Azurmendi."
+    "Clé du succès évolutif selon Wilson et Azurmendi.",
+    "#35tf"
    ]
   ]
  },
@@ -2105,32 +2474,38 @@ const DECKS = {
    [
     "💡",
     "Lumières",
-    "Mouvement du XVIIIe siècle qui fait confiance à la raison pour émanciper."
+    "Mouvement du XVIIIe siècle qui fait confiance à la raison pour émanciper.",
+    "#v3uo"
    ],
    [
     "🧠",
     "Sapere aude",
-    "« Ose savoir » : pense par toi-même (Kant)."
+    "« Ose savoir » : pense par toi-même (Kant).",
+    "#dduw"
    ],
    [
     "🕰️",
     "Déisme",
-    "Religion rationnelle sans dogmes ni miracles."
+    "Religion rationnelle sans dogmes ni miracles.",
+    "#lhj2"
    ],
    [
     "🛡️",
     "Droits naturels",
-    "Droits que l'on a en naissant, antérieurs à l'État."
+    "Droits que l'on a en naissant, antérieurs à l'État.",
+    "#jmhb"
    ],
    [
     "🗳️",
     "Citoyen",
-    "Celui qui participe au pouvoir et le légitime (par opposition au sujet)."
+    "Celui qui participe au pouvoir et le légitime (par opposition au sujet).",
+    "#5hjn"
    ],
    [
     "🚫",
     "Dogmatisme",
-    "Accepter des vérités sans les soumettre à la critique."
+    "Accepter des vérités sans les soumettre à la critique.",
+    "#kuo9"
    ]
   ]
  },
@@ -2142,37 +2517,44 @@ const DECKS = {
    [
     "📏",
     "Éthique déontologique",
-    "Elle juge d'après le devoir, non d'après les conséquences."
+    "Elle juge d'après le devoir, non d'après les conséquences.",
+    "#bc5z"
    ],
    [
     "🎯",
     "Éthique téléologique",
-    "Elle juge d'après les fins ou les conséquences."
+    "Elle juge d'après les fins ou les conséquences.",
+    "#nyuv"
    ],
    [
     "😊",
     "Principe d'utilité",
-    "Le plus grand bonheur du plus grand nombre."
+    "Le plus grand bonheur du plus grand nombre.",
+    "#xtd1"
    ],
    [
     "🧮",
     "Calcul hédonique",
-    "Méthode de Bentham pour mesurer plaisir et douleur."
+    "Méthode de Bentham pour mesurer plaisir et douleur.",
+    "#kynb"
    ],
    [
     "📜",
     "Impératif catégorique",
-    "Commandement moral universel et inconditionnel (Kant)."
+    "Commandement moral universel et inconditionnel (Kant).",
+    "#fzwd"
    ],
    [
     "📐",
     "Éthique formelle",
-    "Il ne dit pas quoi faire, mais la forme de la norme."
+    "Il ne dit pas quoi faire, mais la forme de la norme.",
+    "#7o3q"
    ],
    [
     "❤️",
     "Bonne volonté",
-    "La seule chose bonne sans restriction (Kant)."
+    "La seule chose bonne sans restriction (Kant).",
+    "#f415"
    ]
   ]
  },
@@ -2184,47 +2566,56 @@ const DECKS = {
    [
     "🎭",
     "Idéologie",
-    "Fausse conscience qui masque l'exploitation (Marx)."
+    "Fausse conscience qui masque l'exploitation (Marx).",
+    "#mm6c"
    ],
    [
     "⛓️",
     "Aliénation",
-    "Perte du contrôle sur le travail et son produit."
+    "Perte du contrôle sur le travail et son produit.",
+    "#hoq6"
    ],
    [
     "💰",
     "Plus-value",
-    "Valeur que le travailleur produit et ne reçoit pas."
+    "Valeur que le travailleur produit et ne reçoit pas.",
+    "#34t2"
    ],
    [
     "🕳️",
     "Nihilisme",
-    "Vide de sens lorsque les valeurs s'effondrent (Nietzsche)."
+    "Vide de sens lorsque les valeurs s'effondrent (Nietzsche).",
+    "#dld1"
    ],
    [
     "🦸",
     "Surhomme",
-    "Celui qui crée ses propres valeurs."
+    "Celui qui crée ses propres valeurs.",
+    "#gfy7"
    ],
    [
     "💪",
     "Volonté de puissance",
-    "Élan pour se dépasser et s'affirmer."
+    "Élan pour se dépasser et s'affirmer.",
+    "#45jh"
    ],
    [
     "🌊",
     "Inconscient",
-    "Désirs et conflits refoulés qui nous gouvernent."
+    "Désirs et conflits refoulés qui nous gouvernent.",
+    "#af7b"
    ],
    [
     "🧠",
     "Ça / Moi / Surmoi",
-    "Instincts / raison / normes morales (Freud)."
+    "Instincts / raison / normes morales (Freud).",
+    "#j6ua"
    ],
    [
     "🛠️",
     "Transformer le monde",
-    "« Les philosophes n'ont fait qu'interpréter le monde de différentes manières ; ce qui importe, c'est de le transformer » (Marx, Thèses sur Feuerbach)."
+    "« Les philosophes n'ont fait qu'interpréter le monde de différentes manières ; ce qui importe, c'est de le transformer » (Marx, Thèses sur Feuerbach).",
+    "#a850"
    ]
   ]
  },
@@ -2236,52 +2627,62 @@ const DECKS = {
    [
     "🏭",
     "Matérialisme historique",
-    "L'économie détermine la société (Marx)."
+    "L'économie détermine la société (Marx).",
+    "#ou2u"
    ],
    [
     "⚙️",
     "Raison instrumentale",
-    "Rationalité centrée sur l'efficacité, non sur les fins."
+    "Rationalité centrée sur l'efficacité, non sur les fins.",
+    "#v4rh"
    ],
    [
     "📺",
     "Industrie culturelle",
-    "Culture de masse qui engendre le conformisme."
+    "Culture de masse qui engendre le conformisme.",
+    "#o330"
    ],
    [
     "🔧",
     "Ingénierie sociale par petites touches",
-    "Réformes graduelles et expérimentales (Popper)."
+    "Réformes graduelles et expérimentales (Popper).",
+    "#aktv"
    ],
    [
     "💬",
     "Agir communicationnel",
-    "Dialogue orienté vers l'entente (Habermas)."
+    "Dialogue orienté vers l'entente (Habermas).",
+    "#733f"
    ],
    [
     "🙈",
     "Voile d'ignorance",
-    "Choisir sans savoir quelle position nous occuperons (Rawls)."
+    "Choisir sans savoir quelle position nous occuperons (Rawls).",
+    "#duov"
    ],
    [
     "📈",
     "Maximin",
-    "Maximiser la situation du plus défavorisé."
+    "Maximiser la situation du plus défavorisé.",
+    "#94to"
    ],
    [
     "👁️",
     "Être et apparaître coïncident",
-    "Est réel ce qui apparaît et que d'autres voient avec nous dans un monde commun (Arendt)."
+    "Est réel ce qui apparaît et que d'autres voient avec nous dans un monde commun (Arendt).",
+    "#9qyv"
    ],
    [
     "💭",
     "Penser et connaître",
-    "Connaître cherche la vérité ; penser cherche le sens, dans un dialogue silencieux avec soi-même (Arendt)."
+    "Connaître cherche la vérité ; penser cherche le sens, dans un dialogue silencieux avec soi-même (Arendt).",
+    "#mjfs"
    ],
    [
     "🏗️",
     "Travail, œuvre et action",
-    "Les trois activités de la vita activa : entretenir la vie, fabriquer un monde et agir avec les autres (Arendt)."
+    "Les trois activités de la vita activa : entretenir la vie, fabriquer un monde et agir avec les autres (Arendt).",
+    "#eodw"
    ]
   ]
  },
@@ -2293,42 +2694,50 @@ const DECKS = {
    [
     "🔍",
     "Généalogie",
-    "Retracer l'origine historique des croyances (Nietzsche)."
+    "Retracer l'origine historique des croyances (Nietzsche).",
+    "#gvjl"
    ],
    [
     "👁️",
     "Perspectivisme",
-    "Toute connaissance dépend du point de vue."
+    "Toute connaissance dépend du point de vue.",
+    "#w52i"
    ],
    [
     "📖",
     "Métarécit",
-    "Narration globale qui explique toute la réalité."
+    "Narration globale qui explique toute la réalité.",
+    "#nft9"
    ],
    [
     "💬",
     "Raison dialogique",
-    "Usage du langage pour parvenir à des consensus (Habermas)."
+    "Usage du langage pour parvenir à des consensus (Habermas).",
+    "#c4fw"
    ],
    [
     "🧩",
     "Déconstruction",
-    "Démonter des concepts pour en voir les hiérarchies (Derrida)."
+    "Démonter des concepts pour en voir les hiérarchies (Derrida).",
+    "#fs1c"
    ],
    [
     "👤",
     "Mort du sujet",
-    "Le moi comme construction du pouvoir (Foucault)."
+    "Le moi comme construction du pouvoir (Foucault).",
+    "#tt9q"
    ],
    [
     "🍃",
     "Pensée faible",
-    "Renoncement aux vérités fortes (Vattimo)."
+    "Renoncement aux vérités fortes (Vattimo).",
+    "#gqv6"
    ],
    [
     "🖥️",
     "Hyperréalité",
-    "Le simulacre remplace le réel (Baudrillard)."
+    "Le simulacre remplace le réel (Baudrillard).",
+    "#zf1t"
    ]
   ]
  },
@@ -2340,37 +2749,44 @@ const DECKS = {
    [
     "🔤",
     "Tournant linguistique",
-    "Le langage comme centre de la philosophie."
+    "Le langage comme centre de la philosophie.",
+    "#am7b"
    ],
    [
     "🧩",
     "Atomisme logique",
-    "Parallélisme entre langage et réalité."
+    "Parallélisme entre langage et réalité.",
+    "#61sn"
    ],
    [
     "🔬",
     "Néopositivisme",
-    "Seul ce qui est vérifiable ou logique a un sens."
+    "Seul ce qui est vérifiable ou logique a un sens.",
+    "#vdgv"
    ],
    [
     "🖼️",
     "Théorie picturale",
-    "Les propositions sont des images des faits."
+    "Les propositions sont des images des faits.",
+    "#9by1"
    ],
    [
     "🔁",
     "Tautologie",
-    "Proposition toujours vraie, sans contenu."
+    "Proposition toujours vraie, sans contenu.",
+    "#alqk"
    ],
    [
     "🎲",
     "Jeux de langage",
-    "Pratiques diverses avec leurs propres règles."
+    "Pratiques diverses avec leurs propres règles.",
+    "#4h00"
    ],
    [
     "🩹",
     "Thérapie linguistique",
-    "Dissoudre les problèmes philosophiques."
+    "Dissoudre les problèmes philosophiques.",
+    "#1jfk"
    ]
   ]
  },
@@ -2382,52 +2798,62 @@ const DECKS = {
    [
     "🚪",
     "L'existence précède l'essence",
-    "D'abord nous existons, ensuite nous nous définissons."
+    "D'abord nous existons, ensuite nous nous définissons.",
+    "#sjs0"
    ],
    [
     "🧍",
     "Dasein",
-    "« Être-là » : l'être humain qui s'interroge sur l'être."
+    "« Être-là » : l'être humain qui s'interroge sur l'être.",
+    "#cij5"
    ],
    [
     "💀",
     "Être-pour-la-mort",
-    "Accepter la finitude pour vivre authentiquement."
+    "Accepter la finitude pour vivre authentiquement.",
+    "#auc7"
    ],
    [
     "🎭",
     "Mauvaise foi",
-    "Auto-tromperie pour éluder la liberté (Sartre)."
+    "Auto-tromperie pour éluder la liberté (Sartre).",
+    "#5yw9"
    ],
    [
     "🌱",
     "Raison vitale",
-    "La raison liée à la vie concrète (Ortega)."
+    "La raison liée à la vie concrète (Ortega).",
+    "#ghtd"
    ],
    [
     "🌍",
     "Circonstance",
-    "« Je suis moi et ma circonstance » (Ortega)."
+    "« Je suis moi et ma circonstance » (Ortega).",
+    "#lj3c"
    ],
    [
     "🎨",
     "Raison poétique",
-    "Unir raison et émotion, philosophie et poésie (Zambrano)."
+    "Unir raison et émotion, philosophie et poésie (Zambrano).",
+    "#0cqc"
    ],
    [
     "⚔️",
     "Agonie",
-    "Lutte intérieure entre raison et foi (Unamuno)."
+    "Lutte intérieure entre raison et foi (Unamuno).",
+    "#mfie"
    ],
    [
     "🌳",
     "La vie, réalité radicale",
-    "La vie est le lieu où apparaît tout le reste (Ortega)."
+    "La vie est le lieu où apparaît tout le reste (Ortega).",
+    "#r5st"
    ],
    [
     "🧱",
     "La vie comme tâche à accomplir",
-    "La vie nous est donnée, mais elle ne nous est pas donnée toute faite : nous devons décider ce que nous allons être (Ortega)."
+    "La vie nous est donnée, mais elle ne nous est pas donnée toute faite : nous devons décider ce que nous allons être (Ortega).",
+    "#6ore"
    ]
   ]
  },
@@ -2439,42 +2865,50 @@ const DECKS = {
    [
     "♀️",
     "Deuxième sexe",
-    "La femme définie comme « l'Autre » par rapport à l'homme."
+    "La femme définie comme « l'Autre » par rapport à l'homme.",
+    "#z9zh"
    ],
    [
     "👥",
     "L'Autre (altérité)",
-    "Condition de celui qui se définit par référence à un autre."
+    "Condition de celui qui se définit par référence à un autre.",
+    "#5mlv"
    ],
    [
     "🔁",
     "Immanence",
-    "Existence passive et répétitive (tâches domestiques)."
+    "Existence passive et répétitive (tâches domestiques).",
+    "#t4g4"
    ],
    [
     "🚀",
     "Transcendance",
-    "Se projeter vers l'avenir et créer (refusée à la femme)."
+    "Se projeter vers l'avenir et créer (refusée à la femme).",
+    "#mlr5"
    ],
    [
     "🎭",
     "Mauvaise foi",
-    "Éluder sa propre liberté par des excuses."
+    "Éluder sa propre liberté par des excuses.",
+    "#5yw9"
    ],
    [
     "🤝",
     "Réciprocité",
-    "Se reconnaître mutuellement comme sujets libres."
+    "Se reconnaître mutuellement comme sujets libres.",
+    "#gy60"
    ],
    [
     "🌊",
     "Deuxième vague",
-    "Féminisme des années 60-80 : critique structurelle."
+    "Féminisme des années 60-80 : critique structurelle.",
+    "#jqsg"
    ],
    [
     "🌗",
     "Ambiguïté",
-    "L'être humain est à la fois sujet et objet, liberté et chose (Pour une morale de l'ambiguïté)."
+    "L'être humain est à la fois sujet et objet, liberté et chose (Pour une morale de l'ambiguïté).",
+    "#0tjd"
    ]
   ]
  },
@@ -2486,42 +2920,50 @@ const DECKS = {
    [
     "🌪️",
     "Capitalisme du désastre",
-    "Profiter des crises pour imposer des réformes (Klein)."
+    "Profiter des crises pour imposer des réformes (Klein).",
+    "#f1hf"
    ],
    [
     "📰",
     "Fabrication du consentement",
-    "Les médias façonnent l'opinion publique (Chomsky)."
+    "Les médias façonnent l'opinion publique (Chomsky).",
+    "#qy0g"
    ],
    [
     "💧",
     "Modernité liquide",
-    "Institutions et liens précaires (Bauman)."
+    "Institutions et liens précaires (Bauman).",
+    "#brqp"
    ],
    [
     "🏃",
     "Société de la performance",
-    "Auto-exploitation sous la devise « tu peux » (Han)."
+    "Auto-exploitation sous la devise « tu peux » (Han).",
+    "#6l90"
    ],
    [
     "🎭",
     "Performance",
-    "Le genre comme acte répété (Butler)."
+    "Le genre comme acte répété (Butler).",
+    "#kbwl"
    ],
    [
     "💊",
     "Ère pharmacopornographique",
-    "Contrôle des corps par les médicaments et les images (Preciado)."
+    "Contrôle des corps par les médicaments et les images (Preciado).",
+    "#v39j"
    ],
    [
     "📊",
     "Approche par les capacités",
-    "La justice se mesure aux capacités réelles (Nussbaum)."
+    "La justice se mesure aux capacités réelles (Nussbaum).",
+    "#gtqt"
    ],
    [
     "🌱",
     "Écoféminisme",
-    "Unir crise écologique et oppression des femmes (Herrero)."
+    "Unir crise écologique et oppression des femmes (Herrero).",
+    "#dvzh"
    ]
   ]
  }

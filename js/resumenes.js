@@ -1474,7 +1474,7 @@ const RESUMENES = [
       "d": "Celui qui crée ses propres valeurs par la volonté de puissance."
      }
     ],
-    "d": "Renverser les valeurs qui nient la vie et en créer d'autres qui l'affirment.",
+    "d": "Changer le critère avec lequel on évalue et créer des valeurs qui affirment la vie.",
     "a": "Nietzsche"
    },
    {
